@@ -1,0 +1,98 @@
+{
+  "story_id": "cuts-to-ndis-to-be-focus-of-labor-s-quietly-launched-razor-gang-ahead-of-may-bud",
+  "title_display": "Cuts to NDIS to be focus of Labor’s quietly launched ‘razor gang’ ahead of May budget",
+  "category": "ai-tech",
+  "member_items": [
+    {
+      "id": "guardian-world-cuts-to-ndis-to-be-focus-of-labor-s-quietly-launched-razor-gang-ahead-of-may-bud",
+      "canonical_url": "https://www.theguardian.com/australia-news/2026/apr/09/ndis-cuts-razor-gang-2026-federal-budget",
+      "title_original": "Cuts to NDIS to be focus of Labor’s quietly launched ‘razor gang’ ahead of May budget",
+      "published_at": "2026-04-08T15:00:45.000Z",
+      "source_id": "guardian-world",
+      "source_name": "The Guardian World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "&lt;p&gt;&lt;strong&gt;Exclusive:&lt;/strong&gt; Taskforce led by former Treasury official Anthea Long will advise on cost-cutting options for $52bn program&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;breaking news email&lt;/a&gt;, &lt;a href=\"https://app.adjust.com/w4u7jx3\"&gt;free app&lt;/a&gt; or &lt;a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Labor has quietly established a razor gang to drive budget savings in the national disability insurance scheme, as it works to further rein in costs ahead of next month’s federal budget.&lt;/p&gt;&lt;p&gt;An NDIS Sustainability Taskforce was established within the health department earlier this year, with instructions from the federal government and national cabinet to advise on cost-cutting options for the $52bn program.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/australia-news/2026/apr/09/ndis-cuts-razor-gang-2026-federal-budget\"&gt;Continue reading...&lt;/a&gt;",
+      "entities": [
+        "Cuts",
+        "Labor",
+        "May",
+        "Exclusive",
+        "Taskforce",
+        "Treasury",
+        "Anthea Long",
+        "Get"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "ai-tech"
+    }
+  ],
+  "rank_score": 10.98,
+  "country_spread": [
+    "GB"
+  ],
+  "source_spread": [
+    "The Guardian World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-08T15:00:45.000Z",
+      "title": "Cuts to NDIS to be focus of Labor’s quietly launched ‘razor gang’ ahead of May budget",
+      "source_name": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/apr/09/ndis-cuts-razor-gang-2026-federal-budget"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Cuts to NDIS to be focus of Labor’s quietly launched ‘razor gang’ ahead of May budget。",
+  "analysis": {
+    "story_id": "cuts-to-ndis-to-be-focus-of-labor-s-quietly-launched-razor-gang-ahead-of-may-bud",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Cuts to NDIS to be focus of Labor’s quietly launched ‘razor gang’ ahead of May budget。",
+        "citation_ids": [
+          "guardian-world:guardian-world-cuts-to-ndis-to-be-focus-of-labor-s-quietly-launched-razor-gang-ahead-of-may-bud"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "guardian-world:guardian-world-cuts-to-ndis-to-be-focus-of-labor-s-quietly-launched-razor-gang-ahead-of-may-bud"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "guardian-world:guardian-world-cuts-to-ndis-to-be-focus-of-labor-s-quietly-launched-razor-gang-ahead-of-may-bud"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "guardian-world:guardian-world-cuts-to-ndis-to-be-focus-of-labor-s-quietly-launched-razor-gang-ahead-of-may-bud"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "guardian-world:guardian-world-cuts-to-ndis-to-be-focus-of-labor-s-quietly-launched-razor-gang-ahead-of-may-bud",
+        "source_id": "guardian-world",
+        "source_name": "The Guardian World",
+        "title": "Cuts to NDIS to be focus of Labor’s quietly launched ‘razor gang’ ahead of May budget",
+        "url": "https://www.theguardian.com/australia-news/2026/apr/09/ndis-cuts-razor-gang-2026-federal-budget",
+        "published_at": "2026-04-08T15:00:45.000Z",
+        "country": "GB",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

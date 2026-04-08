@@ -1,0 +1,8 @@
+interface:
+  display_name: "GlobalPulse Run News Cycle"
+  short_description: "Run one manual GlobalPulse collection, analysis, and publish cycle."
+  default_prompt: "Use $globalpulse-run-news-cycle to execute one manual GlobalPulse news cycle and record the outcome."
+
+policy:
+  allow_implicit_invocation: false
+

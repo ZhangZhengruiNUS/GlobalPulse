@@ -1,0 +1,5 @@
+registry=https://registry.npmjs.org/
+noproxy=
+strict-ssl=true
+fund=false
+audit=false

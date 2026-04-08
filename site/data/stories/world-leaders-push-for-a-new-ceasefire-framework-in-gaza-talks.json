@@ -1,0 +1,140 @@
+{
+  "story_id": "world-leaders-push-for-a-new-ceasefire-framework-in-gaza-talks",
+  "title_display": "World leaders push for a new ceasefire framework in Gaza talks",
+  "category": "conflict",
+  "member_items": [
+    {
+      "id": "bbc-1",
+      "canonical_url": "https://example.com/story-1",
+      "title_original": "World leaders push for a new ceasefire framework in Gaza talks",
+      "published_at": "2026-04-08T16:50:58.727Z",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "Diplomats from the US, Qatar and Egypt are pressing for a phased agreement and hostage release.",
+      "entities": [
+        "World leaders",
+        "Gaza",
+        "Qatar",
+        "Egypt"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "npr-1",
+      "canonical_url": "https://example.com/story-2",
+      "title_original": "Negotiators say Gaza ceasefire talks hinge on sequencing and guarantees",
+      "published_at": "2026-04-08T16:50:58.727Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "Mediators say both sides remain divided on timing, though diplomatic traffic has intensified.",
+      "entities": [
+        "Gaza",
+        "Mediators"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 15.5,
+  "country_spread": [
+    "GB",
+    "US"
+  ],
+  "source_spread": [
+    "BBC World",
+    "NPR World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-08T16:50:58.727Z",
+      "title": "World leaders push for a new ceasefire framework in Gaza talks",
+      "source_name": "BBC World",
+      "url": "https://example.com/story-1"
+    },
+    {
+      "published_at": "2026-04-08T16:50:58.727Z",
+      "title": "Negotiators say Gaza ceasefire talks hinge on sequencing and guarantees",
+      "source_name": "NPR World",
+      "url": "https://example.com/story-2"
+    }
+  ],
+  "summary": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：World leaders push for a new ceasefire framework in Gaza talks。",
+  "analysis": {
+    "story_id": "world-leaders-push-for-a-new-ceasefire-framework-in-gaza-talks",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：World leaders push for a new ceasefire framework in Gaza talks。",
+        "citation_ids": [
+          "bbc-world:bbc-1",
+          "npr-world:npr-1"
+        ]
+      },
+      {
+        "label": "补充信息",
+        "text": "NPR World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+        "citation_ids": [
+          "npr-world:npr-1"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "跨国覆盖",
+        "text": "本条故事已被 GB、US 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+        "citation_ids": [
+          "bbc-world:bbc-1",
+          "npr-world:npr-1"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "焦点差异",
+        "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+        "citation_ids": [
+          "bbc-world:bbc-1",
+          "npr-world:npr-1"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 2 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "bbc-world:bbc-1",
+          "npr-world:npr-1"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "bbc-world:bbc-1",
+        "source_id": "bbc-world",
+        "source_name": "BBC World",
+        "title": "World leaders push for a new ceasefire framework in Gaza talks",
+        "url": "https://example.com/story-1",
+        "published_at": "2026-04-08T16:50:58.727Z",
+        "country": "GB",
+        "language": "en"
+      },
+      {
+        "id": "npr-world:npr-1",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Negotiators say Gaza ceasefire talks hinge on sequencing and guarantees",
+        "url": "https://example.com/story-2",
+        "published_at": "2026-04-08T16:50:58.727Z",
+        "country": "US",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "cross-border spread"
+}

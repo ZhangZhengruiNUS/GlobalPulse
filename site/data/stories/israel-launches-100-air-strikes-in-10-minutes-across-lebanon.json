@@ -1,0 +1,180 @@
+{
+  "story_id": "israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+  "title_display": "Israel launches 100 air strikes in 10 minutes across Lebanon",
+  "category": "conflict",
+  "member_items": [
+    {
+      "id": "aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+      "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/israel-launches-100-air-strikes-in-10-minutes-across-lebanon?traffic_source=rss",
+      "title_original": "Israel launches 100 air strikes in 10 minutes across Lebanon",
+      "published_at": "2026-04-08T15:10:52.000Z",
+      "source_id": "aljazeera-all",
+      "source_name": "Al Jazeera",
+      "country": "QA",
+      "language": "en",
+      "snippet": "Israel carried out an unprecedented wave of attacks across Lebanon, saying it launched 100 air strikes in 10 minutes.",
+      "entities": [
+        "Israel",
+        "Lebanon Israel",
+        "Lebanon"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "aljazeera-all-israel-strikes-central-beirut-without-warning",
+      "canonical_url": "https://www.aljazeera.com/gallery/2026/4/8/israel-strikes-central-beirut-without-warning?traffic_source=rss",
+      "title_original": "Israel strikes central Beirut without warning",
+      "published_at": "2026-04-08T15:01:54.000Z",
+      "source_id": "aljazeera-all",
+      "source_name": "Al Jazeera",
+      "country": "QA",
+      "language": "en",
+      "snippet": "Israeli attacks pound central Beirut after Iran ceasefire, killing dozens and wounding hundreds, officials say.",
+      "entities": [
+        "Israel",
+        "Beirut",
+        "Israeli",
+        "Iran"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "bbc-world-israel-carries-out-large-wave-of-air-strikes-across-lebanon",
+      "canonical_url": "https://www.bbc.com/news/articles/c0j6d538l6qo?at_medium=RSS&amp;at_campaign=rss",
+      "title_original": "Israel carries out large wave of air strikes across Lebanon",
+      "published_at": "2026-04-08T13:13:46.000Z",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "Attacks hit the southern suburbs of Beirut, southern Lebanon and the eastern Bekaa Valley hours after a US-Iran ceasefire was announced.",
+      "entities": [
+        "Israel",
+        "Lebanon Attacks",
+        "Beirut",
+        "Lebanon",
+        "Bekaa Valley",
+        "Iran"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 16.73,
+  "country_spread": [
+    "QA",
+    "GB"
+  ],
+  "source_spread": [
+    "Al Jazeera",
+    "BBC World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-08T13:13:46.000Z",
+      "title": "Israel carries out large wave of air strikes across Lebanon",
+      "source_name": "BBC World",
+      "url": "https://www.bbc.com/news/articles/c0j6d538l6qo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+      "published_at": "2026-04-08T15:01:54.000Z",
+      "title": "Israel strikes central Beirut without warning",
+      "source_name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/gallery/2026/4/8/israel-strikes-central-beirut-without-warning?traffic_source=rss"
+    },
+    {
+      "published_at": "2026-04-08T15:10:52.000Z",
+      "title": "Israel launches 100 air strikes in 10 minutes across Lebanon",
+      "source_name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/israel-launches-100-air-strikes-in-10-minutes-across-lebanon?traffic_source=rss"
+    }
+  ],
+  "summary": "当前聚合到 3 条相关报道，覆盖 2 个媒体来源。主线信息显示：Israel launches 100 air strikes in 10 minutes across Lebanon。",
+  "analysis": {
+    "story_id": "israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 3 条相关报道，覆盖 2 个媒体来源。主线信息显示：Israel launches 100 air strikes in 10 minutes across Lebanon。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+          "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning"
+        ]
+      },
+      {
+        "label": "补充信息",
+        "text": "Al Jazeera 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "跨国覆盖",
+        "text": "本条故事已被 QA、GB 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+          "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning",
+          "bbc-world:bbc-world-israel-carries-out-large-wave-of-air-strikes-across-lebanon"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "焦点差异",
+        "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+          "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning",
+          "bbc-world:bbc-world-israel-carries-out-large-wave-of-air-strikes-across-lebanon"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 3 条媒体跟进和 2 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+          "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "aljazeera-all:aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+        "source_id": "aljazeera-all",
+        "source_name": "Al Jazeera",
+        "title": "Israel launches 100 air strikes in 10 minutes across Lebanon",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/israel-launches-100-air-strikes-in-10-minutes-across-lebanon?traffic_source=rss",
+        "published_at": "2026-04-08T15:10:52.000Z",
+        "country": "QA",
+        "language": "en"
+      },
+      {
+        "id": "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning",
+        "source_id": "aljazeera-all",
+        "source_name": "Al Jazeera",
+        "title": "Israel strikes central Beirut without warning",
+        "url": "https://www.aljazeera.com/gallery/2026/4/8/israel-strikes-central-beirut-without-warning?traffic_source=rss",
+        "published_at": "2026-04-08T15:01:54.000Z",
+        "country": "QA",
+        "language": "en"
+      },
+      {
+        "id": "bbc-world:bbc-world-israel-carries-out-large-wave-of-air-strikes-across-lebanon",
+        "source_id": "bbc-world",
+        "source_name": "BBC World",
+        "title": "Israel carries out large wave of air strikes across Lebanon",
+        "url": "https://www.bbc.com/news/articles/c0j6d538l6qo?at_medium=RSS&amp;at_campaign=rss",
+        "published_at": "2026-04-08T13:13:46.000Z",
+        "country": "GB",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "cross-border spread"
+}

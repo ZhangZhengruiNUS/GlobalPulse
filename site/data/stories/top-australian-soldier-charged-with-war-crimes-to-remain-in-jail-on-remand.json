@@ -1,0 +1,142 @@
+{
+  "story_id": "top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+  "title_display": "Top Australian soldier charged with war crimes to remain in jail on remand",
+  "category": "conflict",
+  "member_items": [
+    {
+      "id": "bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+      "canonical_url": "https://www.bbc.com/news/articles/c1l9qemvgppo?at_medium=RSS&amp;at_campaign=rss",
+      "title_original": "Top Australian soldier charged with war crimes to remain in jail on remand",
+      "published_at": "2026-04-08T02:24:33.000Z",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "Ben Roberts-Smith faces five charges of the war crime of murder, which has a penalty of life in prison.",
+      "entities": [
+        "Top Australian",
+        "Ben Roberts",
+        "Smith"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan",
+      "canonical_url": "https://www.npr.org/2026/04/07/g-s1-116644/australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan",
+      "title_original": "Australia charges ex‑soldier with 5 war‑crime murders in Afghanistan",
+      "published_at": "2026-04-07T12:46:32.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "Roberts-Smith is only the second Australian veteran of the Afghanistan campaign to be charged with a war crime.",
+      "entities": [
+        "Australia",
+        "Afghanistan Roberts",
+        "Smith",
+        "Australian",
+        "Afghanistan"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 14.5,
+  "country_spread": [
+    "GB",
+    "US"
+  ],
+  "source_spread": [
+    "BBC World",
+    "NPR World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-07T12:46:32.000Z",
+      "title": "Australia charges ex‑soldier with 5 war‑crime murders in Afghanistan",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/07/g-s1-116644/australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+    },
+    {
+      "published_at": "2026-04-08T02:24:33.000Z",
+      "title": "Top Australian soldier charged with war crimes to remain in jail on remand",
+      "source_name": "BBC World",
+      "url": "https://www.bbc.com/news/articles/c1l9qemvgppo?at_medium=RSS&amp;at_campaign=rss"
+    }
+  ],
+  "summary": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：Top Australian soldier charged with war crimes to remain in jail on remand。",
+  "analysis": {
+    "story_id": "top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：Top Australian soldier charged with war crimes to remain in jail on remand。",
+        "citation_ids": [
+          "bbc-world:bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+          "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+        ]
+      },
+      {
+        "label": "补充信息",
+        "text": "NPR World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+        "citation_ids": [
+          "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "跨国覆盖",
+        "text": "本条故事已被 GB、US 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+        "citation_ids": [
+          "bbc-world:bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+          "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "焦点差异",
+        "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+        "citation_ids": [
+          "bbc-world:bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+          "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 2 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "bbc-world:bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+          "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "bbc-world:bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+        "source_id": "bbc-world",
+        "source_name": "BBC World",
+        "title": "Top Australian soldier charged with war crimes to remain in jail on remand",
+        "url": "https://www.bbc.com/news/articles/c1l9qemvgppo?at_medium=RSS&amp;at_campaign=rss",
+        "published_at": "2026-04-08T02:24:33.000Z",
+        "country": "GB",
+        "language": "en"
+      },
+      {
+        "id": "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Australia charges ex‑soldier with 5 war‑crime murders in Afghanistan",
+        "url": "https://www.npr.org/2026/04/07/g-s1-116644/australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan",
+        "published_at": "2026-04-07T12:46:32.000Z",
+        "country": "US",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "cross-border spread"
+}

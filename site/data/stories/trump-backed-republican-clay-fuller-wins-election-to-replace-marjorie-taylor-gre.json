@@ -1,0 +1,95 @@
+{
+  "story_id": "trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre",
+  "title_display": "Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene",
+  "category": "politics",
+  "member_items": [
+    {
+      "id": "bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre",
+      "canonical_url": "https://www.bbc.com/news/articles/c8r40erdj6mo?at_medium=RSS&at_campaign=rss",
+      "title_original": "Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene",
+      "published_at": "2026-04-08T02:33:45.000Z",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "He will serve out the rest of Marjorie Taylor Greene's term, which ends in January 2027.",
+      "entities": [
+        "Trump",
+        "Republican Clay Fuller",
+        "Marjorie Taylor Greene",
+        "He",
+        "January"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "politics"
+    }
+  ],
+  "rank_score": 10.3,
+  "country_spread": [
+    "GB"
+  ],
+  "source_spread": [
+    "BBC World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-08T02:33:45.000Z",
+      "title": "Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene",
+      "source_name": "BBC World",
+      "url": "https://www.bbc.com/news/articles/c8r40erdj6mo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene。",
+  "analysis": {
+    "story_id": "trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene。",
+        "citation_ids": [
+          "bbc-world:bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "bbc-world:bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "bbc-world:bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "bbc-world:bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "bbc-world:bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre",
+        "source_id": "bbc-world",
+        "source_name": "BBC World",
+        "title": "Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene",
+        "url": "https://www.bbc.com/news/articles/c8r40erdj6mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-04-08T02:33:45.000Z",
+        "country": "GB",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

@@ -1,0 +1,95 @@
+{
+  "story_id": "greece-to-ban-social-media-for-under-15s-from-next-year",
+  "title_display": "Greece to ban social media for under-15s from next year",
+  "category": "ai-tech",
+  "member_items": [
+    {
+      "id": "bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year",
+      "canonical_url": "https://www.bbc.com/news/articles/ckgx1x742x5o?at_medium=RSS&amp;at_campaign=rss",
+      "title_original": "Greece to ban social media for under-15s from next year",
+      "published_at": "2026-04-08T11:39:43.000Z",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "It follows similar moves in other European countries, including France and Spain.",
+      "entities": [
+        "Greece",
+        "It",
+        "European",
+        "France",
+        "Spain"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "ai-tech"
+    }
+  ],
+  "rank_score": 11.3,
+  "country_spread": [
+    "GB"
+  ],
+  "source_spread": [
+    "BBC World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-08T11:39:43.000Z",
+      "title": "Greece to ban social media for under-15s from next year",
+      "source_name": "BBC World",
+      "url": "https://www.bbc.com/news/articles/ckgx1x742x5o?at_medium=RSS&amp;at_campaign=rss"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Greece to ban social media for under-15s from next year。",
+  "analysis": {
+    "story_id": "greece-to-ban-social-media-for-under-15s-from-next-year",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Greece to ban social media for under-15s from next year。",
+        "citation_ids": [
+          "bbc-world:bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "bbc-world:bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "bbc-world:bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "bbc-world:bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "bbc-world:bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year",
+        "source_id": "bbc-world",
+        "source_name": "BBC World",
+        "title": "Greece to ban social media for under-15s from next year",
+        "url": "https://www.bbc.com/news/articles/ckgx1x742x5o?at_medium=RSS&amp;at_campaign=rss",
+        "published_at": "2026-04-08T11:39:43.000Z",
+        "country": "GB",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

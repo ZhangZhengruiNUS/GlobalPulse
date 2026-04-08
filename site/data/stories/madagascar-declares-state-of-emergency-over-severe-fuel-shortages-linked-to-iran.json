@@ -1,0 +1,144 @@
+{
+  "story_id": "madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+  "title_display": "Madagascar declares state of emergency over severe fuel shortages linked to Iran war",
+  "category": "conflict",
+  "member_items": [
+    {
+      "id": "bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+      "canonical_url": "https://www.bbc.com/news/articles/cgj0dzwgzq5o?at_medium=RSS&amp;at_campaign=rss",
+      "title_original": "Madagascar declares state of emergency over severe fuel shortages linked to Iran war",
+      "published_at": "2026-04-08T11:07:30.000Z",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "The presidency says it is taking action as it fears fuel shortages could lead to public disorder.",
+      "entities": [
+        "Madagascar",
+        "Iran",
+        "The"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "guardian-world-new-zealand-asks-us-to-send-fuel-tankers-to-pacific-to-alleviate-pressure-caused",
+      "canonical_url": "https://www.theguardian.com/world/2026/apr/08/new-zealand-us-fuel-tankers-pacific-iran-war",
+      "title_original": "New Zealand asks US to send fuel tankers to Pacific to alleviate pressure caused by Iran war",
+      "published_at": "2026-04-08T00:09:56.000Z",
+      "source_id": "guardian-world",
+      "source_name": "The Guardian World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "&lt;p&gt;After meeting with Marco Rubio, foreign minister Winston Peters says he made sure US understands ‘significant economic impacts on New Zealand and Pacific’&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/world/live/2026/apr/08/iran-war-ceasefire-live-updates-trump-deadline-middle-east-crisis-latest-news\"&gt;Middle East crisis – live updates&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;New Zealand has called on the US to send fuel tankers to the Pacific to help alleviate some of the significant economic and fuel pressure caused by the war in the Middle East.&lt;/p&gt;&lt;p&gt;Winston Peters, New Zealand’s foreign minister, met the US secretary of state, Marco Rubio, in Washington on Tuesday, where they discussed bilateral relations, the war in Iran and the Pacific.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/world/2026/apr/08/new-zealand-us-fuel-tankers-pacific-iran-war\"&gt;Continue reading...&lt;/a&gt;",
+      "entities": [
+        "New Zealand",
+        "Pacific",
+        "Iran",
+        "After",
+        "Marco Rubio",
+        "Winston Peters",
+        "Middle East",
+        "Washington"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 13.74,
+  "country_spread": [
+    "GB"
+  ],
+  "source_spread": [
+    "BBC World",
+    "The Guardian World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-08T00:09:56.000Z",
+      "title": "New Zealand asks US to send fuel tankers to Pacific to alleviate pressure caused by Iran war",
+      "source_name": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/apr/08/new-zealand-us-fuel-tankers-pacific-iran-war"
+    },
+    {
+      "published_at": "2026-04-08T11:07:30.000Z",
+      "title": "Madagascar declares state of emergency over severe fuel shortages linked to Iran war",
+      "source_name": "BBC World",
+      "url": "https://www.bbc.com/news/articles/cgj0dzwgzq5o?at_medium=RSS&amp;at_campaign=rss"
+    }
+  ],
+  "summary": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：Madagascar declares state of emergency over severe fuel shortages linked to Iran war。",
+  "analysis": {
+    "story_id": "madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：Madagascar declares state of emergency over severe fuel shortages linked to Iran war。",
+        "citation_ids": [
+          "bbc-world:bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+          "guardian-world:guardian-world-new-zealand-asks-us-to-send-fuel-tankers-to-pacific-to-alleviate-pressure-caused"
+        ]
+      },
+      {
+        "label": "补充信息",
+        "text": "The Guardian World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+        "citation_ids": [
+          "guardian-world:guardian-world-new-zealand-asks-us-to-send-fuel-tankers-to-pacific-to-alleviate-pressure-caused"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "bbc-world:bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+          "guardian-world:guardian-world-new-zealand-asks-us-to-send-fuel-tankers-to-pacific-to-alleviate-pressure-caused"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "焦点差异",
+        "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+        "citation_ids": [
+          "bbc-world:bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+          "guardian-world:guardian-world-new-zealand-asks-us-to-send-fuel-tankers-to-pacific-to-alleviate-pressure-caused"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "bbc-world:bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+          "guardian-world:guardian-world-new-zealand-asks-us-to-send-fuel-tankers-to-pacific-to-alleviate-pressure-caused"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "bbc-world:bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+        "source_id": "bbc-world",
+        "source_name": "BBC World",
+        "title": "Madagascar declares state of emergency over severe fuel shortages linked to Iran war",
+        "url": "https://www.bbc.com/news/articles/cgj0dzwgzq5o?at_medium=RSS&amp;at_campaign=rss",
+        "published_at": "2026-04-08T11:07:30.000Z",
+        "country": "GB",
+        "language": "en"
+      },
+      {
+        "id": "guardian-world:guardian-world-new-zealand-asks-us-to-send-fuel-tankers-to-pacific-to-alleviate-pressure-caused",
+        "source_id": "guardian-world",
+        "source_name": "The Guardian World",
+        "title": "New Zealand asks US to send fuel tankers to Pacific to alleviate pressure caused by Iran war",
+        "url": "https://www.theguardian.com/world/2026/apr/08/new-zealand-us-fuel-tankers-pacific-iran-war",
+        "published_at": "2026-04-08T00:09:56.000Z",
+        "country": "GB",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

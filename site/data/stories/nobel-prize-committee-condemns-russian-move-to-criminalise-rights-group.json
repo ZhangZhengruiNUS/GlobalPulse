@@ -1,0 +1,95 @@
+{
+  "story_id": "nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group",
+  "title_display": "Nobel Prize Committee condemns Russian move to criminalise rights group",
+  "category": "global-hot",
+  "member_items": [
+    {
+      "id": "aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group",
+      "canonical_url": "https://www.aljazeera.com/news/2026/4/8/nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group?traffic_source=rss",
+      "title_original": "Nobel Prize Committee condemns Russian move to criminalise rights group",
+      "published_at": "2026-04-08T16:23:25.000Z",
+      "source_id": "aljazeera-all",
+      "source_name": "Al Jazeera",
+      "country": "QA",
+      "language": "en",
+      "snippet": "Memorial was co-winner of 2022 Peace Prize for its work in documenting human rights abuses in Russia.",
+      "entities": [
+        "Nobel Prize Committee",
+        "Russian",
+        "Memorial",
+        "Peace Prize",
+        "Russia"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "global-hot"
+    }
+  ],
+  "rank_score": 10.9,
+  "country_spread": [
+    "QA"
+  ],
+  "source_spread": [
+    "Al Jazeera"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-08T16:23:25.000Z",
+      "title": "Nobel Prize Committee condemns Russian move to criminalise rights group",
+      "source_name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/4/8/nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group?traffic_source=rss"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Nobel Prize Committee condemns Russian move to criminalise rights group。",
+  "analysis": {
+    "story_id": "nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Nobel Prize Committee condemns Russian move to criminalise rights group。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "aljazeera-all:aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group",
+        "source_id": "aljazeera-all",
+        "source_name": "Al Jazeera",
+        "title": "Nobel Prize Committee condemns Russian move to criminalise rights group",
+        "url": "https://www.aljazeera.com/news/2026/4/8/nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group?traffic_source=rss",
+        "published_at": "2026-04-08T16:23:25.000Z",
+        "country": "QA",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

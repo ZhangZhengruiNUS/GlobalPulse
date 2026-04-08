@@ -1,0 +1,98 @@
+{
+  "story_id": "chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site",
+  "title_display": "Chile’s far-right government rips up plan for memorial at Pinochet torture site",
+  "category": "politics",
+  "member_items": [
+    {
+      "id": "guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site",
+      "canonical_url": "https://www.theguardian.com/world/2026/apr/08/chile-torture-paul-schafer-villa-baviera",
+      "title_original": "Chile’s far-right government rips up plan for memorial at Pinochet torture site",
+      "published_at": "2026-04-08T13:00:32.000Z",
+      "source_id": "guardian-world",
+      "source_name": "The Guardian World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "&lt;p&gt;New administration reverses expropriation of property founded by ex-Nazi Paul Schäfer, leaving victims in limbo&lt;/p&gt;&lt;p&gt;With its Germanic crosses and colourful toy-town facades, the village square of the tiny Chilean settlement of Villa Baviera gives little indication of the horrors of its past.&lt;/p&gt;&lt;p&gt;Until 1991, this cattle town of a few hundred people was a compound known as Colonia Dignidad. Its leader, Paul Schäfer, a former Nazi and weapons smuggler, bought a swathe of land in the valley in 1961, eventually holding as many as 300 people in a fenced enclave with minimal contact with the outside world. He sexually abused and even tortured the children in the camp.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/world/2026/apr/08/chile-torture-paul-schafer-villa-baviera\"&gt;Continue reading...&lt;/a&gt;",
+      "entities": [
+        "Chile",
+        "Pinochet",
+        "New",
+        "Nazi Paul Sch",
+        "With",
+        "Germanic",
+        "Chilean",
+        "Villa Baviera"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "politics"
+    }
+  ],
+  "rank_score": 10.98,
+  "country_spread": [
+    "GB"
+  ],
+  "source_spread": [
+    "The Guardian World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-08T13:00:32.000Z",
+      "title": "Chile’s far-right government rips up plan for memorial at Pinochet torture site",
+      "source_name": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/apr/08/chile-torture-paul-schafer-villa-baviera"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Chile’s far-right government rips up plan for memorial at Pinochet torture site。",
+  "analysis": {
+    "story_id": "chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Chile’s far-right government rips up plan for memorial at Pinochet torture site。",
+        "citation_ids": [
+          "guardian-world:guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "guardian-world:guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "guardian-world:guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "guardian-world:guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "guardian-world:guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site",
+        "source_id": "guardian-world",
+        "source_name": "The Guardian World",
+        "title": "Chile’s far-right government rips up plan for memorial at Pinochet torture site",
+        "url": "https://www.theguardian.com/world/2026/apr/08/chile-torture-paul-schafer-villa-baviera",
+        "published_at": "2026-04-08T13:00:32.000Z",
+        "country": "GB",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

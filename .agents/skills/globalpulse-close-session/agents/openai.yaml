@@ -1,0 +1,8 @@
+interface:
+  display_name: "GlobalPulse Close Session"
+  short_description: "Write back the end-of-session outcome and next steps."
+  default_prompt: "Use $globalpulse-close-session to record the end-of-session outcome and next steps for GlobalPulse."
+
+policy:
+  allow_implicit_invocation: false
+

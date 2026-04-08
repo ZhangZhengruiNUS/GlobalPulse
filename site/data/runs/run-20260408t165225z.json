@@ -1,0 +1,2797 @@
+{
+  "manifest": {
+    "run_id": "run-20260408t165225z",
+    "triggered_by": "codex",
+    "trigger_mode": "codex-manual",
+    "generated_at": "2026-04-08T16:52:25.865Z",
+    "source_counts": {
+      "bbc-world": 18,
+      "npr-world": 10,
+      "aljazeera-all": 18
+    },
+    "story_counts": {
+      "global-hot": 4,
+      "politics": 1,
+      "conflict": 13,
+      "economy": 0,
+      "ai-tech": 2,
+      "climate-energy": 0
+    },
+    "warnings": [
+      "The Guardian World fetch failed: Entity expansion limit exceeded: 1008 > 1000",
+      "GDELT DOC 2.0 fetch failed: GDELT fetch failed: 429"
+    ],
+    "output_paths": {
+      "latest": "site/data/latest.json",
+      "run": "site/data/runs/run-20260408t165225z.json",
+      "stories": [
+        "site/data/stories/oil-prices-plunge-and-shares-jump-on-us-iran-ceasefire-plan.json",
+        "site/data/stories/israel-launches-100-air-strikes-in-10-minutes-across-lebanon.json",
+        "site/data/stories/cameroon-military-contractors-killed-in-russia-ukraine-war-bbc-confirms-leaked-m.json",
+        "site/data/stories/top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand.json",
+        "site/data/stories/how-trump-s-threats-to-iran-have-affected-the-global-economy.json",
+        "site/data/stories/iran-us-both-claim-victory-but-did-they-actually-concede-ground.json",
+        "site/data/stories/germany-suspends-military-approval-for-long-stays-abroad-for-men-under-45.json",
+        "site/data/stories/nigeria-begins-mass-trial-of-500-terrorism-suspects.json",
+        "site/data/stories/greece-to-ban-social-media-for-under-15s-from-next-year.json",
+        "site/data/stories/man-fined-after-breaking-into-viral-hippo-moo-deng-s-enclosure.json",
+        "site/data/stories/madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran.json",
+        "site/data/stories/co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty.json",
+        "site/data/stories/nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group.json",
+        "site/data/stories/live-barcelona-vs-atletico-madrid-champions-league-quarterfinal.json",
+        "site/data/stories/did-america-lose-yet-another-war.json",
+        "site/data/stories/caf-s-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout.json",
+        "site/data/stories/medvedev-thrashed-by-berrettini-as-racquets-smashed-in-monte-carlo-defeat.json",
+        "site/data/stories/israeli-closure-of-al-aqsa-selective-discriminatory.json",
+        "site/data/stories/stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded.json",
+        "site/data/stories/trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre.json"
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "global-hot",
+      "label": "Global Hot",
+      "description": "Cross-category global ranking"
+    },
+    {
+      "id": "politics",
+      "label": "Politics",
+      "description": "Policy, diplomacy, and power shifts"
+    },
+    {
+      "id": "conflict",
+      "label": "Conflict",
+      "description": "War, defense, and geopolitics"
+    },
+    {
+      "id": "economy",
+      "label": "Economy",
+      "description": "Macro, markets, and industry"
+    },
+    {
+      "id": "ai-tech",
+      "label": "AI & Tech",
+      "description": "AI, chips, and strategic technology"
+    },
+    {
+      "id": "climate-energy",
+      "label": "Climate & Energy",
+      "description": "Climate, energy, and resources"
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "oil-prices-plunge-and-shares-jump-on-us-iran-ceasefire-plan",
+      "title_display": "Oil prices plunge and shares jump on US-Iran ceasefire plan",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "bbc-world-oil-prices-plunge-and-shares-jump-on-us-iran-ceasefire-plan",
+          "canonical_url": "https://www.bbc.com/news/articles/c8r40y3rv75o?at_medium=RSS&at_campaign=rss",
+          "title_original": "Oil prices plunge and shares jump on US-Iran ceasefire plan",
+          "published_at": "2026-04-08T16:36:29.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "Crude prices tumbled by more than 15% on the conditional pause but remain far higher than before the war.",
+          "entities": [
+            "Oil",
+            "Iran",
+            "Crude"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-how-pakistan-managed-to-get-the-us-and-iran-to-a-ceasefire",
+          "canonical_url": "https://www.aljazeera.com/features/2026/4/8/how-pakistan-managed-to-get-the-us-and-iran-to-a-ceasefire?traffic_source=rss",
+          "title_original": "How Pakistan managed to get the US and Iran to a ceasefire",
+          "published_at": "2026-04-08T15:49:03.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Backchannel talks led by Pakistan result in temporary ceasefire after weeks of fighting.",
+          "entities": [
+            "How Pakistan",
+            "Iran",
+            "Backchannel",
+            "Pakistan"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-hegseth-iran-begged-for-ceasefire-claims-historic-victory",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/hegseth-iran-begged-for-ceasefire-claims-historic?traffic_source=rss",
+          "title_original": "Hegseth: Iran ‘begged’ for ceasefire, claims ‘historic victory’",
+          "published_at": "2026-04-08T15:47:24.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "US Defense Secretary Pete Hegseth claimed a decisive victory over Iran.",
+          "entities": [
+            "Hegseth",
+            "Iran",
+            "Defense Secretary Pete"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-trump-says-lebanon-not-included-in-us-iran-ceasefire-amid-israeli-assault",
+          "canonical_url": "https://www.aljazeera.com/news/2026/4/8/trump-says-lebanon-not-included-in-us-iran-ceasefire-amid-israeli-assault?traffic_source=rss",
+          "title_original": "Trump says Lebanon not included in US-Iran ceasefire amid Israeli assault",
+          "published_at": "2026-04-08T15:40:30.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "US president says war in Lebanon is &#039;separate skirmish&#039; as Israel kills dozens across the country after regional truce.",
+          "entities": [
+            "Trump",
+            "Lebanon",
+            "Iran",
+            "Israeli",
+            "Israel"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-vance-warns-iran-ceasefire-hinges-on-good-faith-talks",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/vance-warns-iran-ceasefire-hinges-on-good-faith-talks?traffic_source=rss",
+          "title_original": "Vance warns Iran ceasefire hinges on good faith talks",
+          "published_at": "2026-04-08T15:07:14.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "JD Vance says Donald Trump is seeking a deal “in good faith,” but Iran has to be willing to negotiate.",
+          "entities": [
+            "Vance",
+            "Iran",
+            "Donald Trump"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-israeli-attacks-across-lebanon-kill-dozens-hours-after-iran-us-ceasefire",
+          "canonical_url": "https://www.aljazeera.com/news/2026/4/8/hundreds-of-casualties-across-lebanon-after-israel-says-it-hit-100-sites?traffic_source=rss",
+          "title_original": "Israeli attacks across Lebanon kill dozens hours after Iran-US ceasefire",
+          "published_at": "2026-04-08T14:39:33.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Israel’s army says it carries out the largest coordinated strike across Lebanon since its renewed war on the country.",
+          "entities": [
+            "Israeli",
+            "Lebanon",
+            "Iran",
+            "Israel"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-empty-ships-and-shut-wells-why-the-iran-war-oil-crisis-is-not-over-yet",
+          "canonical_url": "https://www.aljazeera.com/news/2026/4/8/empty-ships-and-shut-wells-why-the-iran-war-oil-crisis-is-not-over-yet?traffic_source=rss",
+          "title_original": "Empty ships and shut wells: Why the Iran war oil crisis is not over yet",
+          "published_at": "2026-04-08T14:38:46.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "The war on Iran has removed hundreds of millions of barrels from oil markets. We visualise what that looks like.",
+          "entities": [
+            "Empty",
+            "Why",
+            "Iran",
+            "The",
+            "We"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-lavan-refinery-blaze-continues-hours-after-us-iran-ceasefire-agreement",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/lavan-refinery-blaze-continues-hours-after-us-iran-ceasefire-agreement?traffic_source=rss",
+          "title_original": "Lavan refinery blaze continues hours after US-Iran ceasefire agreement",
+          "published_at": "2026-04-08T14:18:48.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Black plumes of smoke from an oil refinery on Iran’s Lavan Island were seen.",
+          "entities": [
+            "Lavan",
+            "Iran",
+            "Black",
+            "Lavan Island"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "bbc-world-what-we-know-about-the-two-week-ceasefire-between-the-us-and-iran",
+          "canonical_url": "https://www.bbc.com/news/articles/ce84z6y3ke4o?at_medium=RSS&at_campaign=rss",
+          "title_original": "What we know about the two-week ceasefire between the US and Iran",
+          "published_at": "2026-04-08T14:14:08.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "The provisional truce comes more than a month after the US and Israel launched coordinated attacks on Iran.",
+          "entities": [
+            "What",
+            "Iran The",
+            "Israel",
+            "Iran"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-oil-prices-plunge-and-stocks-soar-after-u-s-and-iran-agree-on-a-ceasefire",
+          "canonical_url": "https://www.npr.org/2026/04/08/nx-s1-5776818/wall-street-stocks-oil-trump-iran-ceasefire",
+          "title_original": "Oil prices plunge and stocks soar after U.S. and Iran agree on a ceasefire",
+          "published_at": "2026-04-08T13:33:28.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Investors around the world breathed a sigh of relief at the prospect of peace — and an easing of the global energy crisis.",
+          "entities": [
+            "Oil",
+            "Iran",
+            "Investors"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-u-s-iran-agree-to-2-week-ceasefire-and-trump-backed-clay-fuller-wins-house-race",
+          "canonical_url": "https://www.npr.org/2026/04/08/g-s1-116752/up-first-newsletter-iran-trump-israel-ceasefire-clay-fuller-ice-spyware-telehealth-abortions",
+          "title_original": "U.S., Iran agree to 2-week ceasefire. And, Trump-backed Clay Fuller wins House race",
+          "published_at": "2026-04-08T11:55:39.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "The U.S. reached a last-minute ceasefire with Iran just before Trump's deadline for the country to meet his demands. And, Trump-backed Clay Fuller wins the U.S. House race in Georgia.",
+          "entities": [
+            "Iran",
+            "And",
+            "Trump",
+            "Clay Fuller",
+            "House",
+            "The",
+            "Georgia"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-the-u-s-and-iran-agree-to-a-2-week-ceasefire-but-some-attacks-continue",
+          "canonical_url": "https://www.npr.org/2026/04/08/nx-s1-5777291/iran-war-updates",
+          "title_original": "The U.S. and Iran agree to a 2-week ceasefire but some attacks continue",
+          "published_at": "2026-04-08T07:55:01.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Iran and the U.S. and Israel said they would suspend strikes but countries in the region continued to report attacks and Israel said it would not stop its assault in Lebanon.",
+          "entities": [
+            "The",
+            "Iran",
+            "Israel",
+            "Lebanon"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "bbc-world-iran-ceasefire-deal-gives-trump-a-way-out-of-war-but-at-a-high-cost",
+          "canonical_url": "https://www.bbc.com/news/articles/cwyvp55xrlro?at_medium=RSS&at_campaign=rss",
+          "title_original": "Iran ceasefire deal gives Trump a way out of war - but at a high cost",
+          "published_at": "2026-04-08T03:30:55.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "The path to the two-week ceasefire with Iran may have fundamentally altered the way the rest of the world views the US.",
+          "entities": [
+            "Iran",
+            "Trump",
+            "The"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-u-s-and-iran-agree-to-2-week-ceasefire-suspending-trump-s-threat-to-annihilate-i",
+          "canonical_url": "https://www.npr.org/2026/04/07/nx-s1-5776377/iran-war-updates",
+          "title_original": "U.S. and Iran agree to 2-week ceasefire, suspending Trump's threat to annihilate Iran",
+          "published_at": "2026-04-07T10:40:13.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "After Iran ceded to President Trump's demand to reopen the Strait of Hormuz, Trump backed down from his threat of wide-scale destruction of Iran's civilian and military infrastructure.",
+          "entities": [
+            "Iran",
+            "Trump",
+            "Iran After Iran",
+            "President Trump",
+            "Strait",
+            "Hormuz"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 35.04,
+      "country_spread": [
+        "GB",
+        "QA",
+        "US"
+      ],
+      "source_spread": [
+        "BBC World",
+        "Al Jazeera",
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-07T10:40:13.000Z",
+          "title": "U.S. and Iran agree to 2-week ceasefire, suspending Trump's threat to annihilate Iran",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/07/nx-s1-5776377/iran-war-updates"
+        },
+        {
+          "published_at": "2026-04-08T03:30:55.000Z",
+          "title": "Iran ceasefire deal gives Trump a way out of war - but at a high cost",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/cwyvp55xrlro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "published_at": "2026-04-08T07:55:01.000Z",
+          "title": "The U.S. and Iran agree to a 2-week ceasefire but some attacks continue",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/08/nx-s1-5777291/iran-war-updates"
+        },
+        {
+          "published_at": "2026-04-08T11:55:39.000Z",
+          "title": "U.S., Iran agree to 2-week ceasefire. And, Trump-backed Clay Fuller wins House race",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/08/g-s1-116752/up-first-newsletter-iran-trump-israel-ceasefire-clay-fuller-ice-spyware-telehealth-abortions"
+        },
+        {
+          "published_at": "2026-04-08T13:33:28.000Z",
+          "title": "Oil prices plunge and stocks soar after U.S. and Iran agree on a ceasefire",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/08/nx-s1-5776818/wall-street-stocks-oil-trump-iran-ceasefire"
+        },
+        {
+          "published_at": "2026-04-08T14:14:08.000Z",
+          "title": "What we know about the two-week ceasefire between the US and Iran",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/ce84z6y3ke4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "published_at": "2026-04-08T14:18:48.000Z",
+          "title": "Lavan refinery blaze continues hours after US-Iran ceasefire agreement",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/lavan-refinery-blaze-continues-hours-after-us-iran-ceasefire-agreement?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-08T14:38:46.000Z",
+          "title": "Empty ships and shut wells: Why the Iran war oil crisis is not over yet",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/8/empty-ships-and-shut-wells-why-the-iran-war-oil-crisis-is-not-over-yet?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-08T14:39:33.000Z",
+          "title": "Israeli attacks across Lebanon kill dozens hours after Iran-US ceasefire",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/8/hundreds-of-casualties-across-lebanon-after-israel-says-it-hit-100-sites?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-08T15:07:14.000Z",
+          "title": "Vance warns Iran ceasefire hinges on good faith talks",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/vance-warns-iran-ceasefire-hinges-on-good-faith-talks?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-08T15:40:30.000Z",
+          "title": "Trump says Lebanon not included in US-Iran ceasefire amid Israeli assault",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/8/trump-says-lebanon-not-included-in-us-iran-ceasefire-amid-israeli-assault?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-08T15:47:24.000Z",
+          "title": "Hegseth: Iran ‘begged’ for ceasefire, claims ‘historic victory’",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/hegseth-iran-begged-for-ceasefire-claims-historic?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-08T15:49:03.000Z",
+          "title": "How Pakistan managed to get the US and Iran to a ceasefire",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/4/8/how-pakistan-managed-to-get-the-us-and-iran-to-a-ceasefire?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-08T16:36:29.000Z",
+          "title": "Oil prices plunge and shares jump on US-Iran ceasefire plan",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/c8r40y3rv75o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "当前聚合到 14 条相关报道，覆盖 3 个媒体来源。主线信息显示：Oil prices plunge and shares jump on US-Iran ceasefire plan。",
+      "analysis": {
+        "story_id": "oil-prices-plunge-and-shares-jump-on-us-iran-ceasefire-plan",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 14 条相关报道，覆盖 3 个媒体来源。主线信息显示：Oil prices plunge and shares jump on US-Iran ceasefire plan。",
+            "citation_ids": [
+              "bbc-world:bbc-world-oil-prices-plunge-and-shares-jump-on-us-iran-ceasefire-plan",
+              "aljazeera-all:aljazeera-all-how-pakistan-managed-to-get-the-us-and-iran-to-a-ceasefire"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "Al Jazeera 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-how-pakistan-managed-to-get-the-us-and-iran-to-a-ceasefire"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "跨国覆盖",
+            "text": "本条故事已被 GB、QA、US 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+            "citation_ids": [
+              "bbc-world:bbc-world-oil-prices-plunge-and-shares-jump-on-us-iran-ceasefire-plan",
+              "aljazeera-all:aljazeera-all-how-pakistan-managed-to-get-the-us-and-iran-to-a-ceasefire",
+              "aljazeera-all:aljazeera-all-hegseth-iran-begged-for-ceasefire-claims-historic-victory"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "bbc-world:bbc-world-oil-prices-plunge-and-shares-jump-on-us-iran-ceasefire-plan",
+              "aljazeera-all:aljazeera-all-how-pakistan-managed-to-get-the-us-and-iran-to-a-ceasefire",
+              "aljazeera-all:aljazeera-all-hegseth-iran-begged-for-ceasefire-claims-historic-victory"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 14 条媒体跟进和 3 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "bbc-world:bbc-world-oil-prices-plunge-and-shares-jump-on-us-iran-ceasefire-plan",
+              "aljazeera-all:aljazeera-all-how-pakistan-managed-to-get-the-us-and-iran-to-a-ceasefire"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "bbc-world:bbc-world-oil-prices-plunge-and-shares-jump-on-us-iran-ceasefire-plan",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Oil prices plunge and shares jump on US-Iran ceasefire plan",
+            "url": "https://www.bbc.com/news/articles/c8r40y3rv75o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T16:36:29.000Z",
+            "country": "GB",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-how-pakistan-managed-to-get-the-us-and-iran-to-a-ceasefire",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "How Pakistan managed to get the US and Iran to a ceasefire",
+            "url": "https://www.aljazeera.com/features/2026/4/8/how-pakistan-managed-to-get-the-us-and-iran-to-a-ceasefire?traffic_source=rss",
+            "published_at": "2026-04-08T15:49:03.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-hegseth-iran-begged-for-ceasefire-claims-historic-victory",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Hegseth: Iran ‘begged’ for ceasefire, claims ‘historic victory’",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/hegseth-iran-begged-for-ceasefire-claims-historic?traffic_source=rss",
+            "published_at": "2026-04-08T15:47:24.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-trump-says-lebanon-not-included-in-us-iran-ceasefire-amid-israeli-assault",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Trump says Lebanon not included in US-Iran ceasefire amid Israeli assault",
+            "url": "https://www.aljazeera.com/news/2026/4/8/trump-says-lebanon-not-included-in-us-iran-ceasefire-amid-israeli-assault?traffic_source=rss",
+            "published_at": "2026-04-08T15:40:30.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-vance-warns-iran-ceasefire-hinges-on-good-faith-talks",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Vance warns Iran ceasefire hinges on good faith talks",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/vance-warns-iran-ceasefire-hinges-on-good-faith-talks?traffic_source=rss",
+            "published_at": "2026-04-08T15:07:14.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-israeli-attacks-across-lebanon-kill-dozens-hours-after-iran-us-ceasefire",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Israeli attacks across Lebanon kill dozens hours after Iran-US ceasefire",
+            "url": "https://www.aljazeera.com/news/2026/4/8/hundreds-of-casualties-across-lebanon-after-israel-says-it-hit-100-sites?traffic_source=rss",
+            "published_at": "2026-04-08T14:39:33.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-empty-ships-and-shut-wells-why-the-iran-war-oil-crisis-is-not-over-yet",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Empty ships and shut wells: Why the Iran war oil crisis is not over yet",
+            "url": "https://www.aljazeera.com/news/2026/4/8/empty-ships-and-shut-wells-why-the-iran-war-oil-crisis-is-not-over-yet?traffic_source=rss",
+            "published_at": "2026-04-08T14:38:46.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-lavan-refinery-blaze-continues-hours-after-us-iran-ceasefire-agreement",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Lavan refinery blaze continues hours after US-Iran ceasefire agreement",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/lavan-refinery-blaze-continues-hours-after-us-iran-ceasefire-agreement?traffic_source=rss",
+            "published_at": "2026-04-08T14:18:48.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "bbc-world:bbc-world-what-we-know-about-the-two-week-ceasefire-between-the-us-and-iran",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "What we know about the two-week ceasefire between the US and Iran",
+            "url": "https://www.bbc.com/news/articles/ce84z6y3ke4o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T14:14:08.000Z",
+            "country": "GB",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-oil-prices-plunge-and-stocks-soar-after-u-s-and-iran-agree-on-a-ceasefire",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Oil prices plunge and stocks soar after U.S. and Iran agree on a ceasefire",
+            "url": "https://www.npr.org/2026/04/08/nx-s1-5776818/wall-street-stocks-oil-trump-iran-ceasefire",
+            "published_at": "2026-04-08T13:33:28.000Z",
+            "country": "US",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-u-s-iran-agree-to-2-week-ceasefire-and-trump-backed-clay-fuller-wins-house-race",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "U.S., Iran agree to 2-week ceasefire. And, Trump-backed Clay Fuller wins House race",
+            "url": "https://www.npr.org/2026/04/08/g-s1-116752/up-first-newsletter-iran-trump-israel-ceasefire-clay-fuller-ice-spyware-telehealth-abortions",
+            "published_at": "2026-04-08T11:55:39.000Z",
+            "country": "US",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-the-u-s-and-iran-agree-to-a-2-week-ceasefire-but-some-attacks-continue",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "The U.S. and Iran agree to a 2-week ceasefire but some attacks continue",
+            "url": "https://www.npr.org/2026/04/08/nx-s1-5777291/iran-war-updates",
+            "published_at": "2026-04-08T07:55:01.000Z",
+            "country": "US",
+            "language": "en"
+          },
+          {
+            "id": "bbc-world:bbc-world-iran-ceasefire-deal-gives-trump-a-way-out-of-war-but-at-a-high-cost",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Iran ceasefire deal gives Trump a way out of war - but at a high cost",
+            "url": "https://www.bbc.com/news/articles/cwyvp55xrlro?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T03:30:55.000Z",
+            "country": "GB",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-u-s-and-iran-agree-to-2-week-ceasefire-suspending-trump-s-threat-to-annihilate-i",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "U.S. and Iran agree to 2-week ceasefire, suspending Trump's threat to annihilate Iran",
+            "url": "https://www.npr.org/2026/04/07/nx-s1-5776377/iran-war-updates",
+            "published_at": "2026-04-07T10:40:13.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "cross-border spread"
+    },
+    {
+      "story_id": "israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+      "title_display": "Israel launches 100 air strikes in 10 minutes across Lebanon",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/israel-launches-100-air-strikes-in-10-minutes-across-lebanon?traffic_source=rss",
+          "title_original": "Israel launches 100 air strikes in 10 minutes across Lebanon",
+          "published_at": "2026-04-08T15:10:52.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Israel carried out an unprecedented wave of attacks across Lebanon, saying it launched 100 air strikes in 10 minutes.",
+          "entities": [
+            "Israel",
+            "Lebanon Israel",
+            "Lebanon"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-israel-strikes-central-beirut-without-warning",
+          "canonical_url": "https://www.aljazeera.com/gallery/2026/4/8/israel-strikes-central-beirut-without-warning?traffic_source=rss",
+          "title_original": "Israel strikes central Beirut without warning",
+          "published_at": "2026-04-08T15:01:54.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Israeli attacks pound central Beirut after Iran ceasefire, killing dozens and wounding hundreds, officials say.",
+          "entities": [
+            "Israel",
+            "Beirut",
+            "Israeli",
+            "Iran"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "bbc-world-israel-carries-out-large-wave-of-air-strikes-across-lebanon",
+          "canonical_url": "https://www.bbc.com/news/articles/c0j6d538l6qo?at_medium=RSS&at_campaign=rss",
+          "title_original": "Israel carries out large wave of air strikes across Lebanon",
+          "published_at": "2026-04-08T13:13:46.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "Attacks hit the southern suburbs of Beirut, southern Lebanon and the eastern Bekaa Valley hours after a US-Iran ceasefire was announced.",
+          "entities": [
+            "Israel",
+            "Lebanon Attacks",
+            "Beirut",
+            "Lebanon",
+            "Bekaa Valley",
+            "Iran"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 16.73,
+      "country_spread": [
+        "QA",
+        "GB"
+      ],
+      "source_spread": [
+        "Al Jazeera",
+        "BBC World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T13:13:46.000Z",
+          "title": "Israel carries out large wave of air strikes across Lebanon",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/c0j6d538l6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "published_at": "2026-04-08T15:01:54.000Z",
+          "title": "Israel strikes central Beirut without warning",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/gallery/2026/4/8/israel-strikes-central-beirut-without-warning?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-08T15:10:52.000Z",
+          "title": "Israel launches 100 air strikes in 10 minutes across Lebanon",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/israel-launches-100-air-strikes-in-10-minutes-across-lebanon?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 3 条相关报道，覆盖 2 个媒体来源。主线信息显示：Israel launches 100 air strikes in 10 minutes across Lebanon。",
+      "analysis": {
+        "story_id": "israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 3 条相关报道，覆盖 2 个媒体来源。主线信息显示：Israel launches 100 air strikes in 10 minutes across Lebanon。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+              "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "Al Jazeera 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "跨国覆盖",
+            "text": "本条故事已被 QA、GB 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+              "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning",
+              "bbc-world:bbc-world-israel-carries-out-large-wave-of-air-strikes-across-lebanon"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+              "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning",
+              "bbc-world:bbc-world-israel-carries-out-large-wave-of-air-strikes-across-lebanon"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 3 条媒体跟进和 2 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+              "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-israel-launches-100-air-strikes-in-10-minutes-across-lebanon",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Israel launches 100 air strikes in 10 minutes across Lebanon",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/israel-launches-100-air-strikes-in-10-minutes-across-lebanon?traffic_source=rss",
+            "published_at": "2026-04-08T15:10:52.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-israel-strikes-central-beirut-without-warning",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Israel strikes central Beirut without warning",
+            "url": "https://www.aljazeera.com/gallery/2026/4/8/israel-strikes-central-beirut-without-warning?traffic_source=rss",
+            "published_at": "2026-04-08T15:01:54.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "bbc-world:bbc-world-israel-carries-out-large-wave-of-air-strikes-across-lebanon",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Israel carries out large wave of air strikes across Lebanon",
+            "url": "https://www.bbc.com/news/articles/c0j6d538l6qo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T13:13:46.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "cross-border spread"
+    },
+    {
+      "story_id": "cameroon-military-contractors-killed-in-russia-ukraine-war-bbc-confirms-leaked-m",
+      "title_display": "Cameroon 'military contractors' killed in Russia-Ukraine war - BBC confirms leaked message",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "bbc-world-cameroon-military-contractors-killed-in-russia-ukraine-war-bbc-confirms-leaked-m",
+          "canonical_url": "https://www.bbc.com/news/articles/cvg0v5gy01go?at_medium=RSS&at_campaign=rss",
+          "title_original": "Cameroon 'military contractors' killed in Russia-Ukraine war - BBC confirms leaked message",
+          "published_at": "2026-04-08T13:07:57.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "The government usually refrains from commenting on the participation of its citizens in the conflict.",
+          "entities": [
+            "Cameroon",
+            "Russia",
+            "Ukraine",
+            "The"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-a-moscow-poet-highlights-the-challenges-of-speaking-out-against-the-war-in-ukrai",
+          "canonical_url": "https://www.npr.org/2026/04/07/nx-s1-5761004/a-moscow-poet-highlights-the-challenges-of-speaking-out-against-the-war-in-ukraine",
+          "title_original": "A Moscow poet highlights the challenges of speaking out against the war in Ukraine",
+          "published_at": "2026-04-07T21:14:18.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "In Russia, protesting against the war in Ukraine can be dangerous. But one Russian poet living in Moscow, Vadim Dzyuba, is speaking out.",
+          "entities": [
+            "Moscow",
+            "Ukraine In Russia",
+            "Ukraine",
+            "But",
+            "Russian",
+            "Vadim Dzyuba"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 15.5,
+      "country_spread": [
+        "GB",
+        "US"
+      ],
+      "source_spread": [
+        "BBC World",
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-07T21:14:18.000Z",
+          "title": "A Moscow poet highlights the challenges of speaking out against the war in Ukraine",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/07/nx-s1-5761004/a-moscow-poet-highlights-the-challenges-of-speaking-out-against-the-war-in-ukraine"
+        },
+        {
+          "published_at": "2026-04-08T13:07:57.000Z",
+          "title": "Cameroon 'military contractors' killed in Russia-Ukraine war - BBC confirms leaked message",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/cvg0v5gy01go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：Cameroon 'military contractors' killed in Russia-Ukraine war - BBC confirms leaked message。",
+      "analysis": {
+        "story_id": "cameroon-military-contractors-killed-in-russia-ukraine-war-bbc-confirms-leaked-m",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：Cameroon 'military contractors' killed in Russia-Ukraine war - BBC confirms leaked message。",
+            "citation_ids": [
+              "bbc-world:bbc-world-cameroon-military-contractors-killed-in-russia-ukraine-war-bbc-confirms-leaked-m",
+              "npr-world:npr-world-a-moscow-poet-highlights-the-challenges-of-speaking-out-against-the-war-in-ukrai"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "NPR World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "npr-world:npr-world-a-moscow-poet-highlights-the-challenges-of-speaking-out-against-the-war-in-ukrai"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "跨国覆盖",
+            "text": "本条故事已被 GB、US 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+            "citation_ids": [
+              "bbc-world:bbc-world-cameroon-military-contractors-killed-in-russia-ukraine-war-bbc-confirms-leaked-m",
+              "npr-world:npr-world-a-moscow-poet-highlights-the-challenges-of-speaking-out-against-the-war-in-ukrai"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "bbc-world:bbc-world-cameroon-military-contractors-killed-in-russia-ukraine-war-bbc-confirms-leaked-m",
+              "npr-world:npr-world-a-moscow-poet-highlights-the-challenges-of-speaking-out-against-the-war-in-ukrai"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 2 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "bbc-world:bbc-world-cameroon-military-contractors-killed-in-russia-ukraine-war-bbc-confirms-leaked-m",
+              "npr-world:npr-world-a-moscow-poet-highlights-the-challenges-of-speaking-out-against-the-war-in-ukrai"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "bbc-world:bbc-world-cameroon-military-contractors-killed-in-russia-ukraine-war-bbc-confirms-leaked-m",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Cameroon 'military contractors' killed in Russia-Ukraine war - BBC confirms leaked message",
+            "url": "https://www.bbc.com/news/articles/cvg0v5gy01go?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T13:07:57.000Z",
+            "country": "GB",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-a-moscow-poet-highlights-the-challenges-of-speaking-out-against-the-war-in-ukrai",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "A Moscow poet highlights the challenges of speaking out against the war in Ukraine",
+            "url": "https://www.npr.org/2026/04/07/nx-s1-5761004/a-moscow-poet-highlights-the-challenges-of-speaking-out-against-the-war-in-ukraine",
+            "published_at": "2026-04-07T21:14:18.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "cross-border spread"
+    },
+    {
+      "story_id": "top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+      "title_display": "Top Australian soldier charged with war crimes to remain in jail on remand",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+          "canonical_url": "https://www.bbc.com/news/articles/c1l9qemvgppo?at_medium=RSS&at_campaign=rss",
+          "title_original": "Top Australian soldier charged with war crimes to remain in jail on remand",
+          "published_at": "2026-04-08T02:24:33.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "Ben Roberts-Smith faces five charges of the war crime of murder, which has a penalty of life in prison.",
+          "entities": [
+            "Top Australian",
+            "Ben Roberts",
+            "Smith"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan",
+          "canonical_url": "https://www.npr.org/2026/04/07/g-s1-116644/australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan",
+          "title_original": "Australia charges ex‑soldier with 5 war‑crime murders in Afghanistan",
+          "published_at": "2026-04-07T12:46:32.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Roberts-Smith is only the second Australian veteran of the Afghanistan campaign to be charged with a war crime.",
+          "entities": [
+            "Australia",
+            "Afghanistan Roberts",
+            "Smith",
+            "Australian",
+            "Afghanistan"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 14.5,
+      "country_spread": [
+        "GB",
+        "US"
+      ],
+      "source_spread": [
+        "BBC World",
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-07T12:46:32.000Z",
+          "title": "Australia charges ex‑soldier with 5 war‑crime murders in Afghanistan",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/07/g-s1-116644/australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+        },
+        {
+          "published_at": "2026-04-08T02:24:33.000Z",
+          "title": "Top Australian soldier charged with war crimes to remain in jail on remand",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/c1l9qemvgppo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：Top Australian soldier charged with war crimes to remain in jail on remand。",
+      "analysis": {
+        "story_id": "top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：Top Australian soldier charged with war crimes to remain in jail on remand。",
+            "citation_ids": [
+              "bbc-world:bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+              "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "NPR World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "跨国覆盖",
+            "text": "本条故事已被 GB、US 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+            "citation_ids": [
+              "bbc-world:bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+              "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "bbc-world:bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+              "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 2 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "bbc-world:bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+              "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "bbc-world:bbc-world-top-australian-soldier-charged-with-war-crimes-to-remain-in-jail-on-remand",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Top Australian soldier charged with war crimes to remain in jail on remand",
+            "url": "https://www.bbc.com/news/articles/c1l9qemvgppo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T02:24:33.000Z",
+            "country": "GB",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Australia charges ex‑soldier with 5 war‑crime murders in Afghanistan",
+            "url": "https://www.npr.org/2026/04/07/g-s1-116644/australia-charges-ex-soldier-with-5-war-crime-murders-in-afghanistan",
+            "published_at": "2026-04-07T12:46:32.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "cross-border spread"
+    },
+    {
+      "story_id": "how-trump-s-threats-to-iran-have-affected-the-global-economy",
+      "title_display": "How Trump's threats to Iran have affected the global economy",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "npr-world-how-trump-s-threats-to-iran-have-affected-the-global-economy",
+          "canonical_url": "https://www.npr.org/2026/04/08/nx-s1-5776648/how-trumps-threats-to-iran-have-affected-the-global-economy",
+          "title_original": "How Trump's threats to Iran have affected the global economy",
+          "published_at": "2026-04-08T08:45:19.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "NPR's Leila Fadel speaks with Tomas {TAHM-us} Philipson, a former senior economic adviser in President Trump's first term, about the impact of the president's wartime threats on the global economy.",
+          "entities": [
+            "How Trump",
+            "Iran",
+            "Leila Fadel",
+            "Tomas",
+            "Philipson",
+            "President Trump"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-s-civilization",
+          "canonical_url": "https://www.npr.org/2026/04/07/nx-s1-5776560/trump-has-backed-down-from-his-threat-to-wipe-out-irans-civilization",
+          "title_original": "Trump has backed down from his threat to wipe out Iran's civilization",
+          "published_at": "2026-04-08T00:26:11.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "President Trump has backed down from his threat to wipe out Iran's civilization and bomb its power plants by Tuesday night. Online, he said he agreed to suspend the bombing of Iran for two weeks.",
+          "entities": [
+            "Trump",
+            "Iran",
+            "President Trump",
+            "Tuesday",
+            "Online"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-congressional-democrats-raise-alarm-over-trump-s-comments-on-iran",
+          "canonical_url": "https://www.npr.org/2026/04/07/g-s1-116722/congressional-democrats-raise-alarm-over-trumps-comments-on-iran",
+          "title_original": "Congressional Democrats raise alarm over Trump's comments on Iran",
+          "published_at": "2026-04-07T21:01:37.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Dozens of congressional Democrats raised alarm Tuesday over President Trump's rhetoric about Iran. Most Republican lawmakers have been silent.",
+          "entities": [
+            "Congressional Democrats",
+            "Trump",
+            "Iran Dozens",
+            "Democrats",
+            "Tuesday",
+            "President Trump",
+            "Iran",
+            "Most Republican"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-trump-s-deadline-for-an-iran-deal-looms-and-artemis-ii-crew-begins-the-journey-h",
+          "canonical_url": "https://www.npr.org/2026/04/07/g-s1-116637/up-first-newsletter-iran-strait-of-hormuz-artemis-two-over-the-counter-abortion-medication",
+          "title_original": "Trump's deadline for an Iran deal looms. And, Artemis II crew begins the journey home",
+          "published_at": "2026-04-07T10:49:25.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "In a press conference last night, Trump reiterated threats against Iran if the country doesn't accept a deal by 8:00 p.m. ET tonight. And, the Artemis II crew are on their way back to Earth.",
+          "entities": [
+            "Trump",
+            "Iran",
+            "And",
+            "Artemis",
+            "In",
+            "Earth"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 14.3,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-07T10:49:25.000Z",
+          "title": "Trump's deadline for an Iran deal looms. And, Artemis II crew begins the journey home",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/07/g-s1-116637/up-first-newsletter-iran-strait-of-hormuz-artemis-two-over-the-counter-abortion-medication"
+        },
+        {
+          "published_at": "2026-04-07T21:01:37.000Z",
+          "title": "Congressional Democrats raise alarm over Trump's comments on Iran",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/07/g-s1-116722/congressional-democrats-raise-alarm-over-trumps-comments-on-iran"
+        },
+        {
+          "published_at": "2026-04-08T00:26:11.000Z",
+          "title": "Trump has backed down from his threat to wipe out Iran's civilization",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/07/nx-s1-5776560/trump-has-backed-down-from-his-threat-to-wipe-out-irans-civilization"
+        },
+        {
+          "published_at": "2026-04-08T08:45:19.000Z",
+          "title": "How Trump's threats to Iran have affected the global economy",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/08/nx-s1-5776648/how-trumps-threats-to-iran-have-affected-the-global-economy"
+        }
+      ],
+      "summary": "当前聚合到 4 条相关报道，覆盖 1 个媒体来源。主线信息显示：How Trump's threats to Iran have affected the global economy。",
+      "analysis": {
+        "story_id": "how-trump-s-threats-to-iran-have-affected-the-global-economy",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 4 条相关报道，覆盖 1 个媒体来源。主线信息显示：How Trump's threats to Iran have affected the global economy。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-s-threats-to-iran-have-affected-the-global-economy",
+              "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-s-civilization"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "NPR World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-s-civilization"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-s-threats-to-iran-have-affected-the-global-economy",
+              "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-s-civilization"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-s-threats-to-iran-have-affected-the-global-economy",
+              "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-s-civilization",
+              "npr-world:npr-world-congressional-democrats-raise-alarm-over-trump-s-comments-on-iran"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 4 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-s-threats-to-iran-have-affected-the-global-economy",
+              "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-s-civilization"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-how-trump-s-threats-to-iran-have-affected-the-global-economy",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "How Trump's threats to Iran have affected the global economy",
+            "url": "https://www.npr.org/2026/04/08/nx-s1-5776648/how-trumps-threats-to-iran-have-affected-the-global-economy",
+            "published_at": "2026-04-08T08:45:19.000Z",
+            "country": "US",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-s-civilization",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Trump has backed down from his threat to wipe out Iran's civilization",
+            "url": "https://www.npr.org/2026/04/07/nx-s1-5776560/trump-has-backed-down-from-his-threat-to-wipe-out-irans-civilization",
+            "published_at": "2026-04-08T00:26:11.000Z",
+            "country": "US",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-congressional-democrats-raise-alarm-over-trump-s-comments-on-iran",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Congressional Democrats raise alarm over Trump's comments on Iran",
+            "url": "https://www.npr.org/2026/04/07/g-s1-116722/congressional-democrats-raise-alarm-over-trumps-comments-on-iran",
+            "published_at": "2026-04-07T21:01:37.000Z",
+            "country": "US",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-trump-s-deadline-for-an-iran-deal-looms-and-artemis-ii-crew-begins-the-journey-h",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Trump's deadline for an Iran deal looms. And, Artemis II crew begins the journey home",
+            "url": "https://www.npr.org/2026/04/07/g-s1-116637/up-first-newsletter-iran-strait-of-hormuz-artemis-two-over-the-counter-abortion-medication",
+            "published_at": "2026-04-07T10:49:25.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "iran-us-both-claim-victory-but-did-they-actually-concede-ground",
+      "title_display": "Iran, US both claim victory, but did they actually concede ground?",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "aljazeera-all-iran-us-both-claim-victory-but-did-they-actually-concede-ground",
+          "canonical_url": "https://www.aljazeera.com/news/2026/4/8/iran-us-both-claim-victory-but-did-they-actually-concede-ground?traffic_source=rss",
+          "title_original": "Iran, US both claim victory, but did they actually concede ground?",
+          "published_at": "2026-04-08T15:06:13.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Those apparent concessions could become sticking points in upcoming talks in Islamabad.",
+          "entities": [
+            "Iran",
+            "Those",
+            "Islamabad"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-hegseth-touts-us-victory-over-iran-as-tehran-hails-its-own-historic-win",
+          "canonical_url": "https://www.aljazeera.com/news/2026/4/8/hegseth-touts-us-victory-over-iran-as-tehran-hails-its-own-historic-win?traffic_source=rss",
+          "title_original": "Hegseth touts US ‘victory’ over Iran as Tehran hails its own ‘historic’ win",
+          "published_at": "2026-04-08T15:05:50.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Defence chief declares total military victory over Iran, matching earlier victory claims from Tehran amid ceasefire.",
+          "entities": [
+            "Hegseth",
+            "Iran",
+            "Tehran",
+            "Defence"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 12.3,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T15:05:50.000Z",
+          "title": "Hegseth touts US ‘victory’ over Iran as Tehran hails its own ‘historic’ win",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/8/hegseth-touts-us-victory-over-iran-as-tehran-hails-its-own-historic-win?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-08T15:06:13.000Z",
+          "title": "Iran, US both claim victory, but did they actually concede ground?",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/8/iran-us-both-claim-victory-but-did-they-actually-concede-ground?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：Iran, US both claim victory, but did they actually concede ground?。",
+      "analysis": {
+        "story_id": "iran-us-both-claim-victory-but-did-they-actually-concede-ground",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：Iran, US both claim victory, but did they actually concede ground?。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-iran-us-both-claim-victory-but-did-they-actually-concede-ground",
+              "aljazeera-all:aljazeera-all-hegseth-touts-us-victory-over-iran-as-tehran-hails-its-own-historic-win"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "Al Jazeera 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-hegseth-touts-us-victory-over-iran-as-tehran-hails-its-own-historic-win"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-iran-us-both-claim-victory-but-did-they-actually-concede-ground",
+              "aljazeera-all:aljazeera-all-hegseth-touts-us-victory-over-iran-as-tehran-hails-its-own-historic-win"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-iran-us-both-claim-victory-but-did-they-actually-concede-ground",
+              "aljazeera-all:aljazeera-all-hegseth-touts-us-victory-over-iran-as-tehran-hails-its-own-historic-win"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-iran-us-both-claim-victory-but-did-they-actually-concede-ground",
+              "aljazeera-all:aljazeera-all-hegseth-touts-us-victory-over-iran-as-tehran-hails-its-own-historic-win"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-iran-us-both-claim-victory-but-did-they-actually-concede-ground",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Iran, US both claim victory, but did they actually concede ground?",
+            "url": "https://www.aljazeera.com/news/2026/4/8/iran-us-both-claim-victory-but-did-they-actually-concede-ground?traffic_source=rss",
+            "published_at": "2026-04-08T15:06:13.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-hegseth-touts-us-victory-over-iran-as-tehran-hails-its-own-historic-win",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Hegseth touts US ‘victory’ over Iran as Tehran hails its own ‘historic’ win",
+            "url": "https://www.aljazeera.com/news/2026/4/8/hegseth-touts-us-victory-over-iran-as-tehran-hails-its-own-historic-win?traffic_source=rss",
+            "published_at": "2026-04-08T15:05:50.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "germany-suspends-military-approval-for-long-stays-abroad-for-men-under-45",
+      "title_display": "Germany suspends military approval for long stays abroad for men under 45",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "bbc-world-germany-suspends-military-approval-for-long-stays-abroad-for-men-under-45",
+          "canonical_url": "https://www.bbc.com/news/articles/ckgx103wkl1o?at_medium=RSS&at_campaign=rss",
+          "title_original": "Germany suspends military approval for long stays abroad for men under 45",
+          "published_at": "2026-04-08T15:21:12.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "The requirement to obtain permission had gone largely unnoticed until a German newspaper reported on it.",
+          "entities": [
+            "Germany",
+            "The",
+            "German"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 11.3,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "BBC World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T15:21:12.000Z",
+          "title": "Germany suspends military approval for long stays abroad for men under 45",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/ckgx103wkl1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Germany suspends military approval for long stays abroad for men under 45。",
+      "analysis": {
+        "story_id": "germany-suspends-military-approval-for-long-stays-abroad-for-men-under-45",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Germany suspends military approval for long stays abroad for men under 45。",
+            "citation_ids": [
+              "bbc-world:bbc-world-germany-suspends-military-approval-for-long-stays-abroad-for-men-under-45"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "bbc-world:bbc-world-germany-suspends-military-approval-for-long-stays-abroad-for-men-under-45"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "bbc-world:bbc-world-germany-suspends-military-approval-for-long-stays-abroad-for-men-under-45"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "bbc-world:bbc-world-germany-suspends-military-approval-for-long-stays-abroad-for-men-under-45"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "bbc-world:bbc-world-germany-suspends-military-approval-for-long-stays-abroad-for-men-under-45",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Germany suspends military approval for long stays abroad for men under 45",
+            "url": "https://www.bbc.com/news/articles/ckgx103wkl1o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T15:21:12.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "nigeria-begins-mass-trial-of-500-terrorism-suspects",
+      "title_display": "Nigeria begins mass trial of 500 terrorism suspects",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "bbc-world-nigeria-begins-mass-trial-of-500-terrorism-suspects",
+          "canonical_url": "https://www.bbc.com/news/articles/ckg9y95kxyko?at_medium=RSS&at_campaign=rss",
+          "title_original": "Nigeria begins mass trial of 500 terrorism suspects",
+          "published_at": "2026-04-08T14:57:25.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "Very few people are ever prosecuted following terror attacks with suspects often held without trial.",
+          "entities": [
+            "Nigeria",
+            "Very"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 11.3,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "BBC World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T14:57:25.000Z",
+          "title": "Nigeria begins mass trial of 500 terrorism suspects",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/ckg9y95kxyko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Nigeria begins mass trial of 500 terrorism suspects。",
+      "analysis": {
+        "story_id": "nigeria-begins-mass-trial-of-500-terrorism-suspects",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Nigeria begins mass trial of 500 terrorism suspects。",
+            "citation_ids": [
+              "bbc-world:bbc-world-nigeria-begins-mass-trial-of-500-terrorism-suspects"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "bbc-world:bbc-world-nigeria-begins-mass-trial-of-500-terrorism-suspects"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "bbc-world:bbc-world-nigeria-begins-mass-trial-of-500-terrorism-suspects"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "bbc-world:bbc-world-nigeria-begins-mass-trial-of-500-terrorism-suspects"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "bbc-world:bbc-world-nigeria-begins-mass-trial-of-500-terrorism-suspects",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Nigeria begins mass trial of 500 terrorism suspects",
+            "url": "https://www.bbc.com/news/articles/ckg9y95kxyko?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T14:57:25.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "greece-to-ban-social-media-for-under-15s-from-next-year",
+      "title_display": "Greece to ban social media for under-15s from next year",
+      "category": "ai-tech",
+      "member_items": [
+        {
+          "id": "bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year",
+          "canonical_url": "https://www.bbc.com/news/articles/ckgx1x742x5o?at_medium=RSS&at_campaign=rss",
+          "title_original": "Greece to ban social media for under-15s from next year",
+          "published_at": "2026-04-08T11:39:43.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "It follows similar moves in other European countries, including France and Spain.",
+          "entities": [
+            "Greece",
+            "It",
+            "European",
+            "France",
+            "Spain"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "ai-tech"
+        }
+      ],
+      "rank_score": 11.3,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "BBC World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T11:39:43.000Z",
+          "title": "Greece to ban social media for under-15s from next year",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/ckgx1x742x5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Greece to ban social media for under-15s from next year。",
+      "analysis": {
+        "story_id": "greece-to-ban-social-media-for-under-15s-from-next-year",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Greece to ban social media for under-15s from next year。",
+            "citation_ids": [
+              "bbc-world:bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "bbc-world:bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "bbc-world:bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "bbc-world:bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "bbc-world:bbc-world-greece-to-ban-social-media-for-under-15s-from-next-year",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Greece to ban social media for under-15s from next year",
+            "url": "https://www.bbc.com/news/articles/ckgx1x742x5o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T11:39:43.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "man-fined-after-breaking-into-viral-hippo-moo-deng-s-enclosure",
+      "title_display": "Man fined after breaking into viral hippo Moo Deng's enclosure",
+      "category": "ai-tech",
+      "member_items": [
+        {
+          "id": "bbc-world-man-fined-after-breaking-into-viral-hippo-moo-deng-s-enclosure",
+          "canonical_url": "https://www.bbc.com/news/articles/ce84zpdx101o?at_medium=RSS&at_campaign=rss",
+          "title_original": "Man fined after breaking into viral hippo Moo Deng's enclosure",
+          "published_at": "2026-04-08T11:33:32.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "The director of the Thai zoo where Moo Deng lives said security would be upped after the incident.",
+          "entities": [
+            "Man",
+            "Moo Deng",
+            "The",
+            "Thai"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "ai-tech"
+        }
+      ],
+      "rank_score": 11.3,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "BBC World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T11:33:32.000Z",
+          "title": "Man fined after breaking into viral hippo Moo Deng's enclosure",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/ce84zpdx101o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Man fined after breaking into viral hippo Moo Deng's enclosure。",
+      "analysis": {
+        "story_id": "man-fined-after-breaking-into-viral-hippo-moo-deng-s-enclosure",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Man fined after breaking into viral hippo Moo Deng's enclosure。",
+            "citation_ids": [
+              "bbc-world:bbc-world-man-fined-after-breaking-into-viral-hippo-moo-deng-s-enclosure"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "bbc-world:bbc-world-man-fined-after-breaking-into-viral-hippo-moo-deng-s-enclosure"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "bbc-world:bbc-world-man-fined-after-breaking-into-viral-hippo-moo-deng-s-enclosure"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "bbc-world:bbc-world-man-fined-after-breaking-into-viral-hippo-moo-deng-s-enclosure"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "bbc-world:bbc-world-man-fined-after-breaking-into-viral-hippo-moo-deng-s-enclosure",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Man fined after breaking into viral hippo Moo Deng's enclosure",
+            "url": "https://www.bbc.com/news/articles/ce84zpdx101o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T11:33:32.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+      "title_display": "Madagascar declares state of emergency over severe fuel shortages linked to Iran war",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+          "canonical_url": "https://www.bbc.com/news/articles/cgj0dzwgzq5o?at_medium=RSS&at_campaign=rss",
+          "title_original": "Madagascar declares state of emergency over severe fuel shortages linked to Iran war",
+          "published_at": "2026-04-08T11:07:30.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "The presidency says it is taking action as it fears fuel shortages could lead to public disorder.",
+          "entities": [
+            "Madagascar",
+            "Iran",
+            "The"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 11.3,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "BBC World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T11:07:30.000Z",
+          "title": "Madagascar declares state of emergency over severe fuel shortages linked to Iran war",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/cgj0dzwgzq5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Madagascar declares state of emergency over severe fuel shortages linked to Iran war。",
+      "analysis": {
+        "story_id": "madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Madagascar declares state of emergency over severe fuel shortages linked to Iran war。",
+            "citation_ids": [
+              "bbc-world:bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "bbc-world:bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "bbc-world:bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "bbc-world:bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "bbc-world:bbc-world-madagascar-declares-state-of-emergency-over-severe-fuel-shortages-linked-to-iran",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Madagascar declares state of emergency over severe fuel shortages linked to Iran war",
+            "url": "https://www.bbc.com/news/articles/cgj0dzwgzq5o?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T11:07:30.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty",
+      "title_display": "Co-founder of Jalisco New Generation drug cartel pleads guilty",
+      "category": "global-hot",
+      "member_items": [
+        {
+          "id": "bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty",
+          "canonical_url": "https://www.bbc.com/news/articles/c8ejyjnk9pdo?at_medium=RSS&at_campaign=rss",
+          "title_original": "Co-founder of Jalisco New Generation drug cartel pleads guilty",
+          "published_at": "2026-04-08T11:03:40.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "Érick Valencia Salazar was among a group of 29 alleged drug lords extradited to the US from Mexico.",
+          "entities": [
+            "Co",
+            "Jalisco New Generation",
+            "Valencia Salazar",
+            "Mexico"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "global-hot"
+        }
+      ],
+      "rank_score": 11.3,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "BBC World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T11:03:40.000Z",
+          "title": "Co-founder of Jalisco New Generation drug cartel pleads guilty",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/c8ejyjnk9pdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Co-founder of Jalisco New Generation drug cartel pleads guilty。",
+      "analysis": {
+        "story_id": "co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Co-founder of Jalisco New Generation drug cartel pleads guilty。",
+            "citation_ids": [
+              "bbc-world:bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "bbc-world:bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "bbc-world:bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "bbc-world:bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "bbc-world:bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Co-founder of Jalisco New Generation drug cartel pleads guilty",
+            "url": "https://www.bbc.com/news/articles/c8ejyjnk9pdo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T11:03:40.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group",
+      "title_display": "Nobel Prize Committee condemns Russian move to criminalise rights group",
+      "category": "global-hot",
+      "member_items": [
+        {
+          "id": "aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group",
+          "canonical_url": "https://www.aljazeera.com/news/2026/4/8/nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group?traffic_source=rss",
+          "title_original": "Nobel Prize Committee condemns Russian move to criminalise rights group",
+          "published_at": "2026-04-08T16:23:25.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Memorial was co-winner of 2022 Peace Prize for its work in documenting human rights abuses in Russia.",
+          "entities": [
+            "Nobel Prize Committee",
+            "Russian",
+            "Memorial",
+            "Peace Prize",
+            "Russia"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "global-hot"
+        }
+      ],
+      "rank_score": 10.9,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T16:23:25.000Z",
+          "title": "Nobel Prize Committee condemns Russian move to criminalise rights group",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/8/nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Nobel Prize Committee condemns Russian move to criminalise rights group。",
+      "analysis": {
+        "story_id": "nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Nobel Prize Committee condemns Russian move to criminalise rights group。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Nobel Prize Committee condemns Russian move to criminalise rights group",
+            "url": "https://www.aljazeera.com/news/2026/4/8/nobel-prize-committee-condemns-russian-move-to-criminalise-rights-group?traffic_source=rss",
+            "published_at": "2026-04-08T16:23:25.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "live-barcelona-vs-atletico-madrid-champions-league-quarterfinal",
+      "title_display": "LIVE: Barcelona vs Atletico Madrid – Champions League quarterfinal",
+      "category": "global-hot",
+      "member_items": [
+        {
+          "id": "aljazeera-all-live-barcelona-vs-atletico-madrid-champions-league-quarterfinal",
+          "canonical_url": "https://www.aljazeera.com/sports/liveblog/2026/4/8/live-barcelona-vs-atletico-madrid-champions-league-quarterfinal?traffic_source=rss",
+          "title_original": "LIVE: Barcelona vs Atletico Madrid – Champions League quarterfinal",
+          "published_at": "2026-04-08T16:00:00.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Follow the build-up, analysis and live text commentary of the all-Spanish quarterfinal first leg clash at Camp Nou.",
+          "entities": [
+            "Barcelona",
+            "Atletico Madrid",
+            "Champions League",
+            "Follow",
+            "Spanish",
+            "Camp Nou"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "global-hot"
+        }
+      ],
+      "rank_score": 10.9,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T16:00:00.000Z",
+          "title": "LIVE: Barcelona vs Atletico Madrid – Champions League quarterfinal",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/4/8/live-barcelona-vs-atletico-madrid-champions-league-quarterfinal?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：LIVE: Barcelona vs Atletico Madrid – Champions League quarterfinal。",
+      "analysis": {
+        "story_id": "live-barcelona-vs-atletico-madrid-champions-league-quarterfinal",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：LIVE: Barcelona vs Atletico Madrid – Champions League quarterfinal。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-live-barcelona-vs-atletico-madrid-champions-league-quarterfinal"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-live-barcelona-vs-atletico-madrid-champions-league-quarterfinal"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-live-barcelona-vs-atletico-madrid-champions-league-quarterfinal"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-live-barcelona-vs-atletico-madrid-champions-league-quarterfinal"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-live-barcelona-vs-atletico-madrid-champions-league-quarterfinal",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "LIVE: Barcelona vs Atletico Madrid – Champions League quarterfinal",
+            "url": "https://www.aljazeera.com/sports/liveblog/2026/4/8/live-barcelona-vs-atletico-madrid-champions-league-quarterfinal?traffic_source=rss",
+            "published_at": "2026-04-08T16:00:00.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "did-america-lose-yet-another-war",
+      "title_display": "Did America lose yet another war?",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "aljazeera-all-did-america-lose-yet-another-war",
+          "canonical_url": "https://www.aljazeera.com/opinions/2026/4/8/did-america-lose-yet-another-war?traffic_source=rss",
+          "title_original": "Did America lose yet another war?",
+          "published_at": "2026-04-08T14:57:19.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "The war on Iran has repeated the failures of past US conflicts defined by hubris and ignorance.",
+          "entities": [
+            "Did America",
+            "The",
+            "Iran"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 10.9,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T14:57:19.000Z",
+          "title": "Did America lose yet another war?",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2026/4/8/did-america-lose-yet-another-war?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Did America lose yet another war?。",
+      "analysis": {
+        "story_id": "did-america-lose-yet-another-war",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Did America lose yet another war?。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-did-america-lose-yet-another-war"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-did-america-lose-yet-another-war"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-did-america-lose-yet-another-war"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-did-america-lose-yet-another-war"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-did-america-lose-yet-another-war",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Did America lose yet another war?",
+            "url": "https://www.aljazeera.com/opinions/2026/4/8/did-america-lose-yet-another-war?traffic_source=rss",
+            "published_at": "2026-04-08T14:57:19.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "caf-s-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout",
+      "title_display": "CAF’s Motsepe to visit both Senegal and Morocco amid AFCON fallout",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "aljazeera-all-caf-s-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout",
+          "canonical_url": "https://www.aljazeera.com/sports/2026/4/8/cafs-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout?traffic_source=rss",
+          "title_original": "CAF’s Motsepe to visit both Senegal and Morocco amid AFCON fallout",
+          "published_at": "2026-04-08T14:51:22.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Senegal, who were stripped of the AFCON title, are appealing the decision for the trophy to be awarded to Morocco.",
+          "entities": [
+            "Motsepe",
+            "Senegal",
+            "Morocco"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 10.9,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T14:51:22.000Z",
+          "title": "CAF’s Motsepe to visit both Senegal and Morocco amid AFCON fallout",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/4/8/cafs-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：CAF’s Motsepe to visit both Senegal and Morocco amid AFCON fallout。",
+      "analysis": {
+        "story_id": "caf-s-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：CAF’s Motsepe to visit both Senegal and Morocco amid AFCON fallout。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-caf-s-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-caf-s-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-caf-s-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-caf-s-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-caf-s-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "CAF’s Motsepe to visit both Senegal and Morocco amid AFCON fallout",
+            "url": "https://www.aljazeera.com/sports/2026/4/8/cafs-motsepe-to-visit-both-senegal-and-morocco-amid-afcon-fallout?traffic_source=rss",
+            "published_at": "2026-04-08T14:51:22.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "medvedev-thrashed-by-berrettini-as-racquets-smashed-in-monte-carlo-defeat",
+      "title_display": "Medvedev thrashed by Berrettini as racquets smashed in Monte Carlo defeat",
+      "category": "global-hot",
+      "member_items": [
+        {
+          "id": "aljazeera-all-medvedev-thrashed-by-berrettini-as-racquets-smashed-in-monte-carlo-defeat",
+          "canonical_url": "https://www.aljazeera.com/sports/2026/4/8/medvedev-thrashed-6-0-6-0-by-berrettini-in-monte-carlo-zverev-battles-on?traffic_source=rss",
+          "title_original": "Medvedev thrashed by Berrettini as racquets smashed in Monte Carlo defeat",
+          "published_at": "2026-04-08T14:41:05.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "World Number 10 Daniil Medvedev dumped out by opponent 80 rankings lower in second round at Monte Carlo Masters.",
+          "entities": [
+            "Medvedev",
+            "Berrettini",
+            "Monte Carlo",
+            "World Number",
+            "Daniil Medvedev",
+            "Monte Carlo Masters"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "global-hot"
+        }
+      ],
+      "rank_score": 10.9,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T14:41:05.000Z",
+          "title": "Medvedev thrashed by Berrettini as racquets smashed in Monte Carlo defeat",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/4/8/medvedev-thrashed-6-0-6-0-by-berrettini-in-monte-carlo-zverev-battles-on?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Medvedev thrashed by Berrettini as racquets smashed in Monte Carlo defeat。",
+      "analysis": {
+        "story_id": "medvedev-thrashed-by-berrettini-as-racquets-smashed-in-monte-carlo-defeat",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Medvedev thrashed by Berrettini as racquets smashed in Monte Carlo defeat。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-medvedev-thrashed-by-berrettini-as-racquets-smashed-in-monte-carlo-defeat"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-medvedev-thrashed-by-berrettini-as-racquets-smashed-in-monte-carlo-defeat"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-medvedev-thrashed-by-berrettini-as-racquets-smashed-in-monte-carlo-defeat"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-medvedev-thrashed-by-berrettini-as-racquets-smashed-in-monte-carlo-defeat"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-medvedev-thrashed-by-berrettini-as-racquets-smashed-in-monte-carlo-defeat",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Medvedev thrashed by Berrettini as racquets smashed in Monte Carlo defeat",
+            "url": "https://www.aljazeera.com/sports/2026/4/8/medvedev-thrashed-6-0-6-0-by-berrettini-in-monte-carlo-zverev-battles-on?traffic_source=rss",
+            "published_at": "2026-04-08T14:41:05.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "israeli-closure-of-al-aqsa-selective-discriminatory",
+      "title_display": "Israeli closure of Al-Aqsa ‘selective’, ‘discriminatory’",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "aljazeera-all-israeli-closure-of-al-aqsa-selective-discriminatory",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/israeli-closure-of-al-aqsa-selective?traffic_source=rss",
+          "title_original": "Israeli closure of Al-Aqsa ‘selective’, ‘discriminatory’",
+          "published_at": "2026-04-08T14:06:46.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Al-Aqsa Mosque has been closed to Muslim worshippers for more than a month.",
+          "entities": [
+            "Israeli",
+            "Al",
+            "Aqsa",
+            "Aqsa Mosque",
+            "Muslim"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 10.9,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T14:06:46.000Z",
+          "title": "Israeli closure of Al-Aqsa ‘selective’, ‘discriminatory’",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/israeli-closure-of-al-aqsa-selective?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Israeli closure of Al-Aqsa ‘selective’, ‘discriminatory’。",
+      "analysis": {
+        "story_id": "israeli-closure-of-al-aqsa-selective-discriminatory",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Israeli closure of Al-Aqsa ‘selective’, ‘discriminatory’。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-israeli-closure-of-al-aqsa-selective-discriminatory"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-israeli-closure-of-al-aqsa-selective-discriminatory"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-israeli-closure-of-al-aqsa-selective-discriminatory"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-israeli-closure-of-al-aqsa-selective-discriminatory"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-israeli-closure-of-al-aqsa-selective-discriminatory",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Israeli closure of Al-Aqsa ‘selective’, ‘discriminatory’",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/8/israeli-closure-of-al-aqsa-selective?traffic_source=rss",
+            "published_at": "2026-04-08T14:06:46.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded",
+      "title_display": "‘Stone Age’ to ‘Golden Age’: How the final hours before the truce unfolded",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "aljazeera-all-stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded",
+          "canonical_url": "https://www.aljazeera.com/news/2026/4/8/stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded?traffic_source=rss",
+          "title_original": "‘Stone Age’ to ‘Golden Age’: How the final hours before the truce unfolded",
+          "published_at": "2026-04-08T13:51:04.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Frantic diplomacy collides with &#039;genocidal&#039; threats in lead-up to announcement of two-week ceasefire between US, Iran.",
+          "entities": [
+            "Stone Age",
+            "Golden Age",
+            "How",
+            "Frantic",
+            "Iran"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 10.9,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T13:51:04.000Z",
+          "title": "‘Stone Age’ to ‘Golden Age’: How the final hours before the truce unfolded",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/8/stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：‘Stone Age’ to ‘Golden Age’: How the final hours before the truce unfolded。",
+      "analysis": {
+        "story_id": "stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：‘Stone Age’ to ‘Golden Age’: How the final hours before the truce unfolded。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "‘Stone Age’ to ‘Golden Age’: How the final hours before the truce unfolded",
+            "url": "https://www.aljazeera.com/news/2026/4/8/stone-age-to-golden-age-how-the-final-hours-before-the-truce-unfolded?traffic_source=rss",
+            "published_at": "2026-04-08T13:51:04.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre",
+      "title_display": "Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene",
+      "category": "politics",
+      "member_items": [
+        {
+          "id": "bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre",
+          "canonical_url": "https://www.bbc.com/news/articles/c8r40erdj6mo?at_medium=RSS&at_campaign=rss",
+          "title_original": "Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene",
+          "published_at": "2026-04-08T02:33:45.000Z",
+          "source_id": "bbc-world",
+          "source_name": "BBC World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "He will serve out the rest of Marjorie Taylor Greene's term, which ends in January 2027.",
+          "entities": [
+            "Trump",
+            "Republican Clay Fuller",
+            "Marjorie Taylor Greene",
+            "He",
+            "January"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "politics"
+        }
+      ],
+      "rank_score": 10.3,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "BBC World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T02:33:45.000Z",
+          "title": "Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.com/news/articles/c8r40erdj6mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene。",
+      "analysis": {
+        "story_id": "trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene。",
+            "citation_ids": [
+              "bbc-world:bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "bbc-world:bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "bbc-world:bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "bbc-world:bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "bbc-world:bbc-world-trump-backed-republican-clay-fuller-wins-election-to-replace-marjorie-taylor-gre",
+            "source_id": "bbc-world",
+            "source_name": "BBC World",
+            "title": "Trump-backed Republican Clay Fuller wins election to replace Marjorie Taylor Greene",
+            "url": "https://www.bbc.com/news/articles/c8r40erdj6mo?at_medium=RSS&at_campaign=rss",
+            "published_at": "2026-04-08T02:33:45.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    }
+  ]
+}

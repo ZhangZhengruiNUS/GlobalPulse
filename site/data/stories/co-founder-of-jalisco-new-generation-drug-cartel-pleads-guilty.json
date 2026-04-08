@@ -1,0 +1,94 @@
+{
+  "story_id": "co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty",
+  "title_display": "Co-founder of Jalisco New Generation drug cartel pleads guilty",
+  "category": "global-hot",
+  "member_items": [
+    {
+      "id": "bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty",
+      "canonical_url": "https://www.bbc.com/news/articles/c8ejyjnk9pdo?at_medium=RSS&amp;at_campaign=rss",
+      "title_original": "Co-founder of Jalisco New Generation drug cartel pleads guilty",
+      "published_at": "2026-04-08T11:03:40.000Z",
+      "source_id": "bbc-world",
+      "source_name": "BBC World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "Érick Valencia Salazar was among a group of 29 alleged drug lords extradited to the US from Mexico.",
+      "entities": [
+        "Co",
+        "Jalisco New Generation",
+        "Valencia Salazar",
+        "Mexico"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "global-hot"
+    }
+  ],
+  "rank_score": 11.3,
+  "country_spread": [
+    "GB"
+  ],
+  "source_spread": [
+    "BBC World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-08T11:03:40.000Z",
+      "title": "Co-founder of Jalisco New Generation drug cartel pleads guilty",
+      "source_name": "BBC World",
+      "url": "https://www.bbc.com/news/articles/c8ejyjnk9pdo?at_medium=RSS&amp;at_campaign=rss"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Co-founder of Jalisco New Generation drug cartel pleads guilty。",
+  "analysis": {
+    "story_id": "co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Co-founder of Jalisco New Generation drug cartel pleads guilty。",
+        "citation_ids": [
+          "bbc-world:bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "bbc-world:bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "bbc-world:bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "bbc-world:bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "bbc-world:bbc-world-co-founder-of-jalisco-new-generation-drug-cartel-pleads-guilty",
+        "source_id": "bbc-world",
+        "source_name": "BBC World",
+        "title": "Co-founder of Jalisco New Generation drug cartel pleads guilty",
+        "url": "https://www.bbc.com/news/articles/c8ejyjnk9pdo?at_medium=RSS&amp;at_campaign=rss",
+        "published_at": "2026-04-08T11:03:40.000Z",
+        "country": "GB",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

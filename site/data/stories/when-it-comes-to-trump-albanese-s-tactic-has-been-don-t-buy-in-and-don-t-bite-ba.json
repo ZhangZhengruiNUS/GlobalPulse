@@ -1,0 +1,147 @@
+{
+  "story_id": "when-it-comes-to-trump-albanese-s-tactic-has-been-don-t-buy-in-and-don-t-bite-ba",
+  "title_display": "When it comes to Trump, Albanese’s tactic has been don’t buy-in and don’t bite back. Why has that changed?",
+  "category": "ai-tech",
+  "member_items": [
+    {
+      "id": "guardian-world-when-it-comes-to-trump-albanese-s-tactic-has-been-don-t-buy-in-and-don-t-bite-ba",
+      "canonical_url": "https://www.theguardian.com/australia-news/2026/apr/09/trump-albanese-tactics-changed-foreign-policy",
+      "title_original": "When it comes to Trump, Albanese’s tactic has been don’t buy-in and don’t bite back. Why has that changed?",
+      "published_at": "2026-04-08T15:00:44.000Z",
+      "source_id": "guardian-world",
+      "source_name": "The Guardian World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "&lt;p&gt;The prime minister clearly believed that Trump’s threat of mass bombings of bridges and power plants crossed a new line&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;breaking news email&lt;/a&gt;, &lt;a href=\"https://app.adjust.com/w4u7jx3\"&gt;free app&lt;/a&gt; or &lt;a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Anthony Albanese has adopted a careful and deliberate strategy for dealing with Donald Trump since his return to the White House in early 2025: don’t buy-in, don’t bite back.&lt;/p&gt;&lt;p&gt;The approach is a calculation that there is little to be gained from responding to Trump’s every Truth Social post, lest it distract the government, provoke the president or, heaven forbid, threaten the Aukus pact.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/australia-news/2026/apr/09/trump-albanese-tactics-changed-foreign-policy\"&gt;Continue reading...&lt;/a&gt;",
+      "entities": [
+        "When",
+        "Trump",
+        "Albanese",
+        "Why",
+        "The",
+        "Get",
+        "Anthony Albanese",
+        "Donald Trump"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "ai-tech"
+    },
+    {
+      "id": "npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-apos-s-civilization",
+      "canonical_url": "https://www.npr.org/2026/04/07/nx-s1-5776560/trump-has-backed-down-from-his-threat-to-wipe-out-irans-civilization",
+      "title_original": "Trump has backed down from his threat to wipe out Iran&apos;s civilization",
+      "published_at": "2026-04-08T00:26:11.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "President Trump has backed down from his threat to wipe out Iran&apos;s civilization and bomb its power plants by Tuesday night. Online, he said he agreed to suspend the bombing of Iran for two weeks.",
+      "entities": [
+        "Trump",
+        "Iran",
+        "President Trump",
+        "Tuesday",
+        "Online"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 15.34,
+  "country_spread": [
+    "GB",
+    "US"
+  ],
+  "source_spread": [
+    "The Guardian World",
+    "NPR World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-08T00:26:11.000Z",
+      "title": "Trump has backed down from his threat to wipe out Iran&apos;s civilization",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/07/nx-s1-5776560/trump-has-backed-down-from-his-threat-to-wipe-out-irans-civilization"
+    },
+    {
+      "published_at": "2026-04-08T15:00:44.000Z",
+      "title": "When it comes to Trump, Albanese’s tactic has been don’t buy-in and don’t bite back. Why has that changed?",
+      "source_name": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/apr/09/trump-albanese-tactics-changed-foreign-policy"
+    }
+  ],
+  "summary": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：When it comes to Trump, Albanese’s tactic has been don’t buy-in and don’t bite back. Why has that changed?。",
+  "analysis": {
+    "story_id": "when-it-comes-to-trump-albanese-s-tactic-has-been-don-t-buy-in-and-don-t-bite-ba",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 2 条相关报道，覆盖 2 个媒体来源。主线信息显示：When it comes to Trump, Albanese’s tactic has been don’t buy-in and don’t bite back. Why has that changed?。",
+        "citation_ids": [
+          "guardian-world:guardian-world-when-it-comes-to-trump-albanese-s-tactic-has-been-don-t-buy-in-and-don-t-bite-ba",
+          "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-apos-s-civilization"
+        ]
+      },
+      {
+        "label": "补充信息",
+        "text": "NPR World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+        "citation_ids": [
+          "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-apos-s-civilization"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "跨国覆盖",
+        "text": "本条故事已被 GB、US 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+        "citation_ids": [
+          "guardian-world:guardian-world-when-it-comes-to-trump-albanese-s-tactic-has-been-don-t-buy-in-and-don-t-bite-ba",
+          "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-apos-s-civilization"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "焦点差异",
+        "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+        "citation_ids": [
+          "guardian-world:guardian-world-when-it-comes-to-trump-albanese-s-tactic-has-been-don-t-buy-in-and-don-t-bite-ba",
+          "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-apos-s-civilization"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 2 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "guardian-world:guardian-world-when-it-comes-to-trump-albanese-s-tactic-has-been-don-t-buy-in-and-don-t-bite-ba",
+          "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-apos-s-civilization"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "guardian-world:guardian-world-when-it-comes-to-trump-albanese-s-tactic-has-been-don-t-buy-in-and-don-t-bite-ba",
+        "source_id": "guardian-world",
+        "source_name": "The Guardian World",
+        "title": "When it comes to Trump, Albanese’s tactic has been don’t buy-in and don’t bite back. Why has that changed?",
+        "url": "https://www.theguardian.com/australia-news/2026/apr/09/trump-albanese-tactics-changed-foreign-policy",
+        "published_at": "2026-04-08T15:00:44.000Z",
+        "country": "GB",
+        "language": "en"
+      },
+      {
+        "id": "npr-world:npr-world-trump-has-backed-down-from-his-threat-to-wipe-out-iran-apos-s-civilization",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Trump has backed down from his threat to wipe out Iran&apos;s civilization",
+        "url": "https://www.npr.org/2026/04/07/nx-s1-5776560/trump-has-backed-down-from-his-threat-to-wipe-out-irans-civilization",
+        "published_at": "2026-04-08T00:26:11.000Z",
+        "country": "US",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "cross-border spread"
+}

@@ -1,0 +1,184 @@
+{
+  "story_id": "how-trump-apos-s-threats-to-iran-have-affected-the-global-economy",
+  "title_display": "How Trump&apos;s threats to Iran have affected the global economy",
+  "category": "conflict",
+  "member_items": [
+    {
+      "id": "npr-world-how-trump-apos-s-threats-to-iran-have-affected-the-global-economy",
+      "canonical_url": "https://www.npr.org/2026/04/08/nx-s1-5776648/how-trumps-threats-to-iran-have-affected-the-global-economy",
+      "title_original": "How Trump&apos;s threats to Iran have affected the global economy",
+      "published_at": "2026-04-08T08:45:19.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "NPR&apos;s Leila Fadel speaks with Tomas {TAHM-us} Philipson, a former senior economic adviser in President Trump&apos;s first term, about the impact of the president&apos;s wartime threats on the global economy.",
+      "entities": [
+        "How Trump",
+        "Iran",
+        "Leila Fadel",
+        "Tomas",
+        "Philipson",
+        "President Trump"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "npr-world-congressional-democrats-raise-alarm-over-trump-apos-s-comments-on-iran",
+      "canonical_url": "https://www.npr.org/2026/04/07/g-s1-116722/congressional-democrats-raise-alarm-over-trumps-comments-on-iran",
+      "title_original": "Congressional Democrats raise alarm over Trump&apos;s comments on Iran",
+      "published_at": "2026-04-07T21:01:37.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "Dozens of congressional Democrats raised alarm Tuesday over President Trump&apos;s rhetoric about Iran. Most Republican lawmakers have been silent.",
+      "entities": [
+        "Congressional Democrats",
+        "Trump",
+        "Iran Dozens",
+        "Democrats",
+        "Tuesday",
+        "President Trump",
+        "Iran",
+        "Most Republican"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "npr-world-trump-apos-s-deadline-for-an-iran-deal-looms-and-artemis-ii-crew-begins-the-jour",
+      "canonical_url": "https://www.npr.org/2026/04/07/g-s1-116637/up-first-newsletter-iran-strait-of-hormuz-artemis-two-over-the-counter-abortion-medication",
+      "title_original": "Trump&apos;s deadline for an Iran deal looms. And, Artemis II crew begins the journey home",
+      "published_at": "2026-04-07T10:49:25.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "In a press conference last night, Trump reiterated threats against Iran if the country doesn&apos;t accept a deal by 8:00 p.m. ET tonight. And, the Artemis II crew are on their way back to Earth.",
+      "entities": [
+        "Trump",
+        "Iran",
+        "And",
+        "Artemis",
+        "In",
+        "Earth"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 12.9,
+  "country_spread": [
+    "US"
+  ],
+  "source_spread": [
+    "NPR World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-07T10:49:25.000Z",
+      "title": "Trump&apos;s deadline for an Iran deal looms. And, Artemis II crew begins the journey home",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/07/g-s1-116637/up-first-newsletter-iran-strait-of-hormuz-artemis-two-over-the-counter-abortion-medication"
+    },
+    {
+      "published_at": "2026-04-07T21:01:37.000Z",
+      "title": "Congressional Democrats raise alarm over Trump&apos;s comments on Iran",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/07/g-s1-116722/congressional-democrats-raise-alarm-over-trumps-comments-on-iran"
+    },
+    {
+      "published_at": "2026-04-08T08:45:19.000Z",
+      "title": "How Trump&apos;s threats to Iran have affected the global economy",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/08/nx-s1-5776648/how-trumps-threats-to-iran-have-affected-the-global-economy"
+    }
+  ],
+  "summary": "当前聚合到 3 条相关报道，覆盖 1 个媒体来源。主线信息显示：How Trump&apos;s threats to Iran have affected the global economy。",
+  "analysis": {
+    "story_id": "how-trump-apos-s-threats-to-iran-have-affected-the-global-economy",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 3 条相关报道，覆盖 1 个媒体来源。主线信息显示：How Trump&apos;s threats to Iran have affected the global economy。",
+        "citation_ids": [
+          "npr-world:npr-world-how-trump-apos-s-threats-to-iran-have-affected-the-global-economy",
+          "npr-world:npr-world-congressional-democrats-raise-alarm-over-trump-apos-s-comments-on-iran"
+        ]
+      },
+      {
+        "label": "补充信息",
+        "text": "NPR World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+        "citation_ids": [
+          "npr-world:npr-world-congressional-democrats-raise-alarm-over-trump-apos-s-comments-on-iran"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "npr-world:npr-world-how-trump-apos-s-threats-to-iran-have-affected-the-global-economy",
+          "npr-world:npr-world-congressional-democrats-raise-alarm-over-trump-apos-s-comments-on-iran"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "焦点差异",
+        "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+        "citation_ids": [
+          "npr-world:npr-world-how-trump-apos-s-threats-to-iran-have-affected-the-global-economy",
+          "npr-world:npr-world-congressional-democrats-raise-alarm-over-trump-apos-s-comments-on-iran",
+          "npr-world:npr-world-trump-apos-s-deadline-for-an-iran-deal-looms-and-artemis-ii-crew-begins-the-jour"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 3 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "npr-world:npr-world-how-trump-apos-s-threats-to-iran-have-affected-the-global-economy",
+          "npr-world:npr-world-congressional-democrats-raise-alarm-over-trump-apos-s-comments-on-iran"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "npr-world:npr-world-how-trump-apos-s-threats-to-iran-have-affected-the-global-economy",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "How Trump&apos;s threats to Iran have affected the global economy",
+        "url": "https://www.npr.org/2026/04/08/nx-s1-5776648/how-trumps-threats-to-iran-have-affected-the-global-economy",
+        "published_at": "2026-04-08T08:45:19.000Z",
+        "country": "US",
+        "language": "en"
+      },
+      {
+        "id": "npr-world:npr-world-congressional-democrats-raise-alarm-over-trump-apos-s-comments-on-iran",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Congressional Democrats raise alarm over Trump&apos;s comments on Iran",
+        "url": "https://www.npr.org/2026/04/07/g-s1-116722/congressional-democrats-raise-alarm-over-trumps-comments-on-iran",
+        "published_at": "2026-04-07T21:01:37.000Z",
+        "country": "US",
+        "language": "en"
+      },
+      {
+        "id": "npr-world:npr-world-trump-apos-s-deadline-for-an-iran-deal-looms-and-artemis-ii-crew-begins-the-jour",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Trump&apos;s deadline for an Iran deal looms. And, Artemis II crew begins the journey home",
+        "url": "https://www.npr.org/2026/04/07/g-s1-116637/up-first-newsletter-iran-strait-of-hormuz-artemis-two-over-the-counter-abortion-medication",
+        "published_at": "2026-04-07T10:49:25.000Z",
+        "country": "US",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

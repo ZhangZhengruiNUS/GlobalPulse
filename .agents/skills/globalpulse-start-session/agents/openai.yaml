@@ -1,0 +1,8 @@
+interface:
+  display_name: "GlobalPulse Start Session"
+  short_description: "Load the minimum context needed to continue GlobalPulse work."
+  default_prompt: "Use $globalpulse-start-session to reload the minimum GlobalPulse context before continuing."
+
+policy:
+  allow_implicit_invocation: false
+
