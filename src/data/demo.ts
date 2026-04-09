@@ -1,4 +1,4 @@
-import { getDefaultUiCategories, type NormalizedNewsData } from "../types";
+﻿import { getDefaultUiCategories, type NormalizedNewsData } from "../types";
 
 export const demoNewsData: NormalizedNewsData = {
   generatedAt: "2026-04-08T09:20:00.000Z",
@@ -21,7 +21,7 @@ export const demoNewsData: NormalizedNewsData = {
       "ai-tech": 1,
       "climate-energy": 0
     },
-    warnings: ["当前为内置预览数据，静态产物生成后会自动切换。"],
+    warnings: ["当前为内置演示数据；生成最新静态产物后会自动切换。"],
     output_paths: {
       latest: "site/data/latest.json",
       run: "site/data/runs/demo-run.json",
@@ -47,7 +47,7 @@ export const demoNewsData: NormalizedNewsData = {
       "ai-tech": 1,
       "climate-energy": 0
     },
-    warnings: ["当前为内置预览数据，静态产物生成后会自动切换。"],
+    warnings: ["当前为内置演示数据；生成最新静态产物后会自动切换。"],
     output_paths: {
       latest: "site/data/latest.json",
       run: "site/data/runs/demo-run.json",
@@ -99,7 +99,7 @@ export const demoNewsData: NormalizedNewsData = {
   stories: [
     {
       story_id: "gaza-talks-demo",
-      title_display: "加沙停火谈判进入关键窗口，多国斡旋同步加速",
+      title_display: "加沙停火谈判进入关键窗口，多国调停同步升温",
       category: "conflict",
       rank_score: 93.4,
       member_items: [
@@ -148,34 +148,34 @@ export const demoNewsData: NormalizedNewsData = {
           url: "https://example.com/gaza-1"
         }
       ],
-      summary: "当前聚合的媒体样本显示，停火方案仍围绕执行顺序和安全保证展开，但跨国斡旋密度明显上升。",
+      summary: "多家国际媒体同步跟进停火谈判进展，当前焦点集中在执行顺序、安全担保和调停方后续动作。",
       analysis: {
         story_id: "gaza-talks-demo",
         summary_facts: [
           {
-            label: "发生了什么",
-            text: "加沙停火谈判仍未敲定，但美国、卡塔尔、埃及等调停方正在推动新的阶段性安排。",
+            label: "事实摘要",
+            text: "加沙停火谈判仍在推进中，美国、卡塔尔和埃及相关斡旋活动明显升温，但协议细节尚未落定。",
             citation_ids: ["bbc-world:bbc-1", "npr-world:npr-1"]
           }
         ],
         perspective_comparison: [
           {
-            label: "不同报道角度",
-            text: "英美媒体都强调谈判仍卡在执行顺序与担保设计上，但对突破前景的表述谨慎程度略有差异。",
+            label: "视角对照",
+            text: "英美媒体都把重点放在谈判是否能从原则沟通转向执行安排，但对突破前景的措辞谨慎程度略有差异。",
             citation_ids: ["bbc-world:bbc-1", "npr-world:npr-1"]
           }
         ],
         uncertainty_points: [
           {
-            label: "待核实点",
-            text: "当前样本尚不足以确认协议文本是否已经进入最终敲定阶段，后续需继续跟踪官方表态。",
+            label: "待确认点",
+            text: "现有样本仍不足以确认最终文本是否已进入敲定阶段，后续需要继续跟踪官方表态和地面执行安排。",
             citation_ids: ["bbc-world:bbc-1"]
           }
         ],
         public_reaction: [
           {
-            label: "公众关注信号",
-            text: "本轮尚未接入社交平台数据，但从跨国媒体密集跟进看，该话题仍处于高关注状态。",
+            label: "关注信号",
+            text: "虽然当前未接入社交平台数据，但跨国媒体持续密集跟进，说明该议题仍处于高关注状态。",
             citation_ids: ["bbc-world:bbc-1", "npr-world:npr-1"]
           }
         ],
@@ -219,13 +219,13 @@ export const demoNewsData: NormalizedNewsData = {
           source_name: "The Guardian World",
           country: "GB",
           language: "en",
-          snippet: "Executives say energy access and advanced packaging are emerging as the next bottlenecks.",
+          snippet: "Energy access and advanced packaging are emerging as the next bottlenecks.",
           entities: ["Chipmakers", "AI"],
           fetch_method: "rss",
           category_hint: "ai-tech"
         }
       ],
-      country_spread: ["GB", "US", "TW", "KR"],
+      country_spread: ["GB", "US", "TW"],
       source_spread: ["The Guardian World"],
       timeline: [
         {
@@ -235,34 +235,34 @@ export const demoNewsData: NormalizedNewsData = {
           url: "https://example.com/chips-1"
         }
       ],
-      summary: "AI 算力扩张的约束条件正从芯片本体延伸到电力、封装和产业人才，故事已从技术新闻转向系统性供给问题。",
+      summary: "AI 需求继续推高算力产业链压力，电力、人才和先进封装正在成为新的约束点。",
       analysis: {
         story_id: "ai-chip-demo",
         summary_facts: [
           {
-            label: "发生了什么",
-            text: "随着 AI 需求继续加速，芯片产业链的瓶颈已经从芯片设计延伸到电力、先进封装与人才供给。",
+            label: "事实摘要",
+            text: "芯片企业正围绕电力接入、先进封装和人才储备重新配置产能，以应对 AI 需求的持续抬升。",
             citation_ids: ["guardian-world:guardian-1"]
           }
         ],
         perspective_comparison: [
           {
-            label: "报道重点",
-            text: "当前样本更偏产业与资源视角，后续可继续补充亚洲供应链媒体与财务媒体的对照报道。",
+            label: "视角对照",
+            text: "当前样本更偏产业链视角，强调制造与资源约束，后续可继续补充资本市场和政策层面的来源。",
             citation_ids: ["guardian-world:guardian-1"]
           }
         ],
         uncertainty_points: [
           {
-            label: "待核实点",
-            text: "不同地区的产能缓解时间表尚不一致，需要继续观察资本开支与政策支持节奏。",
+            label: "待确认点",
+            text: "现阶段还难以判断这些瓶颈会在多大程度上影响 AI 基础设施扩张节奏，需要结合更多季度数据验证。",
             citation_ids: ["guardian-world:guardian-1"]
           }
         ],
         public_reaction: [
           {
-            label: "公众关注信号",
-            text: "尽管尚未接入开发者社区与社交平台评论，媒体跟进已表明该话题正从行业议题外溢到市场议题。",
+            label: "关注信号",
+            text: "该话题仍处于行业高关注区间，但目前可见信号主要来自媒体和产业观察，尚未接入社交反馈。",
             citation_ids: ["guardian-world:guardian-1"]
           }
         ],
@@ -279,19 +279,19 @@ export const demoNewsData: NormalizedNewsData = {
           }
         ]
       },
-      top_signal: "supply-chain stress"
+      top_signal: "single-system coverage"
     },
     {
-      story_id: "tariff-demo",
-      title_display: "欧洲评估美国新贸易提案，关税与供应链暴露同步升温",
+      story_id: "tariff-response-demo",
+      title_display: "欧洲评估美国新贸易提案，关税反制预期升温",
       category: "economy",
-      rank_score: 82.8,
+      rank_score: 82.6,
       member_items: [
         {
           id: "gdelt-1",
-          canonical_url: "https://example.com/tariff-1",
+          canonical_url: "https://example.com/tariffs-1",
           title_original: "European officials debate tariff responses after a new US trade proposal",
-          published_at: "2026-04-08T06:50:00.000Z",
+          published_at: "2026-04-08T06:40:00.000Z",
           source_id: "gdelt-global",
           source_name: "GDELT DOC 2.0",
           country: "INTL",
@@ -302,44 +302,44 @@ export const demoNewsData: NormalizedNewsData = {
           category_hint: "economy"
         }
       ],
-      country_spread: ["INTL", "US", "DE", "FR"],
+      country_spread: ["INTL", "US", "EU"],
       source_spread: ["GDELT DOC 2.0"],
       timeline: [
         {
-          published_at: "2026-04-08T06:50:00.000Z",
+          published_at: "2026-04-08T06:40:00.000Z",
           title: "European officials debate tariff responses after a new US trade proposal",
           source_name: "GDELT DOC 2.0",
-          url: "https://example.com/tariff-1"
+          url: "https://example.com/tariffs-1"
         }
       ],
-      summary: "关税议题重新成为跨大西洋经济新闻的核心变量，企业与政府都在重新评估供应链暴露与反制空间。",
+      summary: "欧洲多国正在重新评估供应链暴露和关税回应方案，贸易议题重新升至跨区域关注焦点。",
       analysis: {
-        story_id: "tariff-demo",
+        story_id: "tariff-response-demo",
         summary_facts: [
           {
-            label: "发生了什么",
-            text: "欧洲贸易部门正在评估美国新贸易提案可能带来的成本传导与反制方案。",
+            label: "事实摘要",
+            text: "新的美国贸易提案正在推动欧洲评估反制与缓冲方案，政策影响可能外溢至更广泛的供应链议题。",
             citation_ids: ["gdelt-global:gdelt-1"]
           }
         ],
         perspective_comparison: [
           {
-            label: "不同国家视角",
-            text: "该议题天然会出现产业保护、通胀压力与外交协商三条叙事线，后续应补充更多欧洲本地媒体样本。",
+            label: "视角对照",
+            text: "当前样本更像发现层信号，先反映话题扩散，再为后续补充官方与主流媒体来源提供线索。",
             citation_ids: ["gdelt-global:gdelt-1"]
           }
         ],
         uncertainty_points: [
           {
-            label: "待核实点",
-            text: "目前尚不清楚具体执行范围与时间表，因此市场影响仍以预期交易为主。",
+            label: "待确认点",
+            text: "需要继续确认各国财政、贸易和产业部门的正式表态，判断政策影响是否会从预期演变为实质行动。",
             citation_ids: ["gdelt-global:gdelt-1"]
           }
         ],
         public_reaction: [
           {
-            label: "公众关注信号",
-            text: "尚未启用社交平台信号层，但从多国媒体对关税与供应链风险的快速响应看，议题热度仍在抬升。",
+            label: "关注信号",
+            text: "这类贸易政策议题往往先在专业媒体和政策圈升温，是否扩散为大众关注仍取决于后续具体措施。",
             citation_ids: ["gdelt-global:gdelt-1"]
           }
         ],
@@ -349,20 +349,20 @@ export const demoNewsData: NormalizedNewsData = {
             source_id: "gdelt-global",
             source_name: "GDELT DOC 2.0",
             title: "European officials debate tariff responses after a new US trade proposal",
-            url: "https://example.com/tariff-1",
-            published_at: "2026-04-08T06:50:00.000Z",
+            url: "https://example.com/tariffs-1",
+            published_at: "2026-04-08T06:40:00.000Z",
             country: "INTL",
             language: "multi"
           }
         ]
       },
-      top_signal: "trade-policy repricing"
+      top_signal: "cross-border spread"
     }
   ],
   summary: {
     totalStories: 3,
-    totalSources: 3,
-    totalCountries: 9,
+    totalSources: 4,
+    totalCountries: 8,
     refreshedAt: "2026-04-08T09:20:00.000Z"
   },
   isPreview: true

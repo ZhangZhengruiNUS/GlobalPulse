@@ -1,4 +1,4 @@
-import { buildBasePath } from "../../shared/helpers";
+﻿import { buildBasePath } from "../../shared/helpers";
 import type {
   CategoryId,
   Citation,
@@ -171,11 +171,7 @@ function ensureCategories(value: LoosePayload["categories"]): UiCategory[] {
     if (!item.id || !(item.id in UI_CATEGORY_META)) {
       continue;
     }
-    categories.push({
-      id: item.id as CategoryId,
-      label: item.label ?? UI_CATEGORY_META[item.id as CategoryId].label,
-      description: item.description ?? UI_CATEGORY_META[item.id as CategoryId].description
-    });
+    categories.push(UI_CATEGORY_META[item.id as CategoryId]);
   }
 
   return categories.length ? categories : getDefaultUiCategories();
@@ -191,6 +187,27 @@ function inferTotalCountries(stories: StoryCluster[]): number {
     }
   }
   return countries.size;
+}
+
+function inferTotalSources(
+  stories: StoryCluster[],
+  sources: SourceRegistryItem[],
+  run: RunManifest | null
+): number {
+  if (sources.length) {
+    return sources.length;
+  }
+  if (run) {
+    return Object.keys(run.source_counts).length;
+  }
+
+  const sourceNames = new Set<string>();
+  for (const story of stories) {
+    for (const item of story.member_items) {
+      sourceNames.add(item.source_id);
+    }
+  }
+  return sourceNames.size;
 }
 
 export async function loadLatestNews(): Promise<NormalizedNewsData> {
@@ -234,7 +251,7 @@ export async function loadLatestNews(): Promise<NormalizedNewsData> {
       categories,
       summary: {
         totalStories: stories.length,
-        totalSources: sources.length,
+        totalSources: inferTotalSources(stories, sources, run),
         totalCountries: inferTotalCountries(stories),
         refreshedAt: generatedAt
       },

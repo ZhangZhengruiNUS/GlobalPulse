@@ -1,5 +1,14 @@
 # Project Log
 
+## 2026-04-09
+- Initialized the local repo, created the public GitHub repository, fixed the Pages base path, and pushed `main` so the GitHub Pages deployment path is live.
+- Improved pipeline resilience by adding GDELT retry handling and a light category-diversity rebalance in ranking; verified with tests and build.
+- Reworked the frontend repeatedly from the original hero-led layout into a utility-first newsroom workspace.
+- Fixed Chinese UI copy in `src/` and added frontend fallback generation so corrupted summary/analysis text in static datasets does not render as mojibake.
+- Landed the current interaction model: desktop uses a left rail list + right detail reading pane, while compact layouts open story detail in a full-screen overlay.
+- Added a dedicated skill path for refreshing latest news-and-analysis data and removed the in-page refresh button so data generation stays in the manual Codex workflow for now.
+- The current open task is not the core workflow anymore; it is the final layer of visual refinement for the left story rail and the right reading surface.
+
 ## 2026-04-08
 - Created the first project memory layer for GlobalPulse.
 - Added skill scaffolding for session start, news-cycle execution, and session close.

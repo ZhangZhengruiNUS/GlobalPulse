@@ -1,10 +1,20 @@
-import { startTransition, useDeferredValue, useEffect, useMemo, useState } from "react";
+﻿import { startTransition, useEffect, useMemo, useState } from "react";
 import { useAnalyticsAdapter, useFilteredStories, useLatestNews, useRegionSummary } from "./data/hooks";
-import { UI_CATEGORY_META, type CategoryId, type Citation, type StoryAnalysisBlock, type StoryCluster, type UiCategory } from "./types";
+import { getReadableStory, getStorySignalLabel } from "./presentation";
+import {
+  UI_CATEGORY_META,
+  type CategoryId,
+  type Citation,
+  type StoryAnalysisBlock,
+  type StoryCluster,
+  type UiCategory
+} from "./types";
+
+const COMPACT_LAYOUT_QUERY = "(max-width: 1180px)";
 
 function formatDate(value?: string) {
   if (!value) {
-    return "待生成";
+    return "待更新";
   }
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) {
@@ -23,206 +33,240 @@ function getCategoryLabel(categoryId: string) {
   return categoryId in UI_CATEGORY_META ? UI_CATEGORY_META[categoryId as CategoryId].label : categoryId;
 }
 
-function Brand({
+function getDatasetLabel(status: "idle" | "loading" | "success" | "error", preview: boolean) {
+  if (status === "loading") {
+    return "更新中";
+  }
+  if (status === "error") {
+    return "加载异常";
+  }
+  return preview ? "演示样本" : "正式数据";
+}
+
+function getRunModeLabel(triggerMode?: string) {
+  if (triggerMode === "scheduled") {
+    return "定时运行";
+  }
+  if (triggerMode === "github-actions-manual") {
+    return "Actions 手动触发";
+  }
+  return "本地手动触发";
+}
+
+function getSourceCoverage(story: StoryCluster) {
+  return `${story.source_spread.length} 家来源 / ${story.country_spread.length} 个地区`;
+}
+
+function getSourcePreview(story: StoryCluster) {
+  const names = story.source_spread.slice(0, 3);
+  if (!names.length) {
+    return "来源待补充";
+  }
+  const suffix = story.source_spread.length > names.length ? ` +${story.source_spread.length - names.length}` : "";
+  return `${names.join(" / ")}${suffix}`;
+}
+
+function useCompactLayout() {
+  const [isCompactLayout, setIsCompactLayout] = useState(() => {
+    if (typeof window === "undefined") {
+      return false;
+    }
+    return window.matchMedia(COMPACT_LAYOUT_QUERY).matches;
+  });
+
+  useEffect(() => {
+    if (typeof window === "undefined") {
+      return;
+    }
+
+    const media = window.matchMedia(COMPACT_LAYOUT_QUERY);
+    const update = (event: MediaQueryListEvent) => {
+      setIsCompactLayout(event.matches);
+    };
+
+    setIsCompactLayout(media.matches);
+    media.addEventListener("change", update);
+    return () => media.removeEventListener("change", update);
+  }, []);
+
+  return isCompactLayout;
+}
+
+function SummaryRow({
+  status,
+  preview,
   stories,
   countries,
-  analyticsEnabled
-}: {
-  stories: number;
-  countries: number;
-  analyticsEnabled: boolean;
-}) {
-  return (
-    <header className="topbar">
-      <div className="brand-lockup">
-        <span className="brand-mark" aria-hidden="true">
-          GP
-        </span>
-        <div>
-          <p className="eyebrow">Global newsroom intelligence</p>
-          <h1>GlobalPulse</h1>
-        </div>
-      </div>
-      <div className="topbar-meta">
-        <span>{stories} 条故事</span>
-        <span>{countries} 个国家</span>
-        <span className={analyticsEnabled ? "pill pill-live" : "pill"}>
-          {analyticsEnabled ? "地区统计已接入" : "地区统计待接入"}
-        </span>
-      </div>
-    </header>
-  );
-}
-
-function Hero({ refreshedAt, preview }: { refreshedAt?: string; preview: boolean }) {
-  return (
-    <section className="hero">
-      <div className="hero-copy">
-        <p className="eyebrow">国际新闻情报台</p>
-        <h2>看故事脉冲，不看单点噪声。</h2>
-        <p>
-          GlobalPulse 把国际新闻拆成「事件」「来源」「观点」三个层次，先聚合同一故事，再标出不同国家媒体怎么报、哪里有分歧、当前热度凭什么排在前面。
-        </p>
-      </div>
-      <div className="hero-grid" aria-hidden="true">
-        <div className="hero-stat">
-          <span>当前模式</span>
-          <strong>{preview ? "预览样例" : "已发布产物"}</strong>
-        </div>
-        <div className="hero-stat">
-          <span>最近刷新</span>
-          <strong>{formatDate(refreshedAt)}</strong>
-        </div>
-        <div className="hero-stat wide">
-          <span>编辑规则</span>
-          <strong>一条事件，多源交叉；事实层和观点层分开展示。</strong>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function StatusBanner({
-  status,
-  error,
-  runId,
-  runAt,
-  onRefresh
+  sources,
+  refreshedAt,
+  runMode,
+  runId
 }: {
   status: "idle" | "loading" | "success" | "error";
-  error: string | null;
+  preview: boolean;
+  stories: number;
+  countries: number;
+  sources: number;
+  refreshedAt?: string;
+  runMode?: string;
   runId?: string;
-  runAt?: string;
-  onRefresh: () => void;
 }) {
-  const title = status === "loading" ? "正在刷新新闻公报" : "当前公报可用";
+  const datasetLabel = getDatasetLabel(status, preview);
+  const datasetTone =
+    status === "error" ? "summary-pill danger" : status === "loading" ? "summary-pill neutral" : "summary-pill";
 
   return (
-    <section className="status-banner">
-      <div className="status-copy">
-        <p className="eyebrow">运行状态</p>
-        <h2>{title}</h2>
-        <p>{error ?? "当前静态站已加载最新故事、引用与排序结果。"}</p>
-      </div>
-      <div className="status-actions">
-        <button type="button" className="refresh-button" onClick={onRefresh}>
-          刷新公报
-        </button>
-        <div className="status-rail">
-          <span>{runId || "未生成 run id"}</span>
-          <span>{runAt ? formatDate(runAt) : "未写入时间戳"}</span>
-        </div>
-      </div>
-    </section>
+    <div className="summary-row" aria-label="运行概览">
+      <span className={datasetTone}>{datasetLabel}</span>
+      <span>{stories} 条故事</span>
+      <span>{countries} 个地区</span>
+      <span>{sources} 家来源</span>
+      <span>最新运行 {formatDate(refreshedAt)}</span>
+      <span>{runMode || "运行信息待补充"}</span>
+      <span>{runId ? `Run ID ${runId}` : "Run ID 未提供"}</span>
+    </div>
   );
 }
 
-function CategoryNav({
+function BrandHeader({
   categories,
-  selected,
-  onSelect
+  selectedCategory,
+  onSelectCategory,
+  stories,
+  countries,
+  sources,
+  refreshedAt,
+  runId,
+  runMode,
+  status,
+  preview
 }: {
   categories: UiCategory[];
-  selected: string;
-  onSelect: (value: string) => void;
+  selectedCategory: string;
+  onSelectCategory: (category: string) => void;
+  stories: number;
+  countries: number;
+  sources: number;
+  refreshedAt?: string;
+  runId?: string;
+  runMode?: string;
+  status: "idle" | "loading" | "success" | "error";
+  preview: boolean;
 }) {
   return (
-    <nav className="category-nav" aria-label="新闻分类">
-      {categories.map((item) => (
-        <button
-          key={item.id}
-          type="button"
-          className={item.id === selected ? "category-tab active" : "category-tab"}
-          onClick={() => onSelect(item.id)}
-          title={item.description}
-        >
-          {getCategoryLabel(item.id)}
-        </button>
-      ))}
-    </nav>
-  );
-}
-
-function RegionPanel({ enabled, regions }: { enabled: boolean; regions: Array<{ region: string; visits: number }> }) {
-  return (
-    <section className="region-panel">
-      <div className="section-head compact">
-        <div>
-          <p className="eyebrow">访问地区</p>
-          <h2>区域信号</h2>
+    <header className="top-shell">
+      <div className="top-shell-main">
+        <div className="brand-copy compact">
+          <p className="kicker">Global News Desk</p>
+          <h1>GlobalPulse</h1>
+          <p className="brand-note">围绕同一故事组织来源、分析与时间线，让阅读与比较发生在同一工作区里。</p>
         </div>
-        <p className="section-note">{enabled ? "来自轻量统计适配器" : "未配置后端，自动降级为占位态。"}</p>
+        <div className="masthead-note">
+          <span>Editor View</span>
+          <p>按故事聚合，按来源核对，按时间线持续跟进。</p>
+        </div>
       </div>
-      {enabled && regions.length ? (
-        <ul className="region-list">
-          {regions.slice(0, 5).map((item) => (
-            <li key={item.region}>
-              <span>{item.region}</span>
-              <strong>{item.visits}</strong>
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <div className="empty-inline">
-          <strong>地区统计尚未启用</strong>
-          <p>配置 `VITE_GLOBALPULSE_ANALYTICS_ENDPOINT` 后，这里会展示国家 / 地区级访问分布。</p>
-        </div>
-      )}
-    </section>
+
+      <SummaryRow
+        status={status}
+        preview={preview}
+        stories={stories}
+        countries={countries}
+        sources={sources}
+        refreshedAt={refreshedAt}
+        runMode={runMode}
+        runId={runId}
+      />
+
+      <div className="segmented-nav" role="tablist" aria-label="新闻分类">
+        {categories.map((item) => (
+          <button
+            key={item.id}
+            type="button"
+            className={item.id === selectedCategory ? "segment-button active" : "segment-button"}
+            onClick={() => onSelectCategory(item.id)}
+            title={item.description}
+          >
+            {item.label}
+          </button>
+        ))}
+      </div>
+    </header>
   );
 }
 
 function StoryList({
   stories,
   selectedId,
-  onSelect
+  onSelect,
+  compactMode,
+  selectedCategory
 }: {
   stories: StoryCluster[];
   selectedId: string | null;
   onSelect: (story: StoryCluster) => void;
+  compactMode: boolean;
+  selectedCategory: string;
 }) {
+  const activeCategory = UI_CATEGORY_META[selectedCategory as CategoryId];
+
   return (
-    <section className="story-feed" aria-label="故事列表">
-      <div className="section-head">
+    <section className="story-pane">
+      <div className="section-head story-pane-head">
         <div>
-          <p className="eyebrow">排序结果</p>
-          <h2>最新故事</h2>
+          <p className="kicker">Story Rail</p>
+          <h2>持续跟进中的国际议题</h2>
+          <p className="section-note">{activeCategory?.description ?? "当前分类下的故事目录与更新线索。"}</p>
         </div>
-        <p className="section-note">按多源、跨国、时效、影响面综合排序。</p>
+        <div className="section-head-meta">
+          <span>{stories.length} 条结果</span>
+          <span>{compactMode ? "点击后进入详情层" : "点击后右侧同步更新"}</span>
+        </div>
       </div>
-      <div className="story-list">
-        {stories.length ? (
-          stories.map((story) => {
-            const selected = story.story_id === selectedId;
-            return (
-              <button
-                key={story.story_id}
-                type="button"
-                className={selected ? "story-row active" : "story-row"}
-                onClick={() => onSelect(story)}
-              >
-                <div className="story-row-top">
-                  <span className="story-category">{getCategoryLabel(story.category)}</span>
-                  <span className="story-score">{Math.round(story.rank_score)}</span>
-                </div>
-                <h3>{story.title_display}</h3>
-                <p>{story.summary}</p>
-                <div className="story-row-meta">
-                  <span>{story.source_spread.length} 个来源</span>
-                  <span>{story.country_spread.length} 个国家</span>
-                  <span>{story.member_items.length} 条报道</span>
-                </div>
-              </button>
-            );
-          })
-        ) : (
-          <div className="empty-panel">
-            <p className="eyebrow">暂无故事</p>
-            <h2>站点已就绪，数据待发布</h2>
-            <p>执行 `npm run data:seed` 或 `npm run news:cycle` 后，这里会自动显示生成的静态产物。</p>
+
+      {stories.length ? (
+        <div className="story-list-scroll">
+          <div className="story-list">
+            {stories.map((story, index) => {
+              const selected = story.story_id === selectedId;
+              return (
+                <button
+                  key={story.story_id}
+                  type="button"
+                  className={selected ? "story-row active" : "story-row"}
+                  onClick={() => onSelect(story)}
+                  aria-pressed={selected}
+                >
+                  <div className="story-row-top">
+                    <div className="story-row-kicker">
+                      <span className="story-rank">{String(index + 1).padStart(2, "0")}</span>
+                      <span className="story-rule" aria-hidden="true" />
+                    </div>
+                    <span className="story-tag">{getCategoryLabel(story.category)}</span>
+                  </div>
+                  <h3>{story.title_display}</h3>
+                  <p>{story.summary}</p>
+                  <div className="story-source-line">
+                    <span>来源</span>
+                    <strong>{getSourcePreview(story)}</strong>
+                  </div>
+                  <div className="story-row-meta">
+                    <span>{getStorySignalLabel(story)}</span>
+                    <span>{getSourceCoverage(story)}</span>
+                    <span>{formatDate(story.timeline[story.timeline.length - 1]?.published_at)}</span>
+                    {compactMode ? <span className="story-action-hint">点击查看详情</span> : null}
+                  </div>
+                </button>
+              );
+            })}
           </div>
-        )}
-      </div>
+        </div>
+      ) : (
+        <div className="empty-state-panel inner detail-surface muted">
+          <h3>当前没有可展示结果</h3>
+          <p>可以切换分类，或者等待新一轮数据生成后再查看。</p>
+        </div>
+      )}
     </section>
   );
 }
@@ -243,7 +287,10 @@ function AnalysisSection({
 }) {
   return (
     <section className="detail-section">
-      <h3>{title}</h3>
+      <div className="section-heading-row">
+        <p className="section-label">{title}</p>
+        <h3>{title}</h3>
+      </div>
       {blocks.length ? (
         <ul className="analysis-list">
           {blocks.map((block) => {
@@ -266,72 +313,124 @@ function AnalysisSection({
           })}
         </ul>
       ) : (
-        <p className="detail-placeholder">本区块暂无内容。</p>
+        <p className="detail-placeholder">当前没有可展示的分析块。</p>
       )}
     </section>
   );
 }
 
-function StoryDetail({ story }: { story: StoryCluster | null }) {
+function RegionInsights({ regions }: { regions: Array<{ region: string; visits: number }> }) {
+  if (!regions.length) {
+    return null;
+  }
+
+  return (
+    <section className="detail-section">
+      <div className="section-heading-row">
+        <p className="section-label">Audience</p>
+        <h3>地区访问</h3>
+      </div>
+      <ul className="region-list compact">
+        {regions.slice(0, 5).map((item) => (
+          <li key={item.region}>
+            <span>{item.region}</span>
+            <strong>{item.visits}</strong>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function StoryDetailContent({ story, regions }: { story: StoryCluster | null; regions: Array<{ region: string; visits: number }> }) {
   if (!story) {
     return (
-      <aside className="story-detail empty-panel">
-        <p className="eyebrow">已选故事</p>
-        <h2>尚未选中故事</h2>
-        <p>从左侧列表选择一条故事后，这里会展示事实摘要、对照观点、时间线与原始来源。</p>
-      </aside>
+      <div className="empty-state-panel inner detail-placeholder-panel detail-surface muted">
+        <h2>选择一条故事开始查看</h2>
+        <p>详情区会固定展示事实摘要、时间线和来源引用，方便和左侧列表连续对照阅读。</p>
+      </div>
     );
   }
 
   const analysis = story.analysis;
 
   return (
-    <aside className="story-detail">
+    <div className="detail-content">
       <div className="detail-head">
         <div>
-          <p className="eyebrow">{getCategoryLabel(story.category)}</p>
+          <p className="kicker">Selected Story</p>
           <h2>{story.title_display}</h2>
         </div>
         <div className="detail-score">
-          <span>rank</span>
+          <span>综合分</span>
           <strong>{Math.round(story.rank_score)}</strong>
         </div>
       </div>
+
+      <div className="detail-meta-line">
+        <span>{getCategoryLabel(story.category)}</span>
+        <span>{getStorySignalLabel(story)}</span>
+        <span>{getSourceCoverage(story)}</span>
+      </div>
+
       <p className="detail-summary">{story.summary}</p>
-      <dl className="detail-metrics">
-        <div>
-          <dt>来源</dt>
-          <dd>{story.source_spread.length}</dd>
+
+      <div className="detail-intro-grid">
+        <dl className="detail-metrics">
+          <div>
+            <dt>来源</dt>
+            <dd>{story.source_spread.length}</dd>
+          </div>
+          <div>
+            <dt>地区</dt>
+            <dd>{story.country_spread.length}</dd>
+          </div>
+          <div>
+            <dt>报道</dt>
+            <dd>{story.member_items.length}</dd>
+          </div>
+        </dl>
+        <div className="detail-brief">
+          <p className="section-label">Desk Note</p>
+          <p>这条故事目前主要由 {getSourcePreview(story)} 等来源持续推进，适合结合时间线与引用做横向比对。</p>
         </div>
-        <div>
-          <dt>国家</dt>
-          <dd>{story.country_spread.length}</dd>
+      </div>
+
+      <section className="detail-section detail-section-first">
+        <div className="section-heading-row">
+          <p className="section-label">Snapshot</p>
+          <h3>阅读摘要</h3>
         </div>
-        <div>
-          <dt>报道</dt>
-          <dd>{story.member_items.length}</dd>
-        </div>
-      </dl>
-      <AnalysisSection title="发生了什么" blocks={analysis.summary_facts} citations={analysis.citations} />
-      <AnalysisSection title="谁在怎么报道" blocks={analysis.perspective_comparison} citations={analysis.citations} />
-      <AnalysisSection title="争议点 / 不确定点" blocks={analysis.uncertainty_points} citations={analysis.citations} />
-      <AnalysisSection title="公众反应" blocks={analysis.public_reaction} citations={analysis.citations} />
+        <p className="detail-reading-note">先读事实摘要，再对照视角差异与待确认点，最后回到时间线和来源引用核查细节。</p>
+      </section>
+
+      <AnalysisSection title="事实摘要" blocks={analysis.summary_facts} citations={analysis.citations} />
+      <AnalysisSection title="视角对照" blocks={analysis.perspective_comparison} citations={analysis.citations} />
+      <AnalysisSection title="待确认点" blocks={analysis.uncertainty_points} citations={analysis.citations} />
+      <AnalysisSection title="关注信号" blocks={analysis.public_reaction} citations={analysis.citations} />
+
       <section className="detail-section">
-        <h3>时间线</h3>
+        <div className="section-heading-row">
+          <p className="section-label">Timeline</p>
+          <h3>时间线</h3>
+        </div>
         <ul className="timeline-list">
           {story.timeline.map((item) => (
             <li key={`${item.url}-${item.published_at}`}>
               <span>{formatDate(item.published_at)}</span>
               <a href={item.url} target="_blank" rel="noreferrer">
-                {item.title}
-              </a>
+                {item.title}</a>
               <strong>{item.source_name}</strong>
             </li>
           ))}
         </ul>
       </section>
+
       <section className="detail-section">
-        <h3>原始来源</h3>
+        <div className="section-heading-row">
+          <p className="section-label">Sources</p>
+          <h3>来源引用</h3>
+        </div>
         <ul className="citation-list">
           {analysis.citations.map((citation) => (
             <li key={citation.id}>
@@ -339,37 +438,108 @@ function StoryDetail({ story }: { story: StoryCluster | null }) {
                 {citation.source_name}
               </a>
               <span>{citation.title}</span>
-              <p>
-                {[citation.country, citation.language, formatDate(citation.published_at)].filter(Boolean).join(" · ")}
-              </p>
+              <p>{[citation.country, citation.language, formatDate(citation.published_at)].filter(Boolean).join(" · ")}</p>
             </li>
           ))}
         </ul>
       </section>
+
+      <RegionInsights regions={regions} />
+    </div>
+  );
+}
+
+function DesktopDetailPane({ story, regions }: { story: StoryCluster | null; regions: Array<{ region: string; visits: number }> }) {
+  return (
+    <aside className="detail-pane">
+      <StoryDetailContent story={story} regions={regions} />
     </aside>
   );
 }
 
+function MobileDetailDialog({
+  open,
+  story,
+  regions,
+  onClose
+}: {
+  open: boolean;
+  story: StoryCluster | null;
+  regions: Array<{ region: string; visits: number }>;
+  onClose: () => void;
+}) {
+  if (!open || !story) {
+    return null;
+  }
+
+  return (
+    <div className="detail-dialog-backdrop" role="presentation" onClick={onClose}>
+      <div className="detail-dialog" role="dialog" aria-modal="true" aria-label="故事详情" onClick={(event) => event.stopPropagation()}>
+        <div className="detail-dialog-toolbar">
+          <span>故事详情</span>
+          <button type="button" className="dialog-close-button" onClick={onClose}>
+            关闭
+          </button>
+        </div>
+        <div className="detail-dialog-scroll">
+          <StoryDetailContent story={story} regions={regions} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export function App() {
-  const { data, status, error, refresh } = useLatestNews();
+  const { data, status, error } = useLatestNews();
   const analytics = useAnalyticsAdapter();
   const regions = useRegionSummary(analytics);
+  const isCompactLayout = useCompactLayout();
   const [selectedCategory, setSelectedCategory] = useState("global-hot");
   const [selectedStoryId, setSelectedStoryId] = useState<string | null>(null);
-  const [search, setSearch] = useState("");
-  const deferredSearch = useDeferredValue(search);
+  const [mobileDetailOpen, setMobileDetailOpen] = useState(false);
+
   const categories = data?.categories?.length ? data.categories : [];
-  const filteredStories = useFilteredStories(data?.stories ?? [], selectedCategory, deferredSearch);
+  const readableStories = useMemo(() => (data?.stories ?? []).map(getReadableStory), [data?.stories]);
+  const filteredStories = useFilteredStories(readableStories, selectedCategory, "");
 
   const selectedStory = useMemo(() => {
-    return filteredStories.find((story) => story.story_id === selectedStoryId) ?? filteredStories[0] ?? null;
+    return filteredStories.find((story) => story.story_id === selectedStoryId) ?? null;
   }, [filteredStories, selectedStoryId]);
 
   useEffect(() => {
+    if (isCompactLayout) {
+      return;
+    }
     if (!selectedStory && filteredStories[0]) {
       setSelectedStoryId(filteredStories[0].story_id);
     }
-  }, [filteredStories, selectedStory]);
+  }, [filteredStories, selectedStory, isCompactLayout]);
+
+  useEffect(() => {
+    if (!filteredStories.length) {
+      setSelectedStoryId(null);
+      setMobileDetailOpen(false);
+      return;
+    }
+
+    if (selectedStoryId && filteredStories.some((story) => story.story_id === selectedStoryId)) {
+      return;
+    }
+
+    if (isCompactLayout) {
+      setSelectedStoryId(null);
+      setMobileDetailOpen(false);
+      return;
+    }
+
+    setSelectedStoryId(filteredStories[0].story_id);
+  }, [filteredStories, selectedStoryId, isCompactLayout]);
+
+  useEffect(() => {
+    if (!isCompactLayout) {
+      setMobileDetailOpen(false);
+    }
+  }, [isCompactLayout]);
 
   useEffect(() => {
     analytics.track({
@@ -384,7 +554,10 @@ export function App() {
   const handleSelectCategory = (category: string) => {
     startTransition(() => {
       setSelectedCategory(category);
-      setSelectedStoryId(null);
+      if (isCompactLayout) {
+        setSelectedStoryId(null);
+        setMobileDetailOpen(false);
+      }
     });
     analytics.track({
       kind: "filter_change",
@@ -395,6 +568,9 @@ export function App() {
 
   const handleSelectStory = (story: StoryCluster) => {
     setSelectedStoryId(story.story_id);
+    if (isCompactLayout) {
+      setMobileDetailOpen(true);
+    }
     analytics.track({
       kind: "story_select",
       path: window.location.pathname,
@@ -403,42 +579,46 @@ export function App() {
     });
   };
 
+  const detailRegions = analytics.enabled ? regions : [];
+
   return (
     <div className="app-shell">
-      <div className="background-orb background-orb-a" aria-hidden="true" />
-      <div className="background-orb background-orb-b" aria-hidden="true" />
       <div className="app-frame">
-        <Brand
+        <BrandHeader
+          categories={categories}
+          selectedCategory={selectedCategory}
+          onSelectCategory={handleSelectCategory}
           stories={data?.summary.totalStories ?? 0}
           countries={data?.summary.totalCountries ?? 0}
-          analyticsEnabled={analytics.enabled}
-        />
-        <Hero refreshedAt={data?.summary.refreshedAt ?? data?.generatedAt} preview={Boolean(data?.isPreview)} />
-        <StatusBanner
-          status={status}
-          error={error}
+          sources={data?.summary.totalSources ?? 0}
+          refreshedAt={data?.summary.refreshedAt ?? data?.generatedAt}
           runId={data?.run?.run_id}
-          runAt={data?.run?.generated_at ?? data?.generatedAt}
-          onRefresh={refresh}
+          runMode={getRunModeLabel(data?.run?.trigger_mode)}
+          status={status}
+          preview={Boolean(data?.isPreview)}
         />
-        <section className="control-strip">
-          <CategoryNav categories={categories} selected={selectedCategory} onSelect={handleSelectCategory} />
-          <label className="search-box">
-            <span>检索</span>
-            <input
-              type="search"
-              placeholder="搜索标题、摘要、来源…"
-              value={search}
-              onChange={(event) => setSearch(event.target.value)}
-            />
-          </label>
-        </section>
-        <RegionPanel enabled={analytics.enabled} regions={regions} />
+
+        {error ? <section className="inline-banner">{error}</section> : null}
+        {data?.run?.warnings?.length ? <section className="inline-banner subtle">{data.run.warnings[0]}</section> : null}
+
         <main className="workspace">
-          <StoryList stories={filteredStories} selectedId={selectedStory?.story_id ?? null} onSelect={handleSelectStory} />
-          <StoryDetail story={selectedStory} />
+          <StoryList
+            stories={filteredStories}
+            selectedId={selectedStory?.story_id ?? null}
+            onSelect={handleSelectStory}
+            compactMode={isCompactLayout}
+            selectedCategory={selectedCategory}
+          />
+          {!isCompactLayout ? <DesktopDetailPane story={selectedStory} regions={detailRegions} /> : null}
         </main>
       </div>
+
+      <MobileDetailDialog
+        open={mobileDetailOpen}
+        story={selectedStory}
+        regions={detailRegions}
+        onClose={() => setMobileDetailOpen(false)}
+      />
     </div>
   );
 }

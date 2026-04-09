@@ -4,6 +4,9 @@
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-04-09 | Latest news-and-analysis refresh stays skill-triggered rather than in-page triggered. | The refresh flow depends on model-assisted collection and analysis, so it should remain an explicit operator workflow until a cloud runner and LLM API are ready. |
+| 2026-04-09 | The current product UI direction is utility-first rather than slogan-first. | The user explicitly rejected hero-heavy marketing language and wants the product to read like a newsroom workspace. |
+| 2026-04-09 | The current newsroom interaction model is desktop list-detail plus mobile full-screen detail overlay. | This resolves the broken reading flow of selecting below and then scrolling back up to see detail. |
 | 2026-04-08 | GitHub Pages is the first deployment target. | Static hosting is enough for the MVP UI and keeps the footprint small. |
 | 2026-04-08 | Manual local Codex-assisted runs are the first execution mode. | This avoids premature cloud complexity while analysis quality is still being shaped. |
 | 2026-04-08 | Official/stable sources first. | International news needs consistency and traceability more than aggressive coverage. |

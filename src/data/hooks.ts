@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, useTransition } from "react";
+﻿import { useEffect, useMemo, useState, useTransition } from "react";
 import { createAnalyticsAdapter, type AnalyticsAdapter, type RegionSummary } from "./analytics";
 import { loadLatestNews } from "./latest";
 import type { NormalizedNewsData, StoryCluster } from "../types";
@@ -7,9 +7,11 @@ export interface NewsState {
   data: NormalizedNewsData | null;
   status: "idle" | "loading" | "success" | "error";
   error: string | null;
-  refresh: () => void;
   isPreview: boolean;
 }
+
+const PREVIEW_NOTICE = "未检测到最新静态产物，当前显示内置演示数据。";
+const LOAD_ERROR = "加载最新新闻数据失败。";
 
 export function useLatestNews(): NewsState {
   const [data, setData] = useState<NormalizedNewsData | null>(null);
@@ -27,7 +29,7 @@ export function useLatestNews(): NewsState {
         }
         setData(payload);
         setStatus("success");
-        setError(payload.isPreview ? "未检测到最新静态产物，当前显示内置预览数据。" : null);
+        setError(payload.isPreview ? PREVIEW_NOTICE : null);
       })
       .catch((reason: unknown) => {
         if (cancelled) {
@@ -35,28 +37,14 @@ export function useLatestNews(): NewsState {
         }
         setData(null);
         setStatus("error");
-        setError(reason instanceof Error ? reason.message : "加载最新新闻数据失败。");
+        setError(reason instanceof Error ? reason.message : LOAD_ERROR);
       });
     return () => {
       cancelled = true;
     };
   }, []);
 
-  const refresh = () => {
-    setStatus("loading");
-    void loadLatestNews()
-      .then((payload) => {
-        setData(payload);
-        setStatus("success");
-        setError(payload.isPreview ? "未检测到最新静态产物，当前显示内置预览数据。" : null);
-      })
-      .catch((reason: unknown) => {
-        setStatus("error");
-        setError(reason instanceof Error ? reason.message : "加载最新新闻数据失败。");
-      });
-  };
-
-  return { data, status, error, refresh, isPreview: Boolean(data?.isPreview) };
+  return { data, status, error, isPreview: Boolean(data?.isPreview) };
 }
 
 export function useAnalyticsAdapter(): AnalyticsAdapter {
