@@ -1,0 +1,97 @@
+{
+  "story_id": "jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+  "title_display": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+  "category": "ai-tech",
+  "member_items": [
+    {
+      "id": "npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+      "canonical_url": "https://www.npr.org/2026/04/09/g-s1-116847/mountaineer-jim-whittaker-dies",
+      "title_original": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+      "published_at": "2026-04-09T05:22:24.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "The celebrated mountaineer, who also served as the first full-time employee of the outdoor retailer REI and later as its president and CEO, died Tuesday at his home in Port Townsend, Washington, his family said.",
+      "entities": [
+        "Jim Whittaker",
+        "American",
+        "Mount Everest",
+        "The",
+        "Tuesday",
+        "Port Townsend",
+        "Washington"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "ai-tech"
+    }
+  ],
+  "rank_score": 7.95,
+  "country_spread": [
+    "US"
+  ],
+  "source_spread": [
+    "NPR World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-09T05:22:24.000Z",
+      "title": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/09/g-s1-116847/mountaineer-jim-whittaker-dies"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Jim Whittaker, the first American to summit Mount Everest, dies at 97。",
+  "analysis": {
+    "story_id": "jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Jim Whittaker, the first American to summit Mount Everest, dies at 97。",
+        "citation_ids": [
+          "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+        "url": "https://www.npr.org/2026/04/09/g-s1-116847/mountaineer-jim-whittaker-dies",
+        "published_at": "2026-04-09T05:22:24.000Z",
+        "country": "US",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

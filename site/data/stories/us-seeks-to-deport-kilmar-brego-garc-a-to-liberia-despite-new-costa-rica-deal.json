@@ -1,0 +1,98 @@
+{
+  "story_id": "us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal",
+  "title_display": "US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal",
+  "category": "politics",
+  "member_items": [
+    {
+      "id": "guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal",
+      "canonical_url": "https://www.theguardian.com/us-news/2026/apr/07/kilmar-abrego-garcia-liberia-deportation",
+      "title_original": "US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal",
+      "published_at": "2026-04-07T22:06:51.000Z",
+      "source_id": "guardian-world",
+      "source_name": "The Guardian World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "&lt;p&gt;Man born in El Salvador has been fighting removal to series of ‘third’ countries after mistaken deportation last year&lt;/p&gt;&lt;p&gt;US government attorneys on Tuesday told a federal judge the Department of Homeland Security still intends to deport Kilmar Ábrego García to Liberia, despite a new agreement with Costa Rica to accept deportees who cannot legally be returned to their home countries.&lt;/p&gt;&lt;p&gt;The Salvadorian national’s case has become a focal point in the immigration debate after he was mistakenly deported to El Salvador last year. Since his return, he has been fighting a second deportation to a series of African countries proposed by homeland security officials.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/us-news/2026/apr/07/kilmar-abrego-garcia-liberia-deportation\"&gt;Continue reading...&lt;/a&gt;",
+      "entities": [
+        "Kilmar",
+        "Garc",
+        "Liberia",
+        "Costa Rica",
+        "Man",
+        "El Salvador",
+        "Tuesday",
+        "Department"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "politics"
+    }
+  ],
+  "rank_score": 7.13,
+  "country_spread": [
+    "GB"
+  ],
+  "source_spread": [
+    "The Guardian World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-07T22:06:51.000Z",
+      "title": "US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal",
+      "source_name": "The Guardian World",
+      "url": "https://www.theguardian.com/us-news/2026/apr/07/kilmar-abrego-garcia-liberia-deportation"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal。",
+  "analysis": {
+    "story_id": "us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal。",
+        "citation_ids": [
+          "guardian-world:guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "guardian-world:guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "guardian-world:guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "guardian-world:guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "guardian-world:guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal",
+        "source_id": "guardian-world",
+        "source_name": "The Guardian World",
+        "title": "US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal",
+        "url": "https://www.theguardian.com/us-news/2026/apr/07/kilmar-abrego-garcia-liberia-deportation",
+        "published_at": "2026-04-07T22:06:51.000Z",
+        "country": "GB",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

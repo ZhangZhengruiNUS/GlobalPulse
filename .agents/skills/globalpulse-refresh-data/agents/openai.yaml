@@ -1,4 +1,4 @@
-﻿interface:
+interface:
   display_name: "GlobalPulse Refresh Data"
   short_description: "Refresh the latest GlobalPulse news-and-analysis dataset through the manual skill workflow."
   default_prompt: "Use $globalpulse-refresh-data to generate the latest GlobalPulse news and analysis data, and publish it only if I explicitly ask."

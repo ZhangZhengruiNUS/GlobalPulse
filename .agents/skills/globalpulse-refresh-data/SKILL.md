@@ -1,4 +1,4 @@
-﻿---
+---
 name: globalpulse-refresh-data
 description: Generate and optionally publish the latest GlobalPulse news and analysis dataset through the manual Codex-assisted workflow. Use when the user asks to refresh latest news, fetch fresh stories, regenerate `site/data/latest.json`, or update the page's underlying dataset before cloud LLM automation exists.
 ---

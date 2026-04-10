@@ -1,0 +1,334 @@
+{
+  "story_id": "uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+  "title_display": "UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire",
+  "category": "conflict",
+  "member_items": [
+    {
+      "id": "aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+      "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire?traffic_source=rss",
+      "title_original": "UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire",
+      "published_at": "2026-04-10T03:13:44.000Z",
+      "source_id": "aljazeera-all",
+      "source_name": "Al Jazeera",
+      "country": "QA",
+      "language": "en",
+      "snippet": "As UK PM Keir Starmer arrived in Doha as part of a Gulf tour he discussed efforts to secure the US-Iran ceasefire.",
+      "entities": [
+        "Keir Starmer",
+        "Gulf",
+        "Iran",
+        "As",
+        "Doha"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire",
+      "canonical_url": "https://www.aljazeera.com/economy/2026/4/10/shipping-in-strait-of-hormuz-at-a-trickle-despite-us-iran-ceasefire?traffic_source=rss",
+      "title_original": "Shipping in Strait of Hormuz at a standstill despite US-Iran ceasefire",
+      "published_at": "2026-04-10T02:47:13.000Z",
+      "source_id": "aljazeera-all",
+      "source_name": "Al Jazeera",
+      "country": "QA",
+      "language": "en",
+      "snippet": "Washington and Tehran accuse each other of not honouring truce agreement.",
+      "entities": [
+        "Shipping",
+        "Strait",
+        "Hormuz",
+        "Iran",
+        "Washington",
+        "Tehran"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "aljazeera-all-iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks",
+      "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/4/10/iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks?traffic_source=rss",
+      "title_original": "Iran war live: Israeli attacks on Lebanon threaten US-Iran ceasefire talks",
+      "published_at": "2026-04-10T00:00:00.000Z",
+      "source_id": "aljazeera-all",
+      "source_name": "Al Jazeera",
+      "country": "QA",
+      "language": "en",
+      "snippet": "Iran’s parliament speaker Mohammad Bagher Ghalibaf warns ‘time is running out’ amid Israel’s attacks on Lebanon.",
+      "entities": [
+        "Iran",
+        "Israeli",
+        "Lebanon",
+        "Mohammad Bagher Ghalibaf",
+        "Israel"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "aljazeera-all-us-iran-ceasefire-uncertainty-over-what-s-next",
+      "canonical_url": "https://www.aljazeera.com/video/this-is-america/2026/4/9/us-iran-ceasefire-uncertainty-over-whats-next?traffic_source=rss",
+      "title_original": "US-Iran ceasefire: Uncertainty over what’s next",
+      "published_at": "2026-04-09T22:48:25.000Z",
+      "source_id": "aljazeera-all",
+      "source_name": "Al Jazeera",
+      "country": "QA",
+      "language": "en",
+      "snippet": "Two‑week US‑Iran ceasefire pauses war; “who won?” unresolved as Hormuz, Lebanon strikes, Iran capabilities persist.",
+      "entities": [
+        "Iran",
+        "Uncertainty",
+        "Two",
+        "Hormuz",
+        "Lebanon"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "npr-world-a-fragile-ceasefire-and-emboldened-iran",
+      "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5779231/a-fragile-ceasefire-and-emboldened-iran",
+      "title_original": "A fragile ceasefire and emboldened Iran",
+      "published_at": "2026-04-09T21:14:03.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "NPR&apos;s Mary Louise Kelly talks with International correspondent Daniel Estrin about how the US-Iran-Israel ceasefire is being received in Israel.",
+      "entities": [
+        "Iran",
+        "Mary Louise Kelly",
+        "International",
+        "Daniel Estrin",
+        "Israel"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "npr-world-iran-u-s-ceasefire-off-to-a-shaky-start-and-bill-gates-to-testify-in-epstein-pro",
+      "canonical_url": "https://www.npr.org/2026/04/09/g-s1-116863/up-first-newsletter-iran-us-israel-ceasefire-nato-teen-birth-rates-bill-gates",
+      "title_original": "Iran-U.S. ceasefire off to a shaky start. And, Bill Gates to testify in Epstein probe",
+      "published_at": "2026-04-09T12:02:03.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "Attacks persist across the Middle East despite the two-week ceasefire deal between the U.S. and Iran. And, Bill Gates is set to testify in the investigation of the late sex offender Jeffrey Epstein.",
+      "entities": [
+        "Iran",
+        "And",
+        "Bill Gates",
+        "Epstein",
+        "Attacks",
+        "Middle East",
+        "Jeffrey Epstein"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "guardian-world-who-can-claim-victory-if-iran-ceasefire-holds-an-early-winner-is-china",
+      "canonical_url": "https://www.theguardian.com/world/2026/apr/09/who-can-claim-victory-iran-ceasefire-china",
+      "title_original": "Who can claim victory if Iran ceasefire holds? An early winner is China",
+      "published_at": "2026-04-09T09:22:58.000Z",
+      "source_id": "guardian-world",
+      "source_name": "The Guardian World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "&lt;p&gt;Beijing’s powerbrokers are credited with winning Iran over, although one analyst says they were ‘pushing an open door’&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/world/live/2026/apr/09/iran-war-ceasefire-live-strait-of-hormuz-israel-strikes-middle-east-crisis-latest-news\"&gt;Middle East crisis – live updates&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;As the world struggles to make sense of what, if anything, was achieved by the &lt;a href=\"https://www.theguardian.com/us-news/2026/apr/07/trump-iran-war-ceasefire\"&gt;ceasefire deal&lt;/a&gt; announced by the US and Iran on Tuesday, one major power that stands to win regardless is China.&lt;/p&gt;&lt;p&gt;Beijing’s powerbrokers are being credited with pushing Iran towards agreeing to the ceasefire, bolstering its status as a regional mediator. In China’s tightly censored domestic media, articles basking in the glory of China being the grown-up in the room at a time of international crisis were allowed to circulate.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/world/2026/apr/09/who-can-claim-victory-iran-ceasefire-china\"&gt;Continue reading...&lt;/a&gt;",
+      "entities": [
+        "Who",
+        "Iran",
+        "An",
+        "China",
+        "Beijing",
+        "Middle East",
+        "As",
+        "Tuesday"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 25.17,
+  "country_spread": [
+    "QA",
+    "US",
+    "GB"
+  ],
+  "source_spread": [
+    "Al Jazeera",
+    "NPR World",
+    "The Guardian World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-09T09:22:58.000Z",
+      "title": "Who can claim victory if Iran ceasefire holds? An early winner is China",
+      "source_name": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/apr/09/who-can-claim-victory-iran-ceasefire-china"
+    },
+    {
+      "published_at": "2026-04-09T12:02:03.000Z",
+      "title": "Iran-U.S. ceasefire off to a shaky start. And, Bill Gates to testify in Epstein probe",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/09/g-s1-116863/up-first-newsletter-iran-us-israel-ceasefire-nato-teen-birth-rates-bill-gates"
+    },
+    {
+      "published_at": "2026-04-09T21:14:03.000Z",
+      "title": "A fragile ceasefire and emboldened Iran",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/09/nx-s1-5779231/a-fragile-ceasefire-and-emboldened-iran"
+    },
+    {
+      "published_at": "2026-04-09T22:48:25.000Z",
+      "title": "US-Iran ceasefire: Uncertainty over what’s next",
+      "source_name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/this-is-america/2026/4/9/us-iran-ceasefire-uncertainty-over-whats-next?traffic_source=rss"
+    },
+    {
+      "published_at": "2026-04-10T00:00:00.000Z",
+      "title": "Iran war live: Israeli attacks on Lebanon threaten US-Iran ceasefire talks",
+      "source_name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/4/10/iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks?traffic_source=rss"
+    },
+    {
+      "published_at": "2026-04-10T02:47:13.000Z",
+      "title": "Shipping in Strait of Hormuz at a standstill despite US-Iran ceasefire",
+      "source_name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/4/10/shipping-in-strait-of-hormuz-at-a-trickle-despite-us-iran-ceasefire?traffic_source=rss"
+    },
+    {
+      "published_at": "2026-04-10T03:13:44.000Z",
+      "title": "UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire",
+      "source_name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire?traffic_source=rss"
+    }
+  ],
+  "summary": "当前聚合到 7 条相关报道，覆盖 3 个媒体来源。主线信息显示：UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire。",
+  "analysis": {
+    "story_id": "uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 7 条相关报道，覆盖 3 个媒体来源。主线信息显示：UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+          "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire"
+        ]
+      },
+      {
+        "label": "补充信息",
+        "text": "Al Jazeera 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "跨国覆盖",
+        "text": "本条故事已被 QA、US、GB 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+          "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire",
+          "aljazeera-all:aljazeera-all-iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "焦点差异",
+        "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+          "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire",
+          "aljazeera-all:aljazeera-all-iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 7 条媒体跟进和 3 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+          "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "aljazeera-all:aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+        "source_id": "aljazeera-all",
+        "source_name": "Al Jazeera",
+        "title": "UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire?traffic_source=rss",
+        "published_at": "2026-04-10T03:13:44.000Z",
+        "country": "QA",
+        "language": "en"
+      },
+      {
+        "id": "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire",
+        "source_id": "aljazeera-all",
+        "source_name": "Al Jazeera",
+        "title": "Shipping in Strait of Hormuz at a standstill despite US-Iran ceasefire",
+        "url": "https://www.aljazeera.com/economy/2026/4/10/shipping-in-strait-of-hormuz-at-a-trickle-despite-us-iran-ceasefire?traffic_source=rss",
+        "published_at": "2026-04-10T02:47:13.000Z",
+        "country": "QA",
+        "language": "en"
+      },
+      {
+        "id": "aljazeera-all:aljazeera-all-iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks",
+        "source_id": "aljazeera-all",
+        "source_name": "Al Jazeera",
+        "title": "Iran war live: Israeli attacks on Lebanon threaten US-Iran ceasefire talks",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/4/10/iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks?traffic_source=rss",
+        "published_at": "2026-04-10T00:00:00.000Z",
+        "country": "QA",
+        "language": "en"
+      },
+      {
+        "id": "aljazeera-all:aljazeera-all-us-iran-ceasefire-uncertainty-over-what-s-next",
+        "source_id": "aljazeera-all",
+        "source_name": "Al Jazeera",
+        "title": "US-Iran ceasefire: Uncertainty over what’s next",
+        "url": "https://www.aljazeera.com/video/this-is-america/2026/4/9/us-iran-ceasefire-uncertainty-over-whats-next?traffic_source=rss",
+        "published_at": "2026-04-09T22:48:25.000Z",
+        "country": "QA",
+        "language": "en"
+      },
+      {
+        "id": "npr-world:npr-world-a-fragile-ceasefire-and-emboldened-iran",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "A fragile ceasefire and emboldened Iran",
+        "url": "https://www.npr.org/2026/04/09/nx-s1-5779231/a-fragile-ceasefire-and-emboldened-iran",
+        "published_at": "2026-04-09T21:14:03.000Z",
+        "country": "US",
+        "language": "en"
+      },
+      {
+        "id": "npr-world:npr-world-iran-u-s-ceasefire-off-to-a-shaky-start-and-bill-gates-to-testify-in-epstein-pro",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Iran-U.S. ceasefire off to a shaky start. And, Bill Gates to testify in Epstein probe",
+        "url": "https://www.npr.org/2026/04/09/g-s1-116863/up-first-newsletter-iran-us-israel-ceasefire-nato-teen-birth-rates-bill-gates",
+        "published_at": "2026-04-09T12:02:03.000Z",
+        "country": "US",
+        "language": "en"
+      },
+      {
+        "id": "guardian-world:guardian-world-who-can-claim-victory-if-iran-ceasefire-holds-an-early-winner-is-china",
+        "source_id": "guardian-world",
+        "source_name": "The Guardian World",
+        "title": "Who can claim victory if Iran ceasefire holds? An early winner is China",
+        "url": "https://www.theguardian.com/world/2026/apr/09/who-can-claim-victory-iran-ceasefire-china",
+        "published_at": "2026-04-09T09:22:58.000Z",
+        "country": "GB",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "cross-border spread"
+}

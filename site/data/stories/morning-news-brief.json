@@ -1,0 +1,96 @@
+{
+  "story_id": "morning-news-brief",
+  "title_display": "Morning news brief",
+  "category": "conflict",
+  "member_items": [
+    {
+      "id": "npr-world-morning-news-brief",
+      "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777387/morning-news-brief",
+      "title_original": "Morning news brief",
+      "published_at": "2026-04-09T08:47:12.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "Trump and NATO chief meet to discuss the partnership, attacks continue across the Gulf region despite U.S.-Iran ceasefire, Iran says ceasefire includes Lebanon, but Israel and Trump say it&apos;s not.",
+      "entities": [
+        "Morning",
+        "Trump",
+        "Gulf",
+        "Iran",
+        "Lebanon",
+        "Israel"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 1.8,
+  "country_spread": [
+    "US"
+  ],
+  "source_spread": [
+    "NPR World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-09T08:47:12.000Z",
+      "title": "Morning news brief",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/09/nx-s1-5777387/morning-news-brief"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Morning news brief。",
+  "analysis": {
+    "story_id": "morning-news-brief",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Morning news brief。",
+        "citation_ids": [
+          "npr-world:npr-world-morning-news-brief"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "npr-world:npr-world-morning-news-brief"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "npr-world:npr-world-morning-news-brief"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+        "citation_ids": [
+          "npr-world:npr-world-morning-news-brief"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "npr-world:npr-world-morning-news-brief",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Morning news brief",
+        "url": "https://www.npr.org/2026/04/09/nx-s1-5777387/morning-news-brief",
+        "published_at": "2026-04-09T08:47:12.000Z",
+        "country": "US",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

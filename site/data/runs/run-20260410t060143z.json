@@ -1,0 +1,936 @@
+{
+  "manifest": {
+    "run_id": "run-20260410t060143z",
+    "triggered_by": "codex",
+    "trigger_mode": "codex-manual",
+    "generated_at": "2026-04-10T06:01:43.204Z",
+    "source_counts": {
+      "npr-world": 10
+    },
+    "story_counts": {
+      "global-hot": 0,
+      "politics": 0,
+      "conflict": 6,
+      "economy": 0,
+      "ai-tech": 2,
+      "climate-energy": 0
+    },
+    "warnings": [
+      "GDELT DOC 2.0 fetch failed: fetch failed",
+      "The Guardian World fetch failed: fetch failed",
+      "Al Jazeera fetch failed: fetch failed",
+      "BBC World fetch failed: fetch failed"
+    ],
+    "output_paths": {
+      "latest": "site/data/latest.json",
+      "run": "site/data/runs/run-20260410t060143z.json",
+      "stories": [
+        "site/data/stories/a-fragile-ceasefire-and-emboldened-iran.json",
+        "site/data/stories/in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is.json",
+        "site/data/stories/how-trump-apos-s-foreign-policy-is-playing-in-north-carolina.json",
+        "site/data/stories/jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97.json",
+        "site/data/stories/how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table.json",
+        "site/data/stories/israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon.json",
+        "site/data/stories/morning-news-brief.json",
+        "site/data/stories/iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger.json"
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "global-hot",
+      "label": "Global Hot",
+      "description": "Cross-category global ranking"
+    },
+    {
+      "id": "politics",
+      "label": "Politics",
+      "description": "Policy, diplomacy, and power shifts"
+    },
+    {
+      "id": "conflict",
+      "label": "Conflict",
+      "description": "War, defense, and geopolitics"
+    },
+    {
+      "id": "economy",
+      "label": "Economy",
+      "description": "Macro, markets, and industry"
+    },
+    {
+      "id": "ai-tech",
+      "label": "AI & Tech",
+      "description": "AI, chips, and strategic technology"
+    },
+    {
+      "id": "climate-energy",
+      "label": "Climate & Energy",
+      "description": "Climate, energy, and resources"
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "a-fragile-ceasefire-and-emboldened-iran",
+      "title_display": "A fragile ceasefire and emboldened Iran",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "npr-world-a-fragile-ceasefire-and-emboldened-iran",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5779231/a-fragile-ceasefire-and-emboldened-iran",
+          "title_original": "A fragile ceasefire and emboldened Iran",
+          "published_at": "2026-04-09T21:14:03.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "NPR&apos;s Mary Louise Kelly talks with International correspondent Daniel Estrin about how the US-Iran-Israel ceasefire is being received in Israel.",
+          "entities": [
+            "Iran",
+            "Mary Louise Kelly",
+            "International",
+            "Daniel Estrin",
+            "Israel"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-iran-u-s-ceasefire-off-to-a-shaky-start-and-bill-gates-to-testify-in-epstein-pro",
+          "canonical_url": "https://www.npr.org/2026/04/09/g-s1-116863/up-first-newsletter-iran-us-israel-ceasefire-nato-teen-birth-rates-bill-gates",
+          "title_original": "Iran-U.S. ceasefire off to a shaky start. And, Bill Gates to testify in Epstein probe",
+          "published_at": "2026-04-09T12:02:03.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Attacks persist across the Middle East despite the two-week ceasefire deal between the U.S. and Iran. And, Bill Gates is set to testify in the investigation of the late sex offender Jeffrey Epstein.",
+          "entities": [
+            "Iran",
+            "And",
+            "Bill Gates",
+            "Epstein",
+            "Attacks",
+            "Middle East",
+            "Jeffrey Epstein"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 11.5,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T12:02:03.000Z",
+          "title": "Iran-U.S. ceasefire off to a shaky start. And, Bill Gates to testify in Epstein probe",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/g-s1-116863/up-first-newsletter-iran-us-israel-ceasefire-nato-teen-birth-rates-bill-gates"
+        },
+        {
+          "published_at": "2026-04-09T21:14:03.000Z",
+          "title": "A fragile ceasefire and emboldened Iran",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5779231/a-fragile-ceasefire-and-emboldened-iran"
+        }
+      ],
+      "summary": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：A fragile ceasefire and emboldened Iran。",
+      "analysis": {
+        "story_id": "a-fragile-ceasefire-and-emboldened-iran",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：A fragile ceasefire and emboldened Iran。",
+            "citation_ids": [
+              "npr-world:npr-world-a-fragile-ceasefire-and-emboldened-iran",
+              "npr-world:npr-world-iran-u-s-ceasefire-off-to-a-shaky-start-and-bill-gates-to-testify-in-epstein-pro"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "NPR World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "npr-world:npr-world-iran-u-s-ceasefire-off-to-a-shaky-start-and-bill-gates-to-testify-in-epstein-pro"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-a-fragile-ceasefire-and-emboldened-iran",
+              "npr-world:npr-world-iran-u-s-ceasefire-off-to-a-shaky-start-and-bill-gates-to-testify-in-epstein-pro"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "npr-world:npr-world-a-fragile-ceasefire-and-emboldened-iran",
+              "npr-world:npr-world-iran-u-s-ceasefire-off-to-a-shaky-start-and-bill-gates-to-testify-in-epstein-pro"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "npr-world:npr-world-a-fragile-ceasefire-and-emboldened-iran",
+              "npr-world:npr-world-iran-u-s-ceasefire-off-to-a-shaky-start-and-bill-gates-to-testify-in-epstein-pro"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-a-fragile-ceasefire-and-emboldened-iran",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "A fragile ceasefire and emboldened Iran",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5779231/a-fragile-ceasefire-and-emboldened-iran",
+            "published_at": "2026-04-09T21:14:03.000Z",
+            "country": "US",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-iran-u-s-ceasefire-off-to-a-shaky-start-and-bill-gates-to-testify-in-epstein-pro",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Iran-U.S. ceasefire off to a shaky start. And, Bill Gates to testify in Epstein probe",
+            "url": "https://www.npr.org/2026/04/09/g-s1-116863/up-first-newsletter-iran-us-israel-ceasefire-nato-teen-birth-rates-bill-gates",
+            "published_at": "2026-04-09T12:02:03.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+      "title_display": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+      "category": "ai-tech",
+      "member_items": [
+        {
+          "id": "npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777584/trump-administration-soft-power",
+          "title_original": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+          "published_at": "2026-04-09T15:21:57.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "The U.S. government long saw giving international aid as a way to build goodwill throughout the world. Did it work? And what does the reducing of foreign aid mean for that effort now?",
+          "entities": [
+            "In",
+            "Trump",
+            "But",
+            "The",
+            "Did",
+            "And"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "ai-tech"
+        },
+        {
+          "id": "npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777600/trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+          "title_original": "Trump meets with NATO chief about the future of the partnership",
+          "published_at": "2026-04-09T10:46:54.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "President Trump met with NATO Secretary General Mark Rutte Wednesday to discuss the future partnership after Trump disparaged the alliance.",
+          "entities": [
+            "Trump",
+            "President Trump",
+            "Secretary General Mark",
+            "Rutte Wednesday"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 11.5,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T10:46:54.000Z",
+          "title": "Trump meets with NATO chief about the future of the partnership",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5777600/trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+        },
+        {
+          "published_at": "2026-04-09T15:21:57.000Z",
+          "title": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5777584/trump-administration-soft-power"
+        }
+      ],
+      "summary": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?。",
+      "analysis": {
+        "story_id": "in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?。",
+            "citation_ids": [
+              "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+              "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "NPR World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+              "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+              "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+              "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5777584/trump-administration-soft-power",
+            "published_at": "2026-04-09T15:21:57.000Z",
+            "country": "US",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Trump meets with NATO chief about the future of the partnership",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5777600/trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+            "published_at": "2026-04-09T10:46:54.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "how-trump-apos-s-foreign-policy-is-playing-in-north-carolina",
+      "title_display": "How Trump&apos;s foreign policy is playing in North Carolina",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5776820/how-trumps-foreign-policy-is-playing-in-north-carolina",
+          "title_original": "How Trump&apos;s foreign policy is playing in North Carolina",
+          "published_at": "2026-04-09T21:07:07.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "What do people who follow foreign affairs make of the war with Iran and the president&apos;s foreign policy? NPR spoke with a dozen World Affairs Council members in North Carolina to find out.",
+          "entities": [
+            "How Trump",
+            "North Carolina What",
+            "Iran",
+            "World Affairs Council",
+            "North Carolina"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 8.95,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T21:07:07.000Z",
+          "title": "How Trump&apos;s foreign policy is playing in North Carolina",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5776820/how-trumps-foreign-policy-is-playing-in-north-carolina"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：How Trump&apos;s foreign policy is playing in North Carolina。",
+      "analysis": {
+        "story_id": "how-trump-apos-s-foreign-policy-is-playing-in-north-carolina",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：How Trump&apos;s foreign policy is playing in North Carolina。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "How Trump&apos;s foreign policy is playing in North Carolina",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5776820/how-trumps-foreign-policy-is-playing-in-north-carolina",
+            "published_at": "2026-04-09T21:07:07.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+      "title_display": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+      "category": "ai-tech",
+      "member_items": [
+        {
+          "id": "npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+          "canonical_url": "https://www.npr.org/2026/04/09/g-s1-116847/mountaineer-jim-whittaker-dies",
+          "title_original": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+          "published_at": "2026-04-09T05:22:24.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "The celebrated mountaineer, who also served as the first full-time employee of the outdoor retailer REI and later as its president and CEO, died Tuesday at his home in Port Townsend, Washington, his family said.",
+          "entities": [
+            "Jim Whittaker",
+            "American",
+            "Mount Everest",
+            "The",
+            "Tuesday",
+            "Port Townsend",
+            "Washington"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "ai-tech"
+        }
+      ],
+      "rank_score": 7.95,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T05:22:24.000Z",
+          "title": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/g-s1-116847/mountaineer-jim-whittaker-dies"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Jim Whittaker, the first American to summit Mount Everest, dies at 97。",
+      "analysis": {
+        "story_id": "jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Jim Whittaker, the first American to summit Mount Everest, dies at 97。",
+            "citation_ids": [
+              "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+            "url": "https://www.npr.org/2026/04/09/g-s1-116847/mountaineer-jim-whittaker-dies",
+            "published_at": "2026-04-09T05:22:24.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+      "title_display": "How did Pakistan bring Iran and the U.S. to the negotiating table?",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777753/how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+          "title_original": "How did Pakistan bring Iran and the U.S. to the negotiating table?",
+          "published_at": "2026-04-09T20:42:20.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Pakistan has acted as a mediator between Washington D.C. and Tehran over the last few weeks, and helped broker the ceasefire agreement this week. NPR&apos;s Juana Summers talks to Elizabeth Threlkeld, a senior fellow and director at the Stimson Center, about why Pakistan decided to step into this role.",
+          "entities": [
+            "How",
+            "Pakistan",
+            "Iran",
+            "Washington",
+            "Tehran",
+            "Juana Summers",
+            "Elizabeth Threlkeld",
+            "Stimson Center"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 6.9,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T20:42:20.000Z",
+          "title": "How did Pakistan bring Iran and the U.S. to the negotiating table?",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5777753/how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：How did Pakistan bring Iran and the U.S. to the negotiating table?。",
+      "analysis": {
+        "story_id": "how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：How did Pakistan bring Iran and the U.S. to the negotiating table?。",
+            "citation_ids": [
+              "npr-world:npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "npr-world:npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "npr-world:npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "How did Pakistan bring Iran and the U.S. to the negotiating table?",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5777753/how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+            "published_at": "2026-04-09T20:42:20.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon",
+      "title_display": "Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5779000/iran-war-updates",
+          "title_original": "Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon",
+          "published_at": "2026-04-09T09:20:19.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Israel&apos;s prime minister said his government would begin talks with Lebanon but vowed to continue attacks against the Iran-backed Lebanese militant group Hezbollah, despite a fragile Iran ceasefire.",
+          "entities": [
+            "Israel",
+            "Hezbollah",
+            "Lebanon Israel",
+            "Lebanon",
+            "Iran",
+            "Lebanese"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 3.85,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T09:20:19.000Z",
+          "title": "Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5779000/iran-war-updates"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon。",
+      "analysis": {
+        "story_id": "israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon。",
+            "citation_ids": [
+              "npr-world:npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "npr-world:npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "npr-world:npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5779000/iran-war-updates",
+            "published_at": "2026-04-09T09:20:19.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "morning-news-brief",
+      "title_display": "Morning news brief",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "npr-world-morning-news-brief",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777387/morning-news-brief",
+          "title_original": "Morning news brief",
+          "published_at": "2026-04-09T08:47:12.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Trump and NATO chief meet to discuss the partnership, attacks continue across the Gulf region despite U.S.-Iran ceasefire, Iran says ceasefire includes Lebanon, but Israel and Trump say it&apos;s not.",
+          "entities": [
+            "Morning",
+            "Trump",
+            "Gulf",
+            "Iran",
+            "Lebanon",
+            "Israel"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 1.8,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T08:47:12.000Z",
+          "title": "Morning news brief",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5777387/morning-news-brief"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Morning news brief。",
+      "analysis": {
+        "story_id": "morning-news-brief",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Morning news brief。",
+            "citation_ids": [
+              "npr-world:npr-world-morning-news-brief"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-morning-news-brief"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "npr-world:npr-world-morning-news-brief"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "npr-world:npr-world-morning-news-brief"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-morning-news-brief",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Morning news brief",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5777387/morning-news-brief",
+            "published_at": "2026-04-09T08:47:12.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+      "title_display": "Iran expert discusses whether the war has made the Iranian regime stronger",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger",
+          "title_original": "Iran expert discusses whether the war has made the Iranian regime stronger",
+          "published_at": "2026-04-09T08:46:28.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Iran expert Vali Nasr of Johns Hopkins University discusses whether the U.S. and Israel&apos;s war with Iran has made the Iranian regime stronger.",
+          "entities": [
+            "Iran",
+            "Iranian",
+            "Vali Nasr",
+            "Johns Hopkins University",
+            "Israel"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 0,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T08:46:28.000Z",
+          "title": "Iran expert discusses whether the war has made the Iranian regime stronger",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Iran expert discusses whether the war has made the Iranian regime stronger。",
+      "analysis": {
+        "story_id": "iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Iran expert discusses whether the war has made the Iranian regime stronger。",
+            "citation_ids": [
+              "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Iran expert discusses whether the war has made the Iranian regime stronger",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger",
+            "published_at": "2026-04-09T08:46:28.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "story_id": "iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+  "title_display": "Iran expert discusses whether the war has made the Iranian regime stronger",
+  "category": "conflict",
+  "member_items": [
+    {
+      "id": "npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+      "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger",
+      "title_original": "Iran expert discusses whether the war has made the Iranian regime stronger",
+      "published_at": "2026-04-09T08:46:28.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "Iran expert Vali Nasr of Johns Hopkins University discusses whether the U.S. and Israel&apos;s war with Iran has made the Iranian regime stronger.",
+      "entities": [
+        "Iran",
+        "Iranian",
+        "Vali Nasr",
+        "Johns Hopkins University",
+        "Israel"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 0,
+  "country_spread": [
+    "US"
+  ],
+  "source_spread": [
+    "NPR World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-09T08:46:28.000Z",
+      "title": "Iran expert discusses whether the war has made the Iranian regime stronger",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Iran expert discusses whether the war has made the Iranian regime stronger。",
+  "analysis": {
+    "story_id": "iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Iran expert discusses whether the war has made the Iranian regime stronger。",
+        "citation_ids": [
+          "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+        "citation_ids": [
+          "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Iran expert discusses whether the war has made the Iranian regime stronger",
+        "url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger",
+        "published_at": "2026-04-09T08:46:28.000Z",
+        "country": "US",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

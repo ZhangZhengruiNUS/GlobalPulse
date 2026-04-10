@@ -1,9 +1,10 @@
-# Decisions
+﻿# Decisions
 
 ## Locked Decisions
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-04-10 | Future UI refinements default to the project-level `Sanity + Notion` design brief in `DESIGN.md`. | The product now has a chosen visual direction, and future UI work should follow one shared design source instead of drifting between ad hoc styles. |
 | 2026-04-09 | Latest news-and-analysis refresh stays skill-triggered rather than in-page triggered. | The refresh flow depends on model-assisted collection and analysis, so it should remain an explicit operator workflow until a cloud runner and LLM API are ready. |
 | 2026-04-09 | The current product UI direction is utility-first rather than slogan-first. | The user explicitly rejected hero-heavy marketing language and wants the product to read like a newsroom workspace. |
 | 2026-04-09 | The current newsroom interaction model is desktop list-detail plus mobile full-screen detail overlay. | This resolves the broken reading flow of selecting below and then scrolling back up to see detail. |

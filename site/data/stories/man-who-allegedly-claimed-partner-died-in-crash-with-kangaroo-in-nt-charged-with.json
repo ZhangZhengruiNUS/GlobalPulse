@@ -1,0 +1,98 @@
+{
+  "story_id": "man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with",
+  "title_display": "Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder",
+  "category": "conflict",
+  "member_items": [
+    {
+      "id": "guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with",
+      "canonical_url": "https://www.theguardian.com/australia-news/2026/apr/10/tennant-creek-murder-charge-northern-territory-ntwnfb",
+      "title_original": "Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder",
+      "published_at": "2026-04-10T03:58:56.000Z",
+      "source_id": "guardian-world",
+      "source_name": "The Guardian World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "&lt;p&gt;Woman, 27, found dead near Tennant Creek on Sunday with ‘visible facial injuries’, police say&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/australia-news/live/2026/apr/10/anthony-albanese-singapore-visit-fuel-crisis-petrol-prices-labor-coalition-political-reactions-us-israel-war-iran-lebanon-ntwnfb\"&gt;Follow our Australia news live blog for latest updates&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;breaking news email&lt;/a&gt;, &lt;a href=\"https://app.adjust.com/w4u7jx3\"&gt;free app&lt;/a&gt; or &lt;a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A man is accused of murdering his partner after allegedly telling police she was injured in a car crash with a kangaroo on an outback highway.&lt;/p&gt;&lt;p&gt;The 33-year-old was charged days after his 27-year-old partner was found dead with “visible facial injuries” in a Jeep Cherokee near the Northern Territory’s Tennant Creek.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/australia-news/2026/apr/10/tennant-creek-murder-charge-northern-territory-ntwnfb\"&gt;Continue reading...&lt;/a&gt;",
+      "entities": [
+        "Man",
+        "Woman",
+        "Tennant Creek",
+        "Sunday",
+        "Follow",
+        "Australia",
+        "Get",
+        "The"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 5.73,
+  "country_spread": [
+    "GB"
+  ],
+  "source_spread": [
+    "The Guardian World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-10T03:58:56.000Z",
+      "title": "Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder",
+      "source_name": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/apr/10/tennant-creek-murder-charge-northern-territory-ntwnfb"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder。",
+  "analysis": {
+    "story_id": "man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder。",
+        "citation_ids": [
+          "guardian-world:guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "guardian-world:guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "guardian-world:guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+        "citation_ids": [
+          "guardian-world:guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "guardian-world:guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with",
+        "source_id": "guardian-world",
+        "source_name": "The Guardian World",
+        "title": "Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder",
+        "url": "https://www.theguardian.com/australia-news/2026/apr/10/tennant-creek-murder-charge-northern-territory-ntwnfb",
+        "published_at": "2026-04-10T03:58:56.000Z",
+        "country": "GB",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

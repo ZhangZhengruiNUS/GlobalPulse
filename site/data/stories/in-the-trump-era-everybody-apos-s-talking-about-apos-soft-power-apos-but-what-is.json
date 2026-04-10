@@ -1,0 +1,142 @@
+{
+  "story_id": "in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+  "title_display": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+  "category": "ai-tech",
+  "member_items": [
+    {
+      "id": "npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+      "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777584/trump-administration-soft-power",
+      "title_original": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+      "published_at": "2026-04-09T15:21:57.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "The U.S. government long saw giving international aid as a way to build goodwill throughout the world. Did it work? And what does the reducing of foreign aid mean for that effort now?",
+      "entities": [
+        "In",
+        "Trump",
+        "But",
+        "The",
+        "Did",
+        "And"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "ai-tech"
+    },
+    {
+      "id": "npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+      "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777600/trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+      "title_original": "Trump meets with NATO chief about the future of the partnership",
+      "published_at": "2026-04-09T10:46:54.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "President Trump met with NATO Secretary General Mark Rutte Wednesday to discuss the future partnership after Trump disparaged the alliance.",
+      "entities": [
+        "Trump",
+        "President Trump",
+        "Secretary General Mark",
+        "Rutte Wednesday"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 11.5,
+  "country_spread": [
+    "US"
+  ],
+  "source_spread": [
+    "NPR World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-09T10:46:54.000Z",
+      "title": "Trump meets with NATO chief about the future of the partnership",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/09/nx-s1-5777600/trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+    },
+    {
+      "published_at": "2026-04-09T15:21:57.000Z",
+      "title": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/09/nx-s1-5777584/trump-administration-soft-power"
+    }
+  ],
+  "summary": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?。",
+  "analysis": {
+    "story_id": "in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?。",
+        "citation_ids": [
+          "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+          "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+        ]
+      },
+      {
+        "label": "补充信息",
+        "text": "NPR World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+        "citation_ids": [
+          "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+          "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "焦点差异",
+        "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+        "citation_ids": [
+          "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+          "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+          "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+        "url": "https://www.npr.org/2026/04/09/nx-s1-5777584/trump-administration-soft-power",
+        "published_at": "2026-04-09T15:21:57.000Z",
+        "country": "US",
+        "language": "en"
+      },
+      {
+        "id": "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Trump meets with NATO chief about the future of the partnership",
+        "url": "https://www.npr.org/2026/04/09/nx-s1-5777600/trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+        "published_at": "2026-04-09T10:46:54.000Z",
+        "country": "US",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

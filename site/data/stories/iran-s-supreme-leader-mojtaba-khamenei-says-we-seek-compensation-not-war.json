@@ -1,0 +1,186 @@
+{
+  "story_id": "iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+  "title_display": "Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’",
+  "category": "conflict",
+  "member_items": [
+    {
+      "id": "aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+      "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/irans-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not?traffic_source=rss",
+      "title_original": "Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’",
+      "published_at": "2026-04-09T23:16:47.000Z",
+      "source_id": "aljazeera-all",
+      "source_name": "Al Jazeera",
+      "country": "QA",
+      "language": "en",
+      "snippet": "Iranian state TV has read out a message from new Supreme Leader Mojtaba Khamenei which says Iran ‘does not want war’.",
+      "entities": [
+        "Iran",
+        "Supreme Leader Mojtaba",
+        "Khamenei",
+        "Iranian"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise",
+      "canonical_url": "https://www.theguardian.com/business/2026/apr/09/oil-price-rises-as-markets-question-durability-of-middle-east-ceasefire-iran",
+      "title_original": "Strait of Hormuz not open, Abu Dhabi’s oil chief says as crude prices rise",
+      "published_at": "2026-04-09T14:14:06.000Z",
+      "source_id": "guardian-world",
+      "source_name": "The Guardian World",
+      "country": "GB",
+      "language": "en",
+      "snippet": "&lt;p&gt;Uncertainty over US-Iran ceasefire pushes price of Brent crude towards $100 a barrel&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/business/live/2026/apr/09/oil-stocks-fall-fragile-ceasefire-middle-east-business-news#maincontent\"&gt;Business live – latest updates&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/world/live/2026/apr/09/iran-war-ceasefire-live-strait-of-hormuz-israel-strikes-middle-east-crisis-latest-news\"&gt;Middle East crisis – live updates&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The boss of Abu Dhabi’s state-owned oil company has said the strait of Hormuz is “not open” despite the US-Iran ceasefire agreed earlier this week, as uncertainty over the truce pushed the price of Brent crude towards $100 a barrel on Thursday.&lt;/p&gt;&lt;p&gt;Sultan Al Jaber, the chief executive officer of the Abu Dhabi National Oil Company (Adnoc), said passage through the crucial waterway was subject to “permission, conditions and political leverage” by Iran. He said energy security and global economic stability depended on the strait being opened “fully, unconditionally and without restriction”.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/business/2026/apr/09/oil-price-rises-as-markets-question-durability-of-middle-east-ceasefire-iran\"&gt;Continue reading...&lt;/a&gt;",
+      "entities": [
+        "Strait",
+        "Hormuz",
+        "Abu Dhabi",
+        "Uncertainty",
+        "Iran",
+        "Brent",
+        "Business",
+        "Middle East"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    },
+    {
+      "id": "npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+      "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger",
+      "title_original": "Iran expert discusses whether the war has made the Iranian regime stronger",
+      "published_at": "2026-04-09T08:46:28.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "Iran expert Vali Nasr of Johns Hopkins University discusses whether the U.S. and Israel&apos;s war with Iran has made the Iranian regime stronger.",
+      "entities": [
+        "Iran",
+        "Iranian",
+        "Vali Nasr",
+        "Johns Hopkins University",
+        "Israel"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 17.44,
+  "country_spread": [
+    "QA",
+    "GB",
+    "US"
+  ],
+  "source_spread": [
+    "Al Jazeera",
+    "The Guardian World",
+    "NPR World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-09T08:46:28.000Z",
+      "title": "Iran expert discusses whether the war has made the Iranian regime stronger",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger"
+    },
+    {
+      "published_at": "2026-04-09T14:14:06.000Z",
+      "title": "Strait of Hormuz not open, Abu Dhabi’s oil chief says as crude prices rise",
+      "source_name": "The Guardian World",
+      "url": "https://www.theguardian.com/business/2026/apr/09/oil-price-rises-as-markets-question-durability-of-middle-east-ceasefire-iran"
+    },
+    {
+      "published_at": "2026-04-09T23:16:47.000Z",
+      "title": "Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’",
+      "source_name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/irans-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not?traffic_source=rss"
+    }
+  ],
+  "summary": "当前聚合到 3 条相关报道，覆盖 3 个媒体来源。主线信息显示：Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’。",
+  "analysis": {
+    "story_id": "iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 3 条相关报道，覆盖 3 个媒体来源。主线信息显示：Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+          "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise"
+        ]
+      },
+      {
+        "label": "补充信息",
+        "text": "The Guardian World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+        "citation_ids": [
+          "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "跨国覆盖",
+        "text": "本条故事已被 QA、GB、US 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+          "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise",
+          "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "焦点差异",
+        "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+          "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise",
+          "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 3 条媒体跟进和 3 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+          "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "aljazeera-all:aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+        "source_id": "aljazeera-all",
+        "source_name": "Al Jazeera",
+        "title": "Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/irans-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not?traffic_source=rss",
+        "published_at": "2026-04-09T23:16:47.000Z",
+        "country": "QA",
+        "language": "en"
+      },
+      {
+        "id": "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise",
+        "source_id": "guardian-world",
+        "source_name": "The Guardian World",
+        "title": "Strait of Hormuz not open, Abu Dhabi’s oil chief says as crude prices rise",
+        "url": "https://www.theguardian.com/business/2026/apr/09/oil-price-rises-as-markets-question-durability-of-middle-east-ceasefire-iran",
+        "published_at": "2026-04-09T14:14:06.000Z",
+        "country": "GB",
+        "language": "en"
+      },
+      {
+        "id": "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Iran expert discusses whether the war has made the Iranian regime stronger",
+        "url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger",
+        "published_at": "2026-04-09T08:46:28.000Z",
+        "country": "US",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "cross-border spread"
+}

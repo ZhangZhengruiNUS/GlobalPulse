@@ -1,0 +1,94 @@
+{
+  "story_id": "video-shows-explosion-over-erbil-in-suspected-drone-interception",
+  "title_display": "Video shows explosion over Erbil in suspected drone interception",
+  "category": "global-hot",
+  "member_items": [
+    {
+      "id": "aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception",
+      "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/video-shows-explosion-over-erbil-in-suspected-drone-interception?traffic_source=rss",
+      "title_original": "Video shows explosion over Erbil in suspected drone interception",
+      "published_at": "2026-04-09T23:50:16.000Z",
+      "source_id": "aljazeera-all",
+      "source_name": "Al Jazeera",
+      "country": "QA",
+      "language": "en",
+      "snippet": "Video shows an explosion in the sky above Erbil, in the Kurdish region of northern Iraq.",
+      "entities": [
+        "Video",
+        "Erbil",
+        "Kurdish",
+        "Iraq"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "global-hot"
+    }
+  ],
+  "rank_score": 8.75,
+  "country_spread": [
+    "QA"
+  ],
+  "source_spread": [
+    "Al Jazeera"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-09T23:50:16.000Z",
+      "title": "Video shows explosion over Erbil in suspected drone interception",
+      "source_name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/video-shows-explosion-over-erbil-in-suspected-drone-interception?traffic_source=rss"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Video shows explosion over Erbil in suspected drone interception。",
+  "analysis": {
+    "story_id": "video-shows-explosion-over-erbil-in-suspected-drone-interception",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Video shows explosion over Erbil in suspected drone interception。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+        "citation_ids": [
+          "aljazeera-all:aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "aljazeera-all:aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception",
+        "source_id": "aljazeera-all",
+        "source_name": "Al Jazeera",
+        "title": "Video shows explosion over Erbil in suspected drone interception",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/video-shows-explosion-over-erbil-in-suspected-drone-interception?traffic_source=rss",
+        "published_at": "2026-04-09T23:50:16.000Z",
+        "country": "QA",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

@@ -1,0 +1,96 @@
+{
+  "story_id": "israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon",
+  "title_display": "Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon",
+  "category": "conflict",
+  "member_items": [
+    {
+      "id": "npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon",
+      "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5779000/iran-war-updates",
+      "title_original": "Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon",
+      "published_at": "2026-04-09T09:20:19.000Z",
+      "source_id": "npr-world",
+      "source_name": "NPR World",
+      "country": "US",
+      "language": "en",
+      "snippet": "Israel&apos;s prime minister said his government would begin talks with Lebanon but vowed to continue attacks against the Iran-backed Lebanese militant group Hezbollah, despite a fragile Iran ceasefire.",
+      "entities": [
+        "Israel",
+        "Hezbollah",
+        "Lebanon Israel",
+        "Lebanon",
+        "Iran",
+        "Lebanese"
+      ],
+      "fetch_method": "rss",
+      "category_hint": "conflict"
+    }
+  ],
+  "rank_score": 3.85,
+  "country_spread": [
+    "US"
+  ],
+  "source_spread": [
+    "NPR World"
+  ],
+  "timeline": [
+    {
+      "published_at": "2026-04-09T09:20:19.000Z",
+      "title": "Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon",
+      "source_name": "NPR World",
+      "url": "https://www.npr.org/2026/04/09/nx-s1-5779000/iran-war-updates"
+    }
+  ],
+  "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon。",
+  "analysis": {
+    "story_id": "israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon",
+    "summary_facts": [
+      {
+        "label": "发生了什么",
+        "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon。",
+        "citation_ids": [
+          "npr-world:npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon"
+        ]
+      }
+    ],
+    "perspective_comparison": [
+      {
+        "label": "覆盖集中",
+        "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+        "citation_ids": [
+          "npr-world:npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon"
+        ]
+      }
+    ],
+    "uncertainty_points": [
+      {
+        "label": "待核实点",
+        "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+        "citation_ids": [
+          "npr-world:npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon"
+        ]
+      }
+    ],
+    "public_reaction": [
+      {
+        "label": "公众关注信号",
+        "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+        "citation_ids": [
+          "npr-world:npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "id": "npr-world:npr-world-israel-vows-to-continue-fighting-hezbollah-but-agrees-to-talks-with-lebanon",
+        "source_id": "npr-world",
+        "source_name": "NPR World",
+        "title": "Israel vows to continue fighting Hezbollah but agrees to talks with Lebanon",
+        "url": "https://www.npr.org/2026/04/09/nx-s1-5779000/iran-war-updates",
+        "published_at": "2026-04-09T09:20:19.000Z",
+        "country": "US",
+        "language": "en"
+      }
+    ]
+  },
+  "top_signal": "single-system coverage"
+}

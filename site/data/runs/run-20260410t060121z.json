@@ -1,0 +1,2465 @@
+{
+  "manifest": {
+    "run_id": "run-20260410t060121z",
+    "triggered_by": "codex",
+    "trigger_mode": "codex-manual",
+    "generated_at": "2026-04-10T06:01:21.926Z",
+    "source_counts": {
+      "npr-world": 10,
+      "guardian-world": 18,
+      "aljazeera-all": 18
+    },
+    "story_counts": {
+      "global-hot": 4,
+      "politics": 2,
+      "conflict": 9,
+      "economy": 0,
+      "ai-tech": 5,
+      "climate-energy": 0
+    },
+    "warnings": [
+      "GDELT DOC 2.0 fetch failed: fetch failed",
+      "BBC World fetch failed: fetch failed"
+    ],
+    "output_paths": {
+      "latest": "site/data/latest.json",
+      "run": "site/data/runs/run-20260410t060121z.json",
+      "stories": [
+        "site/data/stories/uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire.json",
+        "site/data/stories/iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war.json",
+        "site/data/stories/riot-police-push-back-protesters-demanding-higher-wages-in-venezuela.json",
+        "site/data/stories/in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is.json",
+        "site/data/stories/australia-news-live-albanese-finalises-fuel-security-deal-with-singapore-dutton-.json",
+        "site/data/stories/us-accused-of-pressuring-latin-america-to-cut-ties-with-cuban-doctors-program.json",
+        "site/data/stories/video-shows-explosion-over-erbil-in-suspected-drone-interception.json",
+        "site/data/stories/chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site.json",
+        "site/data/stories/us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal.json",
+        "site/data/stories/ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia.json",
+        "site/data/stories/judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians.json",
+        "site/data/stories/man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with.json",
+        "site/data/stories/melania-trump-denies-relationship-with-jeffrey-epstein.json",
+        "site/data/stories/real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups.json",
+        "site/data/stories/energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts.json",
+        "site/data/stories/jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97.json",
+        "site/data/stories/palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison.json",
+        "site/data/stories/kuwait-blames-iran-for-drone-strike-iran-denies-responsibility.json",
+        "site/data/stories/how-trump-apos-s-foreign-policy-is-playing-in-north-carolina.json",
+        "site/data/stories/how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table.json"
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "global-hot",
+      "label": "Global Hot",
+      "description": "Cross-category global ranking"
+    },
+    {
+      "id": "politics",
+      "label": "Politics",
+      "description": "Policy, diplomacy, and power shifts"
+    },
+    {
+      "id": "conflict",
+      "label": "Conflict",
+      "description": "War, defense, and geopolitics"
+    },
+    {
+      "id": "economy",
+      "label": "Economy",
+      "description": "Macro, markets, and industry"
+    },
+    {
+      "id": "ai-tech",
+      "label": "AI & Tech",
+      "description": "AI, chips, and strategic technology"
+    },
+    {
+      "id": "climate-energy",
+      "label": "Climate & Energy",
+      "description": "Climate, energy, and resources"
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+      "title_display": "UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire?traffic_source=rss",
+          "title_original": "UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire",
+          "published_at": "2026-04-10T03:13:44.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "As UK PM Keir Starmer arrived in Doha as part of a Gulf tour he discussed efforts to secure the US-Iran ceasefire.",
+          "entities": [
+            "Keir Starmer",
+            "Gulf",
+            "Iran",
+            "As",
+            "Doha"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire",
+          "canonical_url": "https://www.aljazeera.com/economy/2026/4/10/shipping-in-strait-of-hormuz-at-a-trickle-despite-us-iran-ceasefire?traffic_source=rss",
+          "title_original": "Shipping in Strait of Hormuz at a standstill despite US-Iran ceasefire",
+          "published_at": "2026-04-10T02:47:13.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Washington and Tehran accuse each other of not honouring truce agreement.",
+          "entities": [
+            "Shipping",
+            "Strait",
+            "Hormuz",
+            "Iran",
+            "Washington",
+            "Tehran"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/4/10/iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks?traffic_source=rss",
+          "title_original": "Iran war live: Israeli attacks on Lebanon threaten US-Iran ceasefire talks",
+          "published_at": "2026-04-10T00:00:00.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Iran’s parliament speaker Mohammad Bagher Ghalibaf warns ‘time is running out’ amid Israel’s attacks on Lebanon.",
+          "entities": [
+            "Iran",
+            "Israeli",
+            "Lebanon",
+            "Mohammad Bagher Ghalibaf",
+            "Israel"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "aljazeera-all-us-iran-ceasefire-uncertainty-over-what-s-next",
+          "canonical_url": "https://www.aljazeera.com/video/this-is-america/2026/4/9/us-iran-ceasefire-uncertainty-over-whats-next?traffic_source=rss",
+          "title_original": "US-Iran ceasefire: Uncertainty over what’s next",
+          "published_at": "2026-04-09T22:48:25.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Two‑week US‑Iran ceasefire pauses war; “who won?” unresolved as Hormuz, Lebanon strikes, Iran capabilities persist.",
+          "entities": [
+            "Iran",
+            "Uncertainty",
+            "Two",
+            "Hormuz",
+            "Lebanon"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-a-fragile-ceasefire-and-emboldened-iran",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5779231/a-fragile-ceasefire-and-emboldened-iran",
+          "title_original": "A fragile ceasefire and emboldened Iran",
+          "published_at": "2026-04-09T21:14:03.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "NPR&apos;s Mary Louise Kelly talks with International correspondent Daniel Estrin about how the US-Iran-Israel ceasefire is being received in Israel.",
+          "entities": [
+            "Iran",
+            "Mary Louise Kelly",
+            "International",
+            "Daniel Estrin",
+            "Israel"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-iran-u-s-ceasefire-off-to-a-shaky-start-and-bill-gates-to-testify-in-epstein-pro",
+          "canonical_url": "https://www.npr.org/2026/04/09/g-s1-116863/up-first-newsletter-iran-us-israel-ceasefire-nato-teen-birth-rates-bill-gates",
+          "title_original": "Iran-U.S. ceasefire off to a shaky start. And, Bill Gates to testify in Epstein probe",
+          "published_at": "2026-04-09T12:02:03.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Attacks persist across the Middle East despite the two-week ceasefire deal between the U.S. and Iran. And, Bill Gates is set to testify in the investigation of the late sex offender Jeffrey Epstein.",
+          "entities": [
+            "Iran",
+            "And",
+            "Bill Gates",
+            "Epstein",
+            "Attacks",
+            "Middle East",
+            "Jeffrey Epstein"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "guardian-world-who-can-claim-victory-if-iran-ceasefire-holds-an-early-winner-is-china",
+          "canonical_url": "https://www.theguardian.com/world/2026/apr/09/who-can-claim-victory-iran-ceasefire-china",
+          "title_original": "Who can claim victory if Iran ceasefire holds? An early winner is China",
+          "published_at": "2026-04-09T09:22:58.000Z",
+          "source_id": "guardian-world",
+          "source_name": "The Guardian World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "&lt;p&gt;Beijing’s powerbrokers are credited with winning Iran over, although one analyst says they were ‘pushing an open door’&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/world/live/2026/apr/09/iran-war-ceasefire-live-strait-of-hormuz-israel-strikes-middle-east-crisis-latest-news\"&gt;Middle East crisis – live updates&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;As the world struggles to make sense of what, if anything, was achieved by the &lt;a href=\"https://www.theguardian.com/us-news/2026/apr/07/trump-iran-war-ceasefire\"&gt;ceasefire deal&lt;/a&gt; announced by the US and Iran on Tuesday, one major power that stands to win regardless is China.&lt;/p&gt;&lt;p&gt;Beijing’s powerbrokers are being credited with pushing Iran towards agreeing to the ceasefire, bolstering its status as a regional mediator. In China’s tightly censored domestic media, articles basking in the glory of China being the grown-up in the room at a time of international crisis were allowed to circulate.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/world/2026/apr/09/who-can-claim-victory-iran-ceasefire-china\"&gt;Continue reading...&lt;/a&gt;",
+          "entities": [
+            "Who",
+            "Iran",
+            "An",
+            "China",
+            "Beijing",
+            "Middle East",
+            "As",
+            "Tuesday"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 25.17,
+      "country_spread": [
+        "QA",
+        "US",
+        "GB"
+      ],
+      "source_spread": [
+        "Al Jazeera",
+        "NPR World",
+        "The Guardian World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T09:22:58.000Z",
+          "title": "Who can claim victory if Iran ceasefire holds? An early winner is China",
+          "source_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/apr/09/who-can-claim-victory-iran-ceasefire-china"
+        },
+        {
+          "published_at": "2026-04-09T12:02:03.000Z",
+          "title": "Iran-U.S. ceasefire off to a shaky start. And, Bill Gates to testify in Epstein probe",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/g-s1-116863/up-first-newsletter-iran-us-israel-ceasefire-nato-teen-birth-rates-bill-gates"
+        },
+        {
+          "published_at": "2026-04-09T21:14:03.000Z",
+          "title": "A fragile ceasefire and emboldened Iran",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5779231/a-fragile-ceasefire-and-emboldened-iran"
+        },
+        {
+          "published_at": "2026-04-09T22:48:25.000Z",
+          "title": "US-Iran ceasefire: Uncertainty over what’s next",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/this-is-america/2026/4/9/us-iran-ceasefire-uncertainty-over-whats-next?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-10T00:00:00.000Z",
+          "title": "Iran war live: Israeli attacks on Lebanon threaten US-Iran ceasefire talks",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/4/10/iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-10T02:47:13.000Z",
+          "title": "Shipping in Strait of Hormuz at a standstill despite US-Iran ceasefire",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/4/10/shipping-in-strait-of-hormuz-at-a-trickle-despite-us-iran-ceasefire?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-10T03:13:44.000Z",
+          "title": "UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 7 条相关报道，覆盖 3 个媒体来源。主线信息显示：UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire。",
+      "analysis": {
+        "story_id": "uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 7 条相关报道，覆盖 3 个媒体来源。主线信息显示：UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+              "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "Al Jazeera 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "跨国覆盖",
+            "text": "本条故事已被 QA、US、GB 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+              "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire",
+              "aljazeera-all:aljazeera-all-iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+              "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire",
+              "aljazeera-all:aljazeera-all-iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 7 条媒体跟进和 3 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+              "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "UK PM Keir Starmer visits Gulf to shore up ‘fragile’ US-Iran ceasefire",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/uk-pm-keir-starmer-visits-gulf-to-shore-up-fragile-us-iran-ceasefire?traffic_source=rss",
+            "published_at": "2026-04-10T03:13:44.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-shipping-in-strait-of-hormuz-at-a-standstill-despite-us-iran-ceasefire",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Shipping in Strait of Hormuz at a standstill despite US-Iran ceasefire",
+            "url": "https://www.aljazeera.com/economy/2026/4/10/shipping-in-strait-of-hormuz-at-a-trickle-despite-us-iran-ceasefire?traffic_source=rss",
+            "published_at": "2026-04-10T02:47:13.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Iran war live: Israeli attacks on Lebanon threaten US-Iran ceasefire talks",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/4/10/iran-war-live-israeli-attacks-on-lebanon-threaten-us-iran-ceasefire-talks?traffic_source=rss",
+            "published_at": "2026-04-10T00:00:00.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-us-iran-ceasefire-uncertainty-over-what-s-next",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "US-Iran ceasefire: Uncertainty over what’s next",
+            "url": "https://www.aljazeera.com/video/this-is-america/2026/4/9/us-iran-ceasefire-uncertainty-over-whats-next?traffic_source=rss",
+            "published_at": "2026-04-09T22:48:25.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-a-fragile-ceasefire-and-emboldened-iran",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "A fragile ceasefire and emboldened Iran",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5779231/a-fragile-ceasefire-and-emboldened-iran",
+            "published_at": "2026-04-09T21:14:03.000Z",
+            "country": "US",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-iran-u-s-ceasefire-off-to-a-shaky-start-and-bill-gates-to-testify-in-epstein-pro",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Iran-U.S. ceasefire off to a shaky start. And, Bill Gates to testify in Epstein probe",
+            "url": "https://www.npr.org/2026/04/09/g-s1-116863/up-first-newsletter-iran-us-israel-ceasefire-nato-teen-birth-rates-bill-gates",
+            "published_at": "2026-04-09T12:02:03.000Z",
+            "country": "US",
+            "language": "en"
+          },
+          {
+            "id": "guardian-world:guardian-world-who-can-claim-victory-if-iran-ceasefire-holds-an-early-winner-is-china",
+            "source_id": "guardian-world",
+            "source_name": "The Guardian World",
+            "title": "Who can claim victory if Iran ceasefire holds? An early winner is China",
+            "url": "https://www.theguardian.com/world/2026/apr/09/who-can-claim-victory-iran-ceasefire-china",
+            "published_at": "2026-04-09T09:22:58.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "cross-border spread"
+    },
+    {
+      "story_id": "iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+      "title_display": "Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/irans-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not?traffic_source=rss",
+          "title_original": "Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’",
+          "published_at": "2026-04-09T23:16:47.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Iranian state TV has read out a message from new Supreme Leader Mojtaba Khamenei which says Iran ‘does not want war’.",
+          "entities": [
+            "Iran",
+            "Supreme Leader Mojtaba",
+            "Khamenei",
+            "Iranian"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise",
+          "canonical_url": "https://www.theguardian.com/business/2026/apr/09/oil-price-rises-as-markets-question-durability-of-middle-east-ceasefire-iran",
+          "title_original": "Strait of Hormuz not open, Abu Dhabi’s oil chief says as crude prices rise",
+          "published_at": "2026-04-09T14:14:06.000Z",
+          "source_id": "guardian-world",
+          "source_name": "The Guardian World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "&lt;p&gt;Uncertainty over US-Iran ceasefire pushes price of Brent crude towards $100 a barrel&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/business/live/2026/apr/09/oil-stocks-fall-fragile-ceasefire-middle-east-business-news#maincontent\"&gt;Business live – latest updates&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/world/live/2026/apr/09/iran-war-ceasefire-live-strait-of-hormuz-israel-strikes-middle-east-crisis-latest-news\"&gt;Middle East crisis – live updates&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The boss of Abu Dhabi’s state-owned oil company has said the strait of Hormuz is “not open” despite the US-Iran ceasefire agreed earlier this week, as uncertainty over the truce pushed the price of Brent crude towards $100 a barrel on Thursday.&lt;/p&gt;&lt;p&gt;Sultan Al Jaber, the chief executive officer of the Abu Dhabi National Oil Company (Adnoc), said passage through the crucial waterway was subject to “permission, conditions and political leverage” by Iran. He said energy security and global economic stability depended on the strait being opened “fully, unconditionally and without restriction”.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/business/2026/apr/09/oil-price-rises-as-markets-question-durability-of-middle-east-ceasefire-iran\"&gt;Continue reading...&lt;/a&gt;",
+          "entities": [
+            "Strait",
+            "Hormuz",
+            "Abu Dhabi",
+            "Uncertainty",
+            "Iran",
+            "Brent",
+            "Business",
+            "Middle East"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger",
+          "title_original": "Iran expert discusses whether the war has made the Iranian regime stronger",
+          "published_at": "2026-04-09T08:46:28.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Iran expert Vali Nasr of Johns Hopkins University discusses whether the U.S. and Israel&apos;s war with Iran has made the Iranian regime stronger.",
+          "entities": [
+            "Iran",
+            "Iranian",
+            "Vali Nasr",
+            "Johns Hopkins University",
+            "Israel"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 17.44,
+      "country_spread": [
+        "QA",
+        "GB",
+        "US"
+      ],
+      "source_spread": [
+        "Al Jazeera",
+        "The Guardian World",
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T08:46:28.000Z",
+          "title": "Iran expert discusses whether the war has made the Iranian regime stronger",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger"
+        },
+        {
+          "published_at": "2026-04-09T14:14:06.000Z",
+          "title": "Strait of Hormuz not open, Abu Dhabi’s oil chief says as crude prices rise",
+          "source_name": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/apr/09/oil-price-rises-as-markets-question-durability-of-middle-east-ceasefire-iran"
+        },
+        {
+          "published_at": "2026-04-09T23:16:47.000Z",
+          "title": "Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/irans-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 3 条相关报道，覆盖 3 个媒体来源。主线信息显示：Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’。",
+      "analysis": {
+        "story_id": "iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 3 条相关报道，覆盖 3 个媒体来源。主线信息显示：Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+              "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "The Guardian World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "跨国覆盖",
+            "text": "本条故事已被 QA、GB、US 等国家或地区来源持续跟进，说明它不只是单一媒体系统内部的热点。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+              "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise",
+              "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+              "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise",
+              "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 3 条媒体跟进和 3 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+              "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-iran-s-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not-war",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Iran’s Supreme Leader Mojtaba Khamenei says ‘we seek compensation, not war’",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/irans-supreme-leader-mojtaba-khamenei-says-we-seek-compensation-not?traffic_source=rss",
+            "published_at": "2026-04-09T23:16:47.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "guardian-world:guardian-world-strait-of-hormuz-not-open-abu-dhabi-s-oil-chief-says-as-crude-prices-rise",
+            "source_id": "guardian-world",
+            "source_name": "The Guardian World",
+            "title": "Strait of Hormuz not open, Abu Dhabi’s oil chief says as crude prices rise",
+            "url": "https://www.theguardian.com/business/2026/apr/09/oil-price-rises-as-markets-question-durability-of-middle-east-ceasefire-iran",
+            "published_at": "2026-04-09T14:14:06.000Z",
+            "country": "GB",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-iran-expert-discusses-whether-the-war-has-made-the-iranian-regime-stronger",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Iran expert discusses whether the war has made the Iranian regime stronger",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5777657/expert-discusses-whether-the-war-has-made-irans-regime-stronger",
+            "published_at": "2026-04-09T08:46:28.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "cross-border spread"
+    },
+    {
+      "story_id": "riot-police-push-back-protesters-demanding-higher-wages-in-venezuela",
+      "title_display": "Riot police push back protesters demanding higher wages in Venezuela",
+      "category": "global-hot",
+      "member_items": [
+        {
+          "id": "aljazeera-all-riot-police-push-back-protesters-demanding-higher-wages-in-venezuela",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/riot-police-push-back-protesters-demanding-higher-wages-in-venezuela?traffic_source=rss",
+          "title_original": "Riot police push back protesters demanding higher wages in Venezuela",
+          "published_at": "2026-04-10T02:21:29.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Police pushed back protesters in Venezuela’s capital as they demanded an increase to the minimum wage.",
+          "entities": [
+            "Riot",
+            "Venezuela Police",
+            "Venezuela"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "global-hot"
+        },
+        {
+          "id": "aljazeera-all-police-in-venezuela-block-protesters-calling-for-higher-wages-pensions",
+          "canonical_url": "https://www.aljazeera.com/news/2026/4/9/police-in-venezuela-block-protesters-calling-for-higher-wages-pensions?traffic_source=rss",
+          "title_original": "Police in Venezuela block protesters calling for higher wages, pensions",
+          "published_at": "2026-04-09T22:50:43.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Cost of living issues have persisted in Venezuela since the US abducted former President Nicolas Maduro in January.",
+          "entities": [
+            "Police",
+            "Venezuela",
+            "Cost",
+            "President Nicolas Maduro",
+            "January"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "politics"
+        }
+      ],
+      "rank_score": 12.3,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T22:50:43.000Z",
+          "title": "Police in Venezuela block protesters calling for higher wages, pensions",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/9/police-in-venezuela-block-protesters-calling-for-higher-wages-pensions?traffic_source=rss"
+        },
+        {
+          "published_at": "2026-04-10T02:21:29.000Z",
+          "title": "Riot police push back protesters demanding higher wages in Venezuela",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/riot-police-push-back-protesters-demanding-higher-wages-in-venezuela?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：Riot police push back protesters demanding higher wages in Venezuela。",
+      "analysis": {
+        "story_id": "riot-police-push-back-protesters-demanding-higher-wages-in-venezuela",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：Riot police push back protesters demanding higher wages in Venezuela。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-riot-police-push-back-protesters-demanding-higher-wages-in-venezuela",
+              "aljazeera-all:aljazeera-all-police-in-venezuela-block-protesters-calling-for-higher-wages-pensions"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "Al Jazeera 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-police-in-venezuela-block-protesters-calling-for-higher-wages-pensions"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-riot-police-push-back-protesters-demanding-higher-wages-in-venezuela",
+              "aljazeera-all:aljazeera-all-police-in-venezuela-block-protesters-calling-for-higher-wages-pensions"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-riot-police-push-back-protesters-demanding-higher-wages-in-venezuela",
+              "aljazeera-all:aljazeera-all-police-in-venezuela-block-protesters-calling-for-higher-wages-pensions"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-riot-police-push-back-protesters-demanding-higher-wages-in-venezuela",
+              "aljazeera-all:aljazeera-all-police-in-venezuela-block-protesters-calling-for-higher-wages-pensions"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-riot-police-push-back-protesters-demanding-higher-wages-in-venezuela",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Riot police push back protesters demanding higher wages in Venezuela",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/riot-police-push-back-protesters-demanding-higher-wages-in-venezuela?traffic_source=rss",
+            "published_at": "2026-04-10T02:21:29.000Z",
+            "country": "QA",
+            "language": "en"
+          },
+          {
+            "id": "aljazeera-all:aljazeera-all-police-in-venezuela-block-protesters-calling-for-higher-wages-pensions",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Police in Venezuela block protesters calling for higher wages, pensions",
+            "url": "https://www.aljazeera.com/news/2026/4/9/police-in-venezuela-block-protesters-calling-for-higher-wages-pensions?traffic_source=rss",
+            "published_at": "2026-04-09T22:50:43.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+      "title_display": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+      "category": "ai-tech",
+      "member_items": [
+        {
+          "id": "npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777584/trump-administration-soft-power",
+          "title_original": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+          "published_at": "2026-04-09T15:21:57.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "The U.S. government long saw giving international aid as a way to build goodwill throughout the world. Did it work? And what does the reducing of foreign aid mean for that effort now?",
+          "entities": [
+            "In",
+            "Trump",
+            "But",
+            "The",
+            "Did",
+            "And"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "ai-tech"
+        },
+        {
+          "id": "npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777600/trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+          "title_original": "Trump meets with NATO chief about the future of the partnership",
+          "published_at": "2026-04-09T10:46:54.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "President Trump met with NATO Secretary General Mark Rutte Wednesday to discuss the future partnership after Trump disparaged the alliance.",
+          "entities": [
+            "Trump",
+            "President Trump",
+            "Secretary General Mark",
+            "Rutte Wednesday"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 11.5,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T10:46:54.000Z",
+          "title": "Trump meets with NATO chief about the future of the partnership",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5777600/trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+        },
+        {
+          "published_at": "2026-04-09T15:21:57.000Z",
+          "title": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5777584/trump-administration-soft-power"
+        }
+      ],
+      "summary": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?。",
+      "analysis": {
+        "story_id": "in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?。",
+            "citation_ids": [
+              "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+              "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "NPR World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+              "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+              "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+              "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-in-the-trump-era-everybody-apos-s-talking-about-apos-soft-power-apos-but-what-is",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "In the Trump era, everybody&apos;s talking about &apos;soft power.&apos; But ... what is it exactly?",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5777584/trump-administration-soft-power",
+            "published_at": "2026-04-09T15:21:57.000Z",
+            "country": "US",
+            "language": "en"
+          },
+          {
+            "id": "npr-world:npr-world-trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Trump meets with NATO chief about the future of the partnership",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5777600/trump-meets-with-nato-chief-about-the-future-of-the-partnership",
+            "published_at": "2026-04-09T10:46:54.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "australia-news-live-albanese-finalises-fuel-security-deal-with-singapore-dutton-",
+      "title_display": "Australia news live: Albanese finalises fuel security deal with Singapore; Dutton given key board appointment by Queensland government",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "guardian-world-australia-news-live-albanese-finalises-fuel-security-deal-with-singapore-dutton-",
+          "canonical_url": "https://www.theguardian.com/australia-news/live/2026/apr/10/anthony-albanese-singapore-visit-fuel-crisis-petrol-prices-labor-coalition-political-reactions-us-israel-war-iran-lebanon-ntwnfb",
+          "title_original": "Australia news live: Albanese finalises fuel security deal with Singapore; Dutton given key board appointment by Queensland government",
+          "published_at": "2026-04-10T05:54:56.000Z",
+          "source_id": "guardian-world",
+          "source_name": "The Guardian World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "&lt;p&gt;Follow updates live&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;breaking news email&lt;/a&gt;, &lt;a href=\"https://app.adjust.com/w4u7jx3\"&gt;free app&lt;/a&gt; or &lt;a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Head of IMF says Iran war will permanently scar global economy even if peace is reached&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The head of the International Monetary Fund has warned that the Iran war will permanently scar the global economy even if a durable peace deal in the Middle East can be reached.&lt;/p&gt;&lt;p&gt;But now, even our most hopeful scenario involves a growth downgrade. Even in a best case, there will be no neat and clean return to the status quo.&lt;/p&gt;&lt;p&gt;Penny Wong’s previous statements, whether it’s concerned or gravely concerned, have had no effect.&lt;/p&gt;&lt;p&gt;But cancelling more than a billion dollars in Israeli arms contracts – that would not only respond to the moral situation of the appalling Israeli military attacks, it would also have the benefit of putting a very real material pressure on Israel to pull back from what is a disastrous, illegal, immoral war in Lebanon that is threatening the entire globe’s peace.&lt;/p&gt;&lt;p&gt;We should not be buying weapons that have been tested by Israeli defence manufacturers in conflicts like Gaza and Lebanon, and we should not be contributing any weapons parts.&lt;/p&gt;&lt;p&gt;Right now it also would have the important additional benefit of making it clear to Israel that this comes at a direct and real cost to them.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/australia-news/live/2026/apr/10/anthony-albanese-singapore-visit-fuel-crisis-petrol-prices-labor-coalition-political-reactions-us-israel-war-iran-lebanon-ntwnfb\"&gt;Continue reading...&lt;/a&gt;",
+          "entities": [
+            "Australia",
+            "Albanese",
+            "Singapore",
+            "Dutton",
+            "Queensland",
+            "Follow",
+            "Get",
+            "Head"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        },
+        {
+          "id": "guardian-world-australia-fuel-watch-tracker-check-current-petrol-and-diesel-prices-service-stat",
+          "canonical_url": "https://www.theguardian.com/australia-news/2026/apr/10/fuel-prices-tracker-watch-petrol-diesel-australia-shortage-reserves",
+          "title_original": "Australia fuel watch tracker: check current petrol and diesel prices, service station outages and shipments – in charts",
+          "published_at": "2026-04-10T05:44:56.000Z",
+          "source_id": "guardian-world",
+          "source_name": "The Guardian World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "&lt;p&gt;How much fuel does Australia have left today, and when could we run out? Track how much petrol and diesel prices have risen near you in Sydney, Melbourne and across the country.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;breaking news email&lt;/a&gt;, &lt;a href=\"https://app.adjust.com/w4u7jx3\"&gt;free app&lt;/a&gt; or &lt;a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Hundreds of service stations across Australia have run empty, fuel prices are elevated and oil shipments have been cancelled.&lt;/p&gt;&lt;p&gt;Australia is battling a fuel crisis as Iran’s closure of the strait of Hormuz continues to bite. The federal government has &lt;a href=\"https://www.theguardian.com/australia-news/2026/mar/13/australia-to-release-nearly-20-of-fuel-stockpile-as-bowen-insists-country-nowhere-near-running-out\"&gt;released&lt;/a&gt; fuel reserves, cut fuel excise taxes and rolled out a &lt;a href=\"https://www.theguardian.com/australia-news/2026/mar/30/fuel-crisis-australia-government-measures-excise-explained-petrol-prices-cheaper\"&gt;national fuel security plan&lt;/a&gt;.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/australia-news/2026/apr/10/fuel-prices-tracker-watch-petrol-diesel-australia-shortage-reserves\"&gt;Continue reading...&lt;/a&gt;",
+          "entities": [
+            "Australia",
+            "How",
+            "Track",
+            "Sydney",
+            "Melbourne",
+            "Get",
+            "Hundreds",
+            "Iran"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 9.18,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "The Guardian World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-10T05:44:56.000Z",
+          "title": "Australia fuel watch tracker: check current petrol and diesel prices, service station outages and shipments – in charts",
+          "source_name": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/apr/10/fuel-prices-tracker-watch-petrol-diesel-australia-shortage-reserves"
+        },
+        {
+          "published_at": "2026-04-10T05:54:56.000Z",
+          "title": "Australia news live: Albanese finalises fuel security deal with Singapore; Dutton given key board appointment by Queensland government",
+          "source_name": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/live/2026/apr/10/anthony-albanese-singapore-visit-fuel-crisis-petrol-prices-labor-coalition-political-reactions-us-israel-war-iran-lebanon-ntwnfb"
+        }
+      ],
+      "summary": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：Australia news live: Albanese finalises fuel security deal with Singapore; Dutton given key board appointment by Queensland government。",
+      "analysis": {
+        "story_id": "australia-news-live-albanese-finalises-fuel-security-deal-with-singapore-dutton-",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 2 条相关报道，覆盖 1 个媒体来源。主线信息显示：Australia news live: Albanese finalises fuel security deal with Singapore; Dutton given key board appointment by Queensland government。",
+            "citation_ids": [
+              "guardian-world:guardian-world-australia-news-live-albanese-finalises-fuel-security-deal-with-singapore-dutton-",
+              "guardian-world:guardian-world-australia-fuel-watch-tracker-check-current-petrol-and-diesel-prices-service-stat"
+            ]
+          },
+          {
+            "label": "补充信息",
+            "text": "The Guardian World 提供了额外时间线或背景信息，说明事件仍在持续演进。",
+            "citation_ids": [
+              "guardian-world:guardian-world-australia-fuel-watch-tracker-check-current-petrol-and-diesel-prices-service-stat"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "guardian-world:guardian-world-australia-news-live-albanese-finalises-fuel-security-deal-with-singapore-dutton-",
+              "guardian-world:guardian-world-australia-fuel-watch-tracker-check-current-petrol-and-diesel-prices-service-stat"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "焦点差异",
+            "text": "不同来源对同一事件的标题焦点并不完全一致，人工审阅时应区分事实差异与编辑角度差异。",
+            "citation_ids": [
+              "guardian-world:guardian-world-australia-news-live-albanese-finalises-fuel-security-deal-with-singapore-dutton-",
+              "guardian-world:guardian-world-australia-fuel-watch-tracker-check-current-petrol-and-diesel-prices-service-stat"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 2 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "guardian-world:guardian-world-australia-news-live-albanese-finalises-fuel-security-deal-with-singapore-dutton-",
+              "guardian-world:guardian-world-australia-fuel-watch-tracker-check-current-petrol-and-diesel-prices-service-stat"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "guardian-world:guardian-world-australia-news-live-albanese-finalises-fuel-security-deal-with-singapore-dutton-",
+            "source_id": "guardian-world",
+            "source_name": "The Guardian World",
+            "title": "Australia news live: Albanese finalises fuel security deal with Singapore; Dutton given key board appointment by Queensland government",
+            "url": "https://www.theguardian.com/australia-news/live/2026/apr/10/anthony-albanese-singapore-visit-fuel-crisis-petrol-prices-labor-coalition-political-reactions-us-israel-war-iran-lebanon-ntwnfb",
+            "published_at": "2026-04-10T05:54:56.000Z",
+            "country": "GB",
+            "language": "en"
+          },
+          {
+            "id": "guardian-world:guardian-world-australia-fuel-watch-tracker-check-current-petrol-and-diesel-prices-service-stat",
+            "source_id": "guardian-world",
+            "source_name": "The Guardian World",
+            "title": "Australia fuel watch tracker: check current petrol and diesel prices, service station outages and shipments – in charts",
+            "url": "https://www.theguardian.com/australia-news/2026/apr/10/fuel-prices-tracker-watch-petrol-diesel-australia-shortage-reserves",
+            "published_at": "2026-04-10T05:44:56.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "us-accused-of-pressuring-latin-america-to-cut-ties-with-cuban-doctors-program",
+      "title_display": "US accused of pressuring Latin America to cut ties with Cuban doctors program",
+      "category": "ai-tech",
+      "member_items": [
+        {
+          "id": "guardian-world-us-accused-of-pressuring-latin-america-to-cut-ties-with-cuban-doctors-program",
+          "canonical_url": "https://www.theguardian.com/world/2026/apr/09/us-cuban-doctors-program",
+          "title_original": "US accused of pressuring Latin America to cut ties with Cuban doctors program",
+          "published_at": "2026-04-09T17:59:43.000Z",
+          "source_id": "guardian-world",
+          "source_name": "The Guardian World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "&lt;p&gt;Cuba accuses US of ‘extorting’ countries in pushing them to axe deals with Havana to send doctors on medical missions&lt;/p&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/world/cuba\"&gt;Cuba’s&lt;/a&gt; foreign minister has accused the United States of “extorting” Latin American countries by putting pressure on them to cancel &lt;a href=\"https://www.theguardian.com/global-development/2020/feb/11/trump-puts-cuban-doctors-in-firing-line-as-heat-turned-up-on-island-economy\"&gt;decades-old deals&lt;/a&gt; with Havana for the supply of doctors.&lt;/p&gt;&lt;p&gt;Bruno Rodríguez said the United States was trying to “strangle” the economy of the communist island, which earns billions from its foreign medical missions, after several countries stopped deploying Cuban doctors.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/world/2026/apr/09/us-cuban-doctors-program\"&gt;Continue reading...&lt;/a&gt;",
+          "entities": [
+            "Latin America",
+            "Cuban",
+            "Cuba",
+            "Havana",
+            "United States",
+            "Latin American",
+            "Bruno Rodr",
+            "Continue"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "ai-tech"
+        }
+      ],
+      "rank_score": 8.83,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "The Guardian World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T17:59:43.000Z",
+          "title": "US accused of pressuring Latin America to cut ties with Cuban doctors program",
+          "source_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/apr/09/us-cuban-doctors-program"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：US accused of pressuring Latin America to cut ties with Cuban doctors program。",
+      "analysis": {
+        "story_id": "us-accused-of-pressuring-latin-america-to-cut-ties-with-cuban-doctors-program",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：US accused of pressuring Latin America to cut ties with Cuban doctors program。",
+            "citation_ids": [
+              "guardian-world:guardian-world-us-accused-of-pressuring-latin-america-to-cut-ties-with-cuban-doctors-program"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "guardian-world:guardian-world-us-accused-of-pressuring-latin-america-to-cut-ties-with-cuban-doctors-program"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "guardian-world:guardian-world-us-accused-of-pressuring-latin-america-to-cut-ties-with-cuban-doctors-program"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "guardian-world:guardian-world-us-accused-of-pressuring-latin-america-to-cut-ties-with-cuban-doctors-program"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "guardian-world:guardian-world-us-accused-of-pressuring-latin-america-to-cut-ties-with-cuban-doctors-program",
+            "source_id": "guardian-world",
+            "source_name": "The Guardian World",
+            "title": "US accused of pressuring Latin America to cut ties with Cuban doctors program",
+            "url": "https://www.theguardian.com/world/2026/apr/09/us-cuban-doctors-program",
+            "published_at": "2026-04-09T17:59:43.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "video-shows-explosion-over-erbil-in-suspected-drone-interception",
+      "title_display": "Video shows explosion over Erbil in suspected drone interception",
+      "category": "global-hot",
+      "member_items": [
+        {
+          "id": "aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/video-shows-explosion-over-erbil-in-suspected-drone-interception?traffic_source=rss",
+          "title_original": "Video shows explosion over Erbil in suspected drone interception",
+          "published_at": "2026-04-09T23:50:16.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Video shows an explosion in the sky above Erbil, in the Kurdish region of northern Iraq.",
+          "entities": [
+            "Video",
+            "Erbil",
+            "Kurdish",
+            "Iraq"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "global-hot"
+        }
+      ],
+      "rank_score": 8.75,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T23:50:16.000Z",
+          "title": "Video shows explosion over Erbil in suspected drone interception",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/video-shows-explosion-over-erbil-in-suspected-drone-interception?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Video shows explosion over Erbil in suspected drone interception。",
+      "analysis": {
+        "story_id": "video-shows-explosion-over-erbil-in-suspected-drone-interception",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Video shows explosion over Erbil in suspected drone interception。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-video-shows-explosion-over-erbil-in-suspected-drone-interception",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Video shows explosion over Erbil in suspected drone interception",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/video-shows-explosion-over-erbil-in-suspected-drone-interception?traffic_source=rss",
+            "published_at": "2026-04-09T23:50:16.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site",
+      "title_display": "Chile’s far-right government rips up plan for memorial at Pinochet torture site",
+      "category": "politics",
+      "member_items": [
+        {
+          "id": "guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site",
+          "canonical_url": "https://www.theguardian.com/world/2026/apr/08/chile-torture-paul-schafer-villa-baviera",
+          "title_original": "Chile’s far-right government rips up plan for memorial at Pinochet torture site",
+          "published_at": "2026-04-08T13:00:32.000Z",
+          "source_id": "guardian-world",
+          "source_name": "The Guardian World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "&lt;p&gt;New administration reverses expropriation of property founded by ex-Nazi Paul Schäfer, leaving victims in limbo&lt;/p&gt;&lt;p&gt;With its Germanic crosses and colourful toy-town facades, the village square of the tiny Chilean settlement of Villa Baviera gives little indication of the horrors of its past.&lt;/p&gt;&lt;p&gt;Until 1991, this cattle town of a few hundred people was a compound known as Colonia Dignidad. Its leader, Paul Schäfer, a former Nazi and weapons smuggler, bought a swathe of land in the valley in 1961, eventually holding as many as 300 people in a fenced enclave with minimal contact with the outside world. He sexually abused and even tortured the children in the camp.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/world/2026/apr/08/chile-torture-paul-schafer-villa-baviera\"&gt;Continue reading...&lt;/a&gt;",
+          "entities": [
+            "Chile",
+            "Pinochet",
+            "New",
+            "Nazi Paul Sch",
+            "With",
+            "Germanic",
+            "Chilean",
+            "Villa Baviera"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "politics"
+        }
+      ],
+      "rank_score": 8.28,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "The Guardian World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-08T13:00:32.000Z",
+          "title": "Chile’s far-right government rips up plan for memorial at Pinochet torture site",
+          "source_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/apr/08/chile-torture-paul-schafer-villa-baviera"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Chile’s far-right government rips up plan for memorial at Pinochet torture site。",
+      "analysis": {
+        "story_id": "chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Chile’s far-right government rips up plan for memorial at Pinochet torture site。",
+            "citation_ids": [
+              "guardian-world:guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "guardian-world:guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "guardian-world:guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "guardian-world:guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "guardian-world:guardian-world-chile-s-far-right-government-rips-up-plan-for-memorial-at-pinochet-torture-site",
+            "source_id": "guardian-world",
+            "source_name": "The Guardian World",
+            "title": "Chile’s far-right government rips up plan for memorial at Pinochet torture site",
+            "url": "https://www.theguardian.com/world/2026/apr/08/chile-torture-paul-schafer-villa-baviera",
+            "published_at": "2026-04-08T13:00:32.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal",
+      "title_display": "US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal",
+      "category": "politics",
+      "member_items": [
+        {
+          "id": "guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal",
+          "canonical_url": "https://www.theguardian.com/us-news/2026/apr/07/kilmar-abrego-garcia-liberia-deportation",
+          "title_original": "US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal",
+          "published_at": "2026-04-07T22:06:51.000Z",
+          "source_id": "guardian-world",
+          "source_name": "The Guardian World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "&lt;p&gt;Man born in El Salvador has been fighting removal to series of ‘third’ countries after mistaken deportation last year&lt;/p&gt;&lt;p&gt;US government attorneys on Tuesday told a federal judge the Department of Homeland Security still intends to deport Kilmar Ábrego García to Liberia, despite a new agreement with Costa Rica to accept deportees who cannot legally be returned to their home countries.&lt;/p&gt;&lt;p&gt;The Salvadorian national’s case has become a focal point in the immigration debate after he was mistakenly deported to El Salvador last year. Since his return, he has been fighting a second deportation to a series of African countries proposed by homeland security officials.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/us-news/2026/apr/07/kilmar-abrego-garcia-liberia-deportation\"&gt;Continue reading...&lt;/a&gt;",
+          "entities": [
+            "Kilmar",
+            "Garc",
+            "Liberia",
+            "Costa Rica",
+            "Man",
+            "El Salvador",
+            "Tuesday",
+            "Department"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "politics"
+        }
+      ],
+      "rank_score": 7.13,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "The Guardian World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-07T22:06:51.000Z",
+          "title": "US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal",
+          "source_name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/apr/07/kilmar-abrego-garcia-liberia-deportation"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal。",
+      "analysis": {
+        "story_id": "us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal。",
+            "citation_ids": [
+              "guardian-world:guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "guardian-world:guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "guardian-world:guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于较高状态。",
+            "citation_ids": [
+              "guardian-world:guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "guardian-world:guardian-world-us-seeks-to-deport-kilmar-brego-garc-a-to-liberia-despite-new-costa-rica-deal",
+            "source_id": "guardian-world",
+            "source_name": "The Guardian World",
+            "title": "US seeks to deport Kilmar Ábrego García to Liberia despite new Costa Rica deal",
+            "url": "https://www.theguardian.com/us-news/2026/apr/07/kilmar-abrego-garcia-liberia-deportation",
+            "published_at": "2026-04-07T22:06:51.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia",
+      "title_display": "Ecuador hikes tariffs to 100-percent in feud with neighbour Colombia",
+      "category": "ai-tech",
+      "member_items": [
+        {
+          "id": "aljazeera-all-ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia",
+          "canonical_url": "https://www.aljazeera.com/news/2026/4/9/ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia?traffic_source=rss",
+          "title_original": "Ecuador hikes tariffs to 100-percent in feud with neighbour Colombia",
+          "published_at": "2026-04-09T23:33:53.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Daniel Noboa has accused Colombia&#039;s Gustavo Petro of failing to take &#039;effective measures&#039; against drug trafficking.",
+          "entities": [
+            "Ecuador",
+            "Colombia Daniel Noboa",
+            "Colombia",
+            "Gustavo Petro"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "ai-tech"
+        }
+      ],
+      "rank_score": 6.7,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T23:33:53.000Z",
+          "title": "Ecuador hikes tariffs to 100-percent in feud with neighbour Colombia",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/9/ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Ecuador hikes tariffs to 100-percent in feud with neighbour Colombia。",
+      "analysis": {
+        "story_id": "ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Ecuador hikes tariffs to 100-percent in feud with neighbour Colombia。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Ecuador hikes tariffs to 100-percent in feud with neighbour Colombia",
+            "url": "https://www.aljazeera.com/news/2026/4/9/ecuador-hikes-tariffs-to-100-percent-in-feud-with-neighbour-colombia?traffic_source=rss",
+            "published_at": "2026-04-09T23:33:53.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians",
+      "title_display": "Judge bars Trump administration from nixing protected status for Ethiopians",
+      "category": "global-hot",
+      "member_items": [
+        {
+          "id": "aljazeera-all-judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians",
+          "canonical_url": "https://www.aljazeera.com/news/2026/4/9/judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians?traffic_source=rss",
+          "title_original": "Judge bars Trump administration from nixing protected status for Ethiopians",
+          "published_at": "2026-04-09T22:35:26.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Ruling marks legal setback for administration&#039;s efforts to roll back protections for various groups of immigrants.",
+          "entities": [
+            "Judge",
+            "Trump",
+            "Ethiopians Ruling"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "global-hot"
+        }
+      ],
+      "rank_score": 6.7,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T22:35:26.000Z",
+          "title": "Judge bars Trump administration from nixing protected status for Ethiopians",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/9/judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Judge bars Trump administration from nixing protected status for Ethiopians。",
+      "analysis": {
+        "story_id": "judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Judge bars Trump administration from nixing protected status for Ethiopians。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Judge bars Trump administration from nixing protected status for Ethiopians",
+            "url": "https://www.aljazeera.com/news/2026/4/9/judge-bars-trump-administration-from-nixing-protected-status-for-ethiopians?traffic_source=rss",
+            "published_at": "2026-04-09T22:35:26.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with",
+      "title_display": "Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with",
+          "canonical_url": "https://www.theguardian.com/australia-news/2026/apr/10/tennant-creek-murder-charge-northern-territory-ntwnfb",
+          "title_original": "Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder",
+          "published_at": "2026-04-10T03:58:56.000Z",
+          "source_id": "guardian-world",
+          "source_name": "The Guardian World",
+          "country": "GB",
+          "language": "en",
+          "snippet": "&lt;p&gt;Woman, 27, found dead near Tennant Creek on Sunday with ‘visible facial injuries’, police say&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/australia-news/live/2026/apr/10/anthony-albanese-singapore-visit-fuel-crisis-petrol-prices-labor-coalition-political-reactions-us-israel-war-iran-lebanon-ntwnfb\"&gt;Follow our Australia news live blog for latest updates&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;breaking news email&lt;/a&gt;, &lt;a href=\"https://app.adjust.com/w4u7jx3\"&gt;free app&lt;/a&gt; or &lt;a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A man is accused of murdering his partner after allegedly telling police she was injured in a car crash with a kangaroo on an outback highway.&lt;/p&gt;&lt;p&gt;The 33-year-old was charged days after his 27-year-old partner was found dead with “visible facial injuries” in a Jeep Cherokee near the Northern Territory’s Tennant Creek.&lt;/p&gt; &lt;a href=\"https://www.theguardian.com/australia-news/2026/apr/10/tennant-creek-murder-charge-northern-territory-ntwnfb\"&gt;Continue reading...&lt;/a&gt;",
+          "entities": [
+            "Man",
+            "Woman",
+            "Tennant Creek",
+            "Sunday",
+            "Follow",
+            "Australia",
+            "Get",
+            "The"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 5.73,
+      "country_spread": [
+        "GB"
+      ],
+      "source_spread": [
+        "The Guardian World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-10T03:58:56.000Z",
+          "title": "Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder",
+          "source_name": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/apr/10/tennant-creek-murder-charge-northern-territory-ntwnfb"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder。",
+      "analysis": {
+        "story_id": "man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder。",
+            "citation_ids": [
+              "guardian-world:guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 GB 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "guardian-world:guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "guardian-world:guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "guardian-world:guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "guardian-world:guardian-world-man-who-allegedly-claimed-partner-died-in-crash-with-kangaroo-in-nt-charged-with",
+            "source_id": "guardian-world",
+            "source_name": "The Guardian World",
+            "title": "Man who allegedly claimed partner died in ‘crash with kangaroo’ in NT charged with murder",
+            "url": "https://www.theguardian.com/australia-news/2026/apr/10/tennant-creek-murder-charge-northern-territory-ntwnfb",
+            "published_at": "2026-04-10T03:58:56.000Z",
+            "country": "GB",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "melania-trump-denies-relationship-with-jeffrey-epstein",
+      "title_display": "Melania Trump denies ‘relationship’ with Jeffrey Epstein",
+      "category": "global-hot",
+      "member_items": [
+        {
+          "id": "aljazeera-all-melania-trump-denies-relationship-with-jeffrey-epstein",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/melania-trump-denies-relationship-with-jeffrey-epstein?traffic_source=rss",
+          "title_original": "Melania Trump denies ‘relationship’ with Jeffrey Epstein",
+          "published_at": "2026-04-09T21:24:19.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "First Lady Melania Trump denied any relationship with convicted sex offender Jeffrey Epstein.",
+          "entities": [
+            "Melania Trump",
+            "Jeffrey Epstein First",
+            "Lady Melania Trump",
+            "Jeffrey Epstein"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "global-hot"
+        }
+      ],
+      "rank_score": 4.65,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T21:24:19.000Z",
+          "title": "Melania Trump denies ‘relationship’ with Jeffrey Epstein",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/melania-trump-denies-relationship-with-jeffrey-epstein?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Melania Trump denies ‘relationship’ with Jeffrey Epstein。",
+      "analysis": {
+        "story_id": "melania-trump-denies-relationship-with-jeffrey-epstein",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Melania Trump denies ‘relationship’ with Jeffrey Epstein。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-melania-trump-denies-relationship-with-jeffrey-epstein"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-melania-trump-denies-relationship-with-jeffrey-epstein"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-melania-trump-denies-relationship-with-jeffrey-epstein"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-melania-trump-denies-relationship-with-jeffrey-epstein"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-melania-trump-denies-relationship-with-jeffrey-epstein",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Melania Trump denies ‘relationship’ with Jeffrey Epstein",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/9/melania-trump-denies-relationship-with-jeffrey-epstein?traffic_source=rss",
+            "published_at": "2026-04-09T21:24:19.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups",
+      "title_display": "Real Madrid vs Girona: La Liga – teams, start, kickoff time, lineups",
+      "category": "ai-tech",
+      "member_items": [
+        {
+          "id": "aljazeera-all-real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups",
+          "canonical_url": "https://www.aljazeera.com/sports/2026/4/9/real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups?traffic_source=rss",
+          "title_original": "Real Madrid vs Girona: La Liga – teams, start, kickoff time, lineups",
+          "published_at": "2026-04-09T21:17:01.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Real Madrid&#039;s challenges for Spain&#039;s La Liga and the UEFA Champions League hang in the balance after consecutive losses.",
+          "entities": [
+            "Real Madrid",
+            "Girona",
+            "La Liga",
+            "Spain",
+            "Champions League"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "ai-tech"
+        }
+      ],
+      "rank_score": 4.65,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T21:17:01.000Z",
+          "title": "Real Madrid vs Girona: La Liga – teams, start, kickoff time, lineups",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/4/9/real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Real Madrid vs Girona: La Liga – teams, start, kickoff time, lineups。",
+      "analysis": {
+        "story_id": "real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Real Madrid vs Girona: La Liga – teams, start, kickoff time, lineups。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Real Madrid vs Girona: La Liga – teams, start, kickoff time, lineups",
+            "url": "https://www.aljazeera.com/sports/2026/4/9/real-madrid-vs-girona-la-liga-teams-start-kickoff-time-lineups?traffic_source=rss",
+            "published_at": "2026-04-09T21:17:01.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts",
+      "title_display": "Energy prices may take ‘months’ to normalise, despite ceasefire: Analysts",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "aljazeera-all-energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts",
+          "canonical_url": "https://www.aljazeera.com/economy/2026/4/10/energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts?traffic_source=rss",
+          "title_original": "Energy prices may take ‘months’ to normalise, despite ceasefire: Analysts",
+          "published_at": "2026-04-10T05:41:18.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "There needs to be a predictable and stable flow of cargo through the strait before markets can stabilise, experts say.",
+          "entities": [
+            "Energy",
+            "Analysts There"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 3.6,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-10T05:41:18.000Z",
+          "title": "Energy prices may take ‘months’ to normalise, despite ceasefire: Analysts",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/4/10/energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Energy prices may take ‘months’ to normalise, despite ceasefire: Analysts。",
+      "analysis": {
+        "story_id": "energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Energy prices may take ‘months’ to normalise, despite ceasefire: Analysts。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Energy prices may take ‘months’ to normalise, despite ceasefire: Analysts",
+            "url": "https://www.aljazeera.com/economy/2026/4/10/energy-prices-may-take-months-to-normalise-despite-ceasefire-analysts?traffic_source=rss",
+            "published_at": "2026-04-10T05:41:18.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+      "title_display": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+      "category": "ai-tech",
+      "member_items": [
+        {
+          "id": "npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+          "canonical_url": "https://www.npr.org/2026/04/09/g-s1-116847/mountaineer-jim-whittaker-dies",
+          "title_original": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+          "published_at": "2026-04-09T05:22:24.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "The celebrated mountaineer, who also served as the first full-time employee of the outdoor retailer REI and later as its president and CEO, died Tuesday at his home in Port Townsend, Washington, his family said.",
+          "entities": [
+            "Jim Whittaker",
+            "American",
+            "Mount Everest",
+            "The",
+            "Tuesday",
+            "Port Townsend",
+            "Washington"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "ai-tech"
+        }
+      ],
+      "rank_score": 1.8,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T05:22:24.000Z",
+          "title": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/g-s1-116847/mountaineer-jim-whittaker-dies"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Jim Whittaker, the first American to summit Mount Everest, dies at 97。",
+      "analysis": {
+        "story_id": "jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Jim Whittaker, the first American to summit Mount Everest, dies at 97。",
+            "citation_ids": [
+              "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-jim-whittaker-the-first-american-to-summit-mount-everest-dies-at-97",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "Jim Whittaker, the first American to summit Mount Everest, dies at 97",
+            "url": "https://www.npr.org/2026/04/09/g-s1-116847/mountaineer-jim-whittaker-dies",
+            "published_at": "2026-04-09T05:22:24.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison",
+      "title_display": "Palestinian journalist describes losing prosthetic eye in Israeli prison",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "aljazeera-all-palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison?traffic_source=rss",
+          "title_original": "Palestinian journalist describes losing prosthetic eye in Israeli prison",
+          "published_at": "2026-04-10T05:00:51.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Palestinian journalist Muath Amarne said his prosthetic eye fell out after an infection while in Israeli detention.",
+          "entities": [
+            "Palestinian",
+            "Israeli",
+            "Muath Amarne"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 1.55,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-10T05:00:51.000Z",
+          "title": "Palestinian journalist describes losing prosthetic eye in Israeli prison",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Palestinian journalist describes losing prosthetic eye in Israeli prison。",
+      "analysis": {
+        "story_id": "palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Palestinian journalist describes losing prosthetic eye in Israeli prison。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Palestinian journalist describes losing prosthetic eye in Israeli prison",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/palestinian-journalist-describes-losing-prosthetic-eye-in-israeli-prison?traffic_source=rss",
+            "published_at": "2026-04-10T05:00:51.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "kuwait-blames-iran-for-drone-strike-iran-denies-responsibility",
+      "title_display": "Kuwait blames Iran for drone strike, Iran denies responsibility",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "aljazeera-all-kuwait-blames-iran-for-drone-strike-iran-denies-responsibility",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/kuwait-blames-iran-for-drone-strike-iran-denies-responsibility?traffic_source=rss",
+          "title_original": "Kuwait blames Iran for drone strike, Iran denies responsibility",
+          "published_at": "2026-04-10T04:57:40.000Z",
+          "source_id": "aljazeera-all",
+          "source_name": "Al Jazeera",
+          "country": "QA",
+          "language": "en",
+          "snippet": "Kuwait is blaming ‘Iran and its proxies’ for a drone attack on Thursday night, while Iran has denied responsibility.",
+          "entities": [
+            "Kuwait",
+            "Iran",
+            "Thursday"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 0,
+      "country_spread": [
+        "QA"
+      ],
+      "source_spread": [
+        "Al Jazeera"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-10T04:57:40.000Z",
+          "title": "Kuwait blames Iran for drone strike, Iran denies responsibility",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/kuwait-blames-iran-for-drone-strike-iran-denies-responsibility?traffic_source=rss"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Kuwait blames Iran for drone strike, Iran denies responsibility。",
+      "analysis": {
+        "story_id": "kuwait-blames-iran-for-drone-strike-iran-denies-responsibility",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：Kuwait blames Iran for drone strike, Iran denies responsibility。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-kuwait-blames-iran-for-drone-strike-iran-denies-responsibility"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 QA 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-kuwait-blames-iran-for-drone-strike-iran-denies-responsibility"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-kuwait-blames-iran-for-drone-strike-iran-denies-responsibility"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "aljazeera-all:aljazeera-all-kuwait-blames-iran-for-drone-strike-iran-denies-responsibility"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "aljazeera-all:aljazeera-all-kuwait-blames-iran-for-drone-strike-iran-denies-responsibility",
+            "source_id": "aljazeera-all",
+            "source_name": "Al Jazeera",
+            "title": "Kuwait blames Iran for drone strike, Iran denies responsibility",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/4/10/kuwait-blames-iran-for-drone-strike-iran-denies-responsibility?traffic_source=rss",
+            "published_at": "2026-04-10T04:57:40.000Z",
+            "country": "QA",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "how-trump-apos-s-foreign-policy-is-playing-in-north-carolina",
+      "title_display": "How Trump&apos;s foreign policy is playing in North Carolina",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5776820/how-trumps-foreign-policy-is-playing-in-north-carolina",
+          "title_original": "How Trump&apos;s foreign policy is playing in North Carolina",
+          "published_at": "2026-04-09T21:07:07.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "What do people who follow foreign affairs make of the war with Iran and the president&apos;s foreign policy? NPR spoke with a dozen World Affairs Council members in North Carolina to find out.",
+          "entities": [
+            "How Trump",
+            "North Carolina What",
+            "Iran",
+            "World Affairs Council",
+            "North Carolina"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 0,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T21:07:07.000Z",
+          "title": "How Trump&apos;s foreign policy is playing in North Carolina",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5776820/how-trumps-foreign-policy-is-playing-in-north-carolina"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：How Trump&apos;s foreign policy is playing in North Carolina。",
+      "analysis": {
+        "story_id": "how-trump-apos-s-foreign-policy-is-playing-in-north-carolina",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：How Trump&apos;s foreign policy is playing in North Carolina。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "npr-world:npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-how-trump-apos-s-foreign-policy-is-playing-in-north-carolina",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "How Trump&apos;s foreign policy is playing in North Carolina",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5776820/how-trumps-foreign-policy-is-playing-in-north-carolina",
+            "published_at": "2026-04-09T21:07:07.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    },
+    {
+      "story_id": "how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+      "title_display": "How did Pakistan bring Iran and the U.S. to the negotiating table?",
+      "category": "conflict",
+      "member_items": [
+        {
+          "id": "npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+          "canonical_url": "https://www.npr.org/2026/04/09/nx-s1-5777753/how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+          "title_original": "How did Pakistan bring Iran and the U.S. to the negotiating table?",
+          "published_at": "2026-04-09T20:42:20.000Z",
+          "source_id": "npr-world",
+          "source_name": "NPR World",
+          "country": "US",
+          "language": "en",
+          "snippet": "Pakistan has acted as a mediator between Washington D.C. and Tehran over the last few weeks, and helped broker the ceasefire agreement this week. NPR&apos;s Juana Summers talks to Elizabeth Threlkeld, a senior fellow and director at the Stimson Center, about why Pakistan decided to step into this role.",
+          "entities": [
+            "How",
+            "Pakistan",
+            "Iran",
+            "Washington",
+            "Tehran",
+            "Juana Summers",
+            "Elizabeth Threlkeld",
+            "Stimson Center"
+          ],
+          "fetch_method": "rss",
+          "category_hint": "conflict"
+        }
+      ],
+      "rank_score": 0,
+      "country_spread": [
+        "US"
+      ],
+      "source_spread": [
+        "NPR World"
+      ],
+      "timeline": [
+        {
+          "published_at": "2026-04-09T20:42:20.000Z",
+          "title": "How did Pakistan bring Iran and the U.S. to the negotiating table?",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/04/09/nx-s1-5777753/how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table"
+        }
+      ],
+      "summary": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：How did Pakistan bring Iran and the U.S. to the negotiating table?。",
+      "analysis": {
+        "story_id": "how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+        "summary_facts": [
+          {
+            "label": "发生了什么",
+            "text": "当前聚合到 1 条相关报道，覆盖 1 个媒体来源。主线信息显示：How did Pakistan bring Iran and the U.S. to the negotiating table?。",
+            "citation_ids": [
+              "npr-world:npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table"
+            ]
+          }
+        ],
+        "perspective_comparison": [
+          {
+            "label": "覆盖集中",
+            "text": "当前报道仍主要集中在 US 媒体系统，后续应补充更多国家样本再做更强结论。",
+            "citation_ids": [
+              "npr-world:npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table"
+            ]
+          }
+        ],
+        "uncertainty_points": [
+          {
+            "label": "待核实点",
+            "text": "当前样本的表述方向相对一致，但具体细节仍应以后续原始报道更新为准。",
+            "citation_ids": [
+              "npr-world:npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table"
+            ]
+          }
+        ],
+        "public_reaction": [
+          {
+            "label": "公众关注信号",
+            "text": "本轮尚未接入 X / Reddit 官方接口，当前仅依据 1 条媒体跟进和 1 个国家样本推断其关注度处于观察中状态。",
+            "citation_ids": [
+              "npr-world:npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "id": "npr-world:npr-world-how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+            "source_id": "npr-world",
+            "source_name": "NPR World",
+            "title": "How did Pakistan bring Iran and the U.S. to the negotiating table?",
+            "url": "https://www.npr.org/2026/04/09/nx-s1-5777753/how-did-pakistan-bring-iran-and-the-u-s-to-the-negotiating-table",
+            "published_at": "2026-04-09T20:42:20.000Z",
+            "country": "US",
+            "language": "en"
+          }
+        ]
+      },
+      "top_signal": "single-system coverage"
+    }
+  ]
+}
